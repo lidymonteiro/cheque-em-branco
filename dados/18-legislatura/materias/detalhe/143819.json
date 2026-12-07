@@ -1,0 +1,120 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/143819",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": true,
+      "authorship": "Consultoria Legislativa",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 143819,
+      "date": "2023-09-06 10:15:31",
+      "description": "Ficha de Revisão das Proposições",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "11897",
+      "ind_publico": 0,
+      "lgpdNotice": "(protegido pela LGPD)",
+      "odtDownload": null,
+      "protegidoLgpd": true,
+      "title": "Ficha Admissibilidade"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Eriberto Rafael"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2023-09-06",
+  "description": "Altera a Resolução nº2.624, de 20 de dezembro de 2016, que dispõe sobre o Regimento Interno da Câmara Municipal do Recife, para conceder Título Honorífico de Cidadão Recifense post mortem.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F143819_texto_integral.pdf",
+      "filename": "143819_texto_integral.pdf",
+      "size": "156.3 KB"
+    }
+  ],
+  "id": "143819",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-06 08:30:26",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>\r\n<p>\"ART. 242. AS PROPOSI&Ccedil;&Otilde;ES EM TRAMITA&Ccedil;&Atilde;O QUE, AT&Eacute; A &Uacute;LTIMA REUNI&Atilde;O ORDIN&Aacute;RIA DE UMA LEGISLATURA, N&Atilde;O TENHAM SIDO AINDA DELIBERADAS SER&Atilde;O ARQUIVADAS NA &Uacute;LTIMA REUNI&Atilde;O ORDIN&Aacute;RIA DO ANO SUBSEQUENTE, SE ASSIM AINDA PERMANECEREM.\"</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506514_tram.pdf",
+          "filename": "506514_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2023-09-11 14:58:45",
+      "deadline": null,
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 11/09/2023. AGUARDANDO PRAZO DE EMENDAS. (PRAZO FINAL: 25/09/2023)</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F309441_tram.pdf",
+          "filename": "309441_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2023-09-06 10:15:19",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 05/09/2023 09:46:18. Matéria incorporada em 06/09/2023 10:15:19, sob protocolo nº 14878/2023</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F308998_tram.pdf",
+          "filename": "308998_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "14878/2023",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=143819",
+  "substitute": [],
+  "title": "Projeto de Resolução nº 25/2023",
+  "voteResult": []
+}

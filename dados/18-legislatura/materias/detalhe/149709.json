@@ -1,0 +1,188 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/149709",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Rinaldo Júnior"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-05-17",
+      "description": "Relatoria de Zé Neto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2461_parecer.pdf",
+          "filename": "2461_parecer.pdf",
+          "size": "978.2 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 139/2024"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/50",
+          "@type": "Comissão",
+          "description": "CFO",
+          "title": "Comissão de Finanças e Orçamento",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=50"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-06-14",
+      "description": "Relatoria de Samuel Salazar",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2571_parecer.pdf",
+          "filename": "2571_parecer.pdf",
+          "size": "1019.5 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CFO nº 16/2024"
+    }
+  ],
+  "date": "2024-03-19",
+  "description": "Acrescenta dispositivo ao art. 88. da Lei Municipal nº 14.985, de 29 de julho de 1987, para rescindir o contrato com empresa prestadoras de serviços terceirizados quando houver três atrasos, consecutivos ou não, por semestre, no pagamento dos salários dos empregados fornecidos para Administração Pública Municipal.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F149709_texto_integral.pdf",
+      "filename": "149709_texto_integral.pdf",
+      "size": "292.8 KB"
+    }
+  ],
+  "id": "149709",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-06 09:35:23",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506602_tram.pdf",
+          "filename": "506602_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2024-06-14 12:24:46",
+      "deadline": null,
+      "description": "<p>RECEBIDOS PARECERES N&ordm; 139/2024-CLJ E N&ordm; 16/2024-CFO AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O NA PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F358978_tram.pdf",
+          "filename": "358978_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2024-05-17 09:57:59",
+      "deadline": null,
+      "description": "<p>Parecer CLJ 139/2024 incorporado em 17/05/2024 as 09:57</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F351000_tram.pdf",
+          "filename": "351000_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2024-03-19 13:53:20",
+      "deadline": null,
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 19/03/2024 EM REUNI&Atilde;O PLEN&Aacute;RIA. AGUARDANDO PRAZO DE EMENDAS (PRAZO FINAL: 04/04/2024).</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F337522_tram.pdf",
+          "filename": "337522_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2024-03-19 08:45:01",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 19/03/2024 08:01:21. Matéria incorporada em 19/03/2024 08:45:01, sob protocolo nº 3909/2024</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F337433_tram.pdf",
+          "filename": "337433_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "3909/2024",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=149709",
+  "signedProposition": {
+    "checksum": "P2272756197/47545",
+    "cod_proposicao": 47545,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F47545_signed.pdf",
+    "filename": "47545_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 61/2024",
+  "voteResult": []
+}

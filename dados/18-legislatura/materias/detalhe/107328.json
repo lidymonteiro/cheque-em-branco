@@ -1,0 +1,123 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107328",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109557",
+      "@type": "Materia",
+      "description": "PARECER DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA AO PDL Nº11/2021 OPINANDO PELA APROVAÇÃO.",
+      "id": "109557",
+      "isVeto": false,
+      "title": "Parecer nº 332/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110461",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE\r\nDECRETO LEGISLATIVO (PDL) N.º 11/2021, DISPÕE\r\nSOBRE CONCEDER O TÍTULO DE CIDADÃO DO RECIFE AO\r\nEXMO. SR. JUIZ DE DIREITO, DOUTOR HERIBERTO\r\nCARVALHO GALVÃO. PELA APROVAÇÃO.\r\n",
+      "id": "110461",
+      "isVeto": false,
+      "title": "Parecer nº 354/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fabiano Ferraz"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-18",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 594,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=594",
+      "num_norma": 988,
+      "sgl_norma": "DL",
+      "title": "DL 988/2021"
+    }
+  ],
+  "description": "CONCEDE O TÍTULO DE CIDADÃO DO RECIFE AO EXMO. SR. JUIZ DE DIREITO, DOUTOR HERIBERTO CARVALHO GALVÃO.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F107328_texto_integral.pdf",
+      "filename": "107328_texto_integral.pdf",
+      "size": "477.6 KB"
+    }
+  ],
+  "id": "107328",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-08-05 00:00:00",
+      "deadline": null,
+      "description": "DECRETO LEGISLATIVO Nº 988/2021, PROMULGADO EM 02/08/2021 E PUBLICADO NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 108/21, DE 05/08/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DE 2021.",
+      "destinationUnit": "Ofícios - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-08-02 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA, 3/5, NA REUNIÃO ORDINÁRIA REMOTA DO DIA 02/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-07-27 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº332/21-CLJ E 354/21-CECTE, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº332/21-CLJ OPINANDO PELA APROVAÇÃO E AGUARDANDO PARECER DA CECTE.",
+      "destinationUnit": "",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 24/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 25 À 08/06/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107328",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 11/2021",
+  "voteResult": []
+}

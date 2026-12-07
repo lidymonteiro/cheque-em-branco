@@ -1,0 +1,200 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/116113",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/119307",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES sobre o Projeto de\r\nDecreto Legislativo (PDL) n.º 31/2021, que\r\nconcede o Título de Cidadão do Recife a Alanir\r\nCardoso. Pela APROVAÇÃO.",
+      "id": "119307",
+      "isVeto": false,
+      "title": "Parecer nº 925/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Cida Pedrosa"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-02-10",
+      "description": "Relatoria de Felipe Francismar",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F9_parecer.pdf",
+          "filename": "9_parecer.pdf",
+          "size": "554.7 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 21/2022"
+    }
+  ],
+  "date": "2021-11-16",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 803,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=803",
+      "num_norma": 1009,
+      "sgl_norma": "DL",
+      "title": "DL 1009/2021"
+    }
+  ],
+  "description": "Concede o Título de Cidadão de Recife a Alanir Cardoso",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F116113_texto_integral.pdf",
+      "filename": "116113_texto_integral.pdf",
+      "size": "475.1 KB"
+    }
+  ],
+  "id": "116113",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-02-17 00:00:00",
+      "deadline": null,
+      "description": "<p>DECRETO LEGISLATIVO N&ordm; 1009/2022, PROMULGADO EM 15/02/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 23, DE 17/02/2022.</p>",
+      "destinationUnit": "Arquivo Geral Legislativo",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F203580_tram.pdf",
+          "filename": "203580_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "DAD - Protocolo Geral",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-02-14 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 14/02/2022. AGUARDANDO PUBLICA&Ccedil;&Atilde;O NO DI&Aacute;RIO OFICIAL.</p>",
+      "destinationUnit": "DAD - Protocolo Geral",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F198930_tram.pdf",
+          "filename": "198930_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2022-02-10 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 925/21-CECTE PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>E N&ordm; 21/22-CLJ PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F198160_tram.pdf",
+          "filename": "198160_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-12-21 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 925/21-CECTE PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F186150_tram.pdf",
+          "filename": "186150_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-11-18 00:00:00",
+      "deadline": null,
+      "description": "<p>APRESENTADO EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 16/11/2021.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F173634_tram.pdf",
+          "filename": "173634_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2021-11-16 07:50:07",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 16/11/2021 às 07h50 - protocolo nº 1671/2021 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F171707_tram.pdf",
+          "filename": "171707_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "1671/2021",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=116113",
+  "signedProposition": {
+    "checksum": "P1982646565/8510",
+    "cod_proposicao": 8510,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F8510_signed.pdf",
+    "filename": "8510_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 31/2021",
+  "voteResult": []
+}

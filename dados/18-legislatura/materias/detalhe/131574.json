@@ -1,0 +1,146 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/131574",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/31",
+          "@type": "Comissão",
+          "description": "CECTE",
+          "title": "Comissão de Educação, Cultura, Turismo e Esportes",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=31"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-12-27",
+      "description": "Relatoria de Cida Pedrosa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1075_parecer.pdf",
+          "filename": "1075_parecer.pdf",
+          "size": "528.6 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CECTE nº 258/2022"
+    }
+  ],
+  "date": "2022-11-03",
+  "description": "Adiciona o parágrafo único ao art. 225 da Resolução nº 2.624, de 20 de dezembro de 2016, que dispõe sobre o Regimento Interno da Câmara Municipal do Recife.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F131574_texto_integral.pdf",
+      "filename": "131574_texto_integral.pdf",
+      "size": "146.2 KB"
+    }
+  ],
+  "id": "131574",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-06 08:35:02",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506527_tram.pdf",
+          "filename": "506527_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-12-27 10:35:26",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 258/22-CECTE PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F257668_tram.pdf",
+          "filename": "257668_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-11-07 14:52:43",
+      "deadline": "2022-11-23",
+      "description": "<p>LIDO NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 07/11/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 23/11/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F251134_tram.pdf",
+          "filename": "251134_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2022-11-03 08:09:38",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 01/11/2022 15:13:15. Matéria incorporada em 03/11/2022 08:09:38, sob protocolo nº 13456/2022</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F251032_tram.pdf",
+          "filename": "251032_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "13456/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=131574",
+  "signedProposition": {
+    "checksum": "P1376679550/24233",
+    "cod_proposicao": 24233,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F24233_signed.pdf",
+    "filename": "24233_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Resolução nº 25/2022",
+  "voteResult": []
+}

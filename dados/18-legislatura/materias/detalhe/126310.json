@@ -1,0 +1,146 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/126310",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/43",
+          "@type": "Comissão",
+          "description": "CS",
+          "title": "Comissão de Saúde",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=43"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-07-27",
+      "description": "Relatoria de Tadeu Calheiros",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F676_parecer.pdf",
+          "filename": "676_parecer.pdf",
+          "size": "492.9 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CS nº 38/2022"
+    }
+  ],
+  "date": "2022-05-30",
+  "description": "Altera a Lei Municipal nº 18.002, de 10 de abril de 2014, que estabelece diretrizes a serem observadas na formulação da política municipal de atendimento às pessoas com transtorno invasivo do desenvolvimento - autismo no Município do Recife, e dá outras providências, a fim de incluir novo dispositivo. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F126310_texto_integral.pdf",
+      "filename": "126310_texto_integral.pdf",
+      "size": "191.7 KB"
+    }
+  ],
+  "id": "126310",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:16:09",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506948_tram.pdf",
+          "filename": "506948_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-07-27 08:41:44",
+      "deadline": null,
+      "description": "<p>Recebido parecer n&ordm; 38/2022-CS opinando pela aprova&ccedil;&atilde;o.</p>\r\n<p>Aguardando CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F237707_tram.pdf",
+          "filename": "237707_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-05-30 08:37:20",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 30/05/2022 às 08h37 - protocolo nº 7284/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F225733_tram.pdf",
+          "filename": "225733_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    },
+    {
+      "date": "2022-05-30 00:00:00",
+      "deadline": "2022-06-13",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA DIA 30/05/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 13/06/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F226337_tram.pdf",
+          "filename": "226337_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "7284/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=126310",
+  "signedProposition": {
+    "checksum": "P1990788305/18787",
+    "cod_proposicao": 18787,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F18787_signed.pdf",
+    "filename": "18787_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 202/2022",
+  "voteResult": []
+}

@@ -1,0 +1,333 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/150589",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": true,
+      "authorship": "Consultoria Legislativa",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 150589,
+      "date": "2024-04-05 09:40:59",
+      "description": "Ficha de Revisão das Proposições",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "12874",
+      "ind_publico": 0,
+      "lgpdNotice": "(protegido pela LGPD)",
+      "odtDownload": null,
+      "protegidoLgpd": true,
+      "title": "Ficha Admissibilidade"
+    }
+  ],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=150589&modal=1",
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Liana Cirne"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/31",
+          "@type": "Comissão",
+          "description": "CECTE",
+          "title": "Comissão de Educação, Cultura, Turismo e Esportes",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=31"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-04-26",
+      "description": "Relatoria de Cida Pedrosa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2371_parecer.pdf",
+          "filename": "2371_parecer.pdf",
+          "size": "592.5 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CECTE nº 70/2024"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-05-08",
+      "description": "Relatoria de Zé Neto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2415_parecer.pdf",
+          "filename": "2415_parecer.pdf",
+          "size": "737.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 127/2024"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-12-28",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2951_parecer.pdf",
+          "filename": "2951_parecer.pdf",
+          "size": "299.2 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 62/2024"
+    }
+  ],
+  "date": "2024-04-05",
+  "derivedNorm": [
+    {
+      "ano_norma": 2024,
+      "cod_norma": 1763,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1763",
+      "num_norma": 19252,
+      "sgl_norma": "LEI",
+      "title": "LEI 19252/2024"
+    }
+  ],
+  "description": "Considera Patrimônio Cultural Imaterial da Cidade do Recife o projeto cultural “Som na Rural”.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F150589_texto_integral.pdf",
+      "filename": "150589_texto_integral.pdf",
+      "size": "387.5 KB"
+    }
+  ],
+  "id": "150589",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2024-06-20 10:17:43",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.252/2024, SANCIONADA EM 19/06/2024, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 84, DE 20/06/2024.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F360839_tram.pdf",
+          "filename": "360839_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado"
+    },
+    {
+      "date": "2024-05-29 11:02:15",
+      "deadline": "2024-06-19",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 221/2024-CMR, RECEBIDO EM 28/05/2024 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 19/06/2024.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F354493_tram.pdf",
+          "filename": "354493_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2024-05-20 14:48:25",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA PARECER N&deg;62/2024 NO PROLONGAMENTO DA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 20/05/2024.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F351198_tram.pdf",
+          "filename": "351198_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2024-05-20 14:11:46",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA NA ORDEM DO DIA REALIZADA EM 20/05/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F351155_tram.pdf",
+          "filename": "351155_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2024-05-13 13:58:01",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA NA ORDEM DO DIA REALIZADA EM 13/05/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F350227_tram.pdf",
+          "filename": "350227_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2024-05-08 09:11:17",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 70/2024-CECTE E&nbsp; N&ordm; 127/2024-CLJ AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O NA PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F349664_tram.pdf",
+          "filename": "349664_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2024-04-26 11:35:31",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 70/2024-CECTE PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F347314_tram.pdf",
+          "filename": "347314_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2024-04-09 13:00:44",
+      "deadline": null,
+      "description": "<p>LIDO NO EXPEDIENTE 09/04/2024. DISPENSADO PRAZO DE EMENDAS.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F342363_tram.pdf",
+          "filename": "342363_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2024-04-08 13:45:54",
+      "deadline": null,
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 08/04/2024 EM REUNI&Atilde;O PLEN&Aacute;RIA. AGUARDANDO PRAZO DE EMENDAS (PRAZO FINAL: 22/04/2024).</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F341514_tram.pdf",
+          "filename": "341514_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2024-04-05 09:38:14",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 04/04/2024 18:34:18. Matéria incorporada em 05/04/2024 09:38:14, sob protocolo nº 5311/2024</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F341393_tram.pdf",
+          "filename": "341393_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "5311/2024",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=150589",
+  "signedProposition": {
+    "checksum": "P2049128005/46511",
+    "cod_proposicao": 46511,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F46511_signed.pdf",
+    "filename": "46511_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 79/2024",
+  "voteResult": []
+}

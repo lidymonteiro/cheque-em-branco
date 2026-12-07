@@ -1,0 +1,328 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/149991",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": true,
+      "authorship": "Consultoria Legislativa",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 149991,
+      "date": "2024-03-26 08:41:47",
+      "description": "Ficha de Revisão das Proposições",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "12724",
+      "ind_publico": 0,
+      "lgpdNotice": "(protegido pela LGPD)",
+      "odtDownload": null,
+      "protegidoLgpd": true,
+      "title": "Ficha Admissibilidade"
+    },
+    {
+      "acessoRestrito": false,
+      "authorship": "Imprensa Oficial",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 149991,
+      "date": "2024-04-02 08:00:00",
+      "description": "Publicação",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F12875.pdf",
+          "filename": "12875.pdf",
+          "size": "470 KB"
+        }
+      ],
+      "id": "12875",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "Diário Oficial do Município pag. 18"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/161105",
+      "@type": "Materia",
+      "description": "Veto parcial ao PLO n.º 68/2024, que declara a \"Rua da Feira\" Patrimônio Cultural Imaterial do Recife.",
+      "id": "161105",
+      "isVeto": true,
+      "title": "Veto nº 8/2025"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Liana Cirne"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-05-17",
+      "description": "Relatoria de Zé Neto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2467_parecer.pdf",
+          "filename": "2467_parecer.pdf",
+          "size": "1 MB"
+        }
+      ],
+      "fimRelatoria": "Aprovado com Emendas",
+      "title": "Parecer CLJ nº 145/2024"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-12-31",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F3066_parecer.pdf",
+          "filename": "3066_parecer.pdf",
+          "size": "314.8 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 174/2024"
+    }
+  ],
+  "date": "2024-03-26",
+  "derivedNorm": [
+    {
+      "ano_norma": 2025,
+      "cod_norma": 1940,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1940",
+      "num_norma": 19351,
+      "sgl_norma": "LEI",
+      "title": "LEI 19351/2025"
+    }
+  ],
+  "description": "Declara a \"Rua da Feira\" Patrimônio Cultural Imaterial do Recife.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F149991_texto_integral.pdf",
+      "filename": "149991_texto_integral.pdf",
+      "size": "269.6 KB"
+    }
+  ],
+  "id": "149991",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2025-09-23 14:29:37",
+      "deadline": null,
+      "description": "<p>ACEITO VETO PARCIAL DO PREFEITO EM REUNI&Atilde;O PLEN&Aacute;RIA DO DIA 22/09/2025.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F471481_tram.pdf",
+          "filename": "471481_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aceito veto parcial do Prefeito"
+    },
+    {
+      "date": "2025-01-14 08:30:59",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.351/2025, SANCIONADA PARCIALMENTE EM 07/01/2025, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 07, DE 11/01/2025, COM OF&Iacute;CIO N&ordm; 03/25-GP/SEGOV.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F396231_tram.pdf",
+          "filename": "396231_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado parcialmente"
+    },
+    {
+      "date": "2024-12-16 08:45:26",
+      "deadline": "2025-01-07",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 487/2024-CMR, RECEBIDO EM 13/12/2024 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 07/01/2025.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F393712_tram.pdf",
+          "filename": "393712_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2024-12-09 15:15:36",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER DE REDA&Ccedil;&Atilde;O N&deg;174/2024 NO PROLONGAMENTO DA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RA EM 09/12/2024.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F393460_tram.pdf",
+          "filename": "393460_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2024-12-09 14:08:26",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordm; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA NA ORDEM DO DIA 09/12/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F392792_tram.pdf",
+          "filename": "392792_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2024-12-03 14:00:05",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordm; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA NA ORDEM DO DIA 03/12/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F392783_tram.pdf",
+          "filename": "392783_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2024-05-17 10:06:28",
+      "deadline": null,
+      "description": "<p>Parecer CLJ 145/2024 incorporado em 17/05/2024 as 10:06</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F351009_tram.pdf",
+          "filename": "351009_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2024-03-26 13:23:49",
+      "deadline": "2024-04-11",
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 26/03/2024 EM REUNI&Atilde;O PLEN&Aacute;RIA. AGUARDANDO PRAZO DE EMENDAS (PRAZO FINAL: 11/04/2024).</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F338862_tram.pdf",
+          "filename": "338862_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2024-03-26 08:40:34",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 25/03/2024 10:45:38. Matéria incorporada em 26/03/2024 08:40:34, sob protocolo nº 4381/2024</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F338626_tram.pdf",
+          "filename": "338626_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "4381/2024",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=149991",
+  "signedProposition": {
+    "checksum": "P657601588/47548",
+    "cod_proposicao": 47548,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F47548_signed.pdf",
+    "filename": "47548_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 68/2024",
+  "voteResult": []
+}

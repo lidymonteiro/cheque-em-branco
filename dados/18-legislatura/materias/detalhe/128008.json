@@ -1,0 +1,230 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/128008",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Marco Aurélio Filho"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/52",
+          "@type": "Comissão",
+          "description": "CPUO",
+          "title": "Comissão de Planejamento Urbano e Obras",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=52"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-09-12",
+      "description": "Relatoria de Zé Neto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F817_parecer.pdf",
+          "filename": "817_parecer.pdf",
+          "size": "866.1 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CPUO nº 20/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "C",
+      "conclusionLabel": "Contrário",
+      "date": "2022-09-26",
+      "description": "Relatoria de Felipe Francismar",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F839_parecer.pdf",
+          "filename": "839_parecer.pdf",
+          "size": "647.9 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 263/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/45",
+          "@type": "Comissão",
+          "description": "CAMU",
+          "title": "Comissão de Acessibilidade e Mobilidade Urbana",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=45"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-11-16",
+      "description": "Relatoria de Tadeu Calheiros",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F921_parecer.pdf",
+          "filename": "921_parecer.pdf",
+          "size": "828 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CAMU nº 27/2022"
+    }
+  ],
+  "date": "2022-07-01",
+  "description": "Dispõe sobre a implementação de semáforos inteligentes controlados em tempo real nas vias públicas do município do Recife – “Lei Trânsito Inteligente”.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F128008_texto_integral.pdf",
+      "filename": "128008_texto_integral.pdf",
+      "size": "366.4 KB"
+    }
+  ],
+  "id": "128008",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:05:04",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506926_tram.pdf",
+          "filename": "506926_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-11-16 13:51:05",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 20/22-CPUO, n&ordm; 263/22-CLJ, E N&ordm; 27/22-CAMU, TODOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F252111_tram.pdf",
+          "filename": "252111_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2022-09-26 12:22:31",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 20/22-CPUO e n&ordm; 263/22-CLJ, AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CAMU.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F247526_tram.pdf",
+          "filename": "247526_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-09-12 07:59:02",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 20/22-CPUO PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ E CAMU.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F246276_tram.pdf",
+          "filename": "246276_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-07-04 17:04:00",
+      "deadline": "2022-08-11",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA DIA 04/07/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 11/08/2022 (DEVIDO AO RECESSO PARLAMENTAR DE 06/07 AT&Eacute; 31/07)</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F237017_tram.pdf",
+          "filename": "237017_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2022-07-01 09:07:01",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 01/07/2022 às 09h07 - protocolo nº 8952/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F234758_tram.pdf",
+          "filename": "234758_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "8952/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=128008",
+  "signedProposition": {
+    "checksum": "P1575678569/20510",
+    "cod_proposicao": 20510,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F20510_signed.pdf",
+    "filename": "20510_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 222/2022",
+  "voteResult": []
+}

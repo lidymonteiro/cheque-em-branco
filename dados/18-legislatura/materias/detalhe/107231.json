@@ -1,0 +1,144 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107231",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107565",
+      "@type": "Materia",
+      "description": "PARECER Nº 208/2021, DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA OPINANDO PELA APROVAÇÃO DO PROJETO DE LEI Nº 13/2021, DE AUTORIA DO CHEFE DO PODER EXECUTIVO. ",
+      "id": "107565",
+      "isVeto": false,
+      "title": "Parecer nº 208/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107566",
+      "@type": "Materia",
+      "description": "PARECER Nº 212/2021, DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES OPINANDO PELA APROVAÇÃO DO PROJETO DE LEI Nº 13/2021, DE AUTORIA DO CHEFE DO PODER EXECUTIVO. ",
+      "id": "107566",
+      "isVeto": false,
+      "title": "Parecer nº 212/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107567",
+      "@type": "Materia",
+      "description": "PARECER Nº211/2021, DA COMISSÃO DE FINANÇAS E ORÇAMENTO, OPINANDO PELA APROVAÇÃO DO PROJETO DE LEI Nº 13/2021, DE AUTORIA DO CHEFE DO PODER EXECUTIVO. ",
+      "id": "107567",
+      "isVeto": false,
+      "title": "Parecer nº 211/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-17",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 567,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=567",
+      "num_norma": 18799,
+      "sgl_norma": "LEI",
+      "title": "LEI 18799/2021"
+    }
+  ],
+  "description": "CRIA, NO ÂMBITO DO MUNICÍPIO DO RECIFE, O CONSELHO DE ACOMPANHAMENTO E CONTROLE SOCIAL DO FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA E DE VALORIZAÇÃO DOS PROFISSIONAIS DE EDUCAÇÃO &amp;#8211; CACS FUNDEB RECIFE, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "file": [],
+  "id": "107231",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-07-12 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.799/21, SANCIONADA EM 28/02/2020, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 75, DE 29/05/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado / arquivado"
+    },
+    {
+      "date": "2021-07-12 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO REDAÇÃO FINAL DO PRESENTE PROJETO, PELO OÍCIO Nº 860/2021-CMR, DE 25/05/2021 AO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO DE 26/05 a 16/06/2021.  ",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-05-25 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO UNICA O PARECER DE REDAÇÃO Nº 210/2021 NA REUNIÃO EXTRAORDINÁRIA REMOTA REALIZADA EM 25/05/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia/Reunião Extraordinária (Discussão)"
+    },
+    {
+      "date": "2021-05-25 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO (MAIORIA ABSOLUTA) NA REUNIÃO EXTRAORDINÁRIA REMOTA REALIZADA EM 25/05/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia/Reunião Extraordinária (Discussão)"
+    },
+    {
+      "date": "2021-05-25 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO (MAIORIA ABSOLUTA) NA REUNIÃO ORDINÁRIA REMOTA REALIZADA EM 25/05/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "DISPENSADO O PRAZO DE EMENDAS NA REUNIÃO ORDINÁRIA REMOTA DO DIA 24/05/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2021-05-17 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 17/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 18 À 31/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107231",
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 13/2021",
+  "voteResult": []
+}

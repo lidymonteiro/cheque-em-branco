@@ -1,0 +1,314 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/145161",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": true,
+      "authorship": "Consultoria Legislativa",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 145161,
+      "date": "2023-10-16 09:55:31",
+      "description": "Ficha de Revisão das Proposições",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "11938",
+      "ind_publico": 0,
+      "lgpdNotice": "(protegido pela LGPD)",
+      "odtDownload": null,
+      "protegidoLgpd": true,
+      "title": "Ficha de Admissibilidade"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Romerinho Jatobá"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/31",
+          "@type": "Comissão",
+          "description": "CECTE",
+          "title": "Comissão de Educação, Cultura, Turismo e Esportes",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=31"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-10-19",
+      "description": "Relatoria de Professora Ana Lúcia",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1788_parecer.pdf",
+          "filename": "1788_parecer.pdf",
+          "size": "776.7 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CECTE nº 171/2023"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-10-20",
+      "description": "Relatoria de Zé Neto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1807_parecer.pdf",
+          "filename": "1807_parecer.pdf",
+          "size": "1 MB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 259/2023"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-11-29",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1918_parecer.pdf",
+          "filename": "1918_parecer.pdf",
+          "size": "652.5 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 113/2023"
+    }
+  ],
+  "date": "2023-10-16",
+  "derivedNorm": [
+    {
+      "ano_norma": 2023,
+      "cod_norma": 1405,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1405",
+      "num_norma": 19119,
+      "sgl_norma": "LEI",
+      "title": "LEI 19119/2023"
+    }
+  ],
+  "description": "Denomina “Unidade Pública de Atendimento Especializado – UPAE, Doutor Cyro de Andrade Lima”, a UPAE da Mustardinha, localizada na Rua Major Mário Portela, n° 279, Bongi, Município do Recife. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F145161_texto_integral.pdf",
+      "filename": "145161_texto_integral.pdf",
+      "size": "188.7 KB"
+    }
+  ],
+  "id": "145161",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-11-06 11:57:06",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.119/2023, SANCIONADA EM 28/10/2023, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 141, DE 31/10/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F318911_tram.pdf",
+          "filename": "318911_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2023-10-27 09:05:57",
+      "deadline": "2023-11-21",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 673/2023-CMR, RECEBIDO EM 26/10/2023 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 21/11/2023.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F317729_tram.pdf",
+          "filename": "317729_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2023-10-24 13:13:01",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER N&deg;113/2023 EM DISCUSS&Atilde;O &Uacute;NICA NO PROLONGAMENTO DA ORDEM DO DIA 24/10/2023.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F317362_tram.pdf",
+          "filename": "317362_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2023-10-24 13:12:19",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA EM 24/10/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F317361_tram.pdf",
+          "filename": "317361_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-10-23 13:56:42",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA EM 23/10/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F316455_tram.pdf",
+          "filename": "316455_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-10-20 12:09:53",
+      "deadline": null,
+      "description": "<p>RECEBIDOS PARECERES N&ordm; 171/2023-CECTE E N&ordm; 259/2023-CLJ AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGURADANDO INCLUS&Atilde;O NA PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F316064_tram.pdf",
+          "filename": "316064_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2023-10-19 08:24:56",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 171/2023-CECTE PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F315851_tram.pdf",
+          "filename": "315851_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-10-16 13:44:56",
+      "deadline": null,
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 16/10/2023. DISPENSADO O PRAZO DE EMENDAS.&nbsp;</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F315195_tram.pdf",
+          "filename": "315195_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2023-10-16 09:53:00",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 16/10/2023 09:46:26. Matéria incorporada em 16/10/2023 09:53:00, sob protocolo nº 16925/2023</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F315168_tram.pdf",
+          "filename": "315168_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "16925/2023",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=145161",
+  "signedProposition": {
+    "checksum": "P1624813483/38520",
+    "cod_proposicao": 38520,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F38520_signed.pdf",
+    "filename": "38520_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 250/2023",
+  "voteResult": []
+}

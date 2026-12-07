@@ -1,0 +1,91 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/131717",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=131717&modal=1",
+  "amendment": [],
+  "attached": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/105744",
+      "@type": "Materia",
+      "annexationDate": "2022-11-09",
+      "description": "INSTITUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE O “DIA DO CATÓLICO”.",
+      "id": "105744",
+      "title": "Projeto de Lei Ordinária nº 123/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2022-11-09",
+  "description": "Veto Parcial do executivo ao PLO nº 123/2021 que Institui no Calendário Oficial de Eventos do Município do Recife a “Dia do Católico”.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F131717_texto_integral.pdf",
+      "filename": "131717_texto_integral.pdf",
+      "size": "1.3 MB"
+    }
+  ],
+  "id": "131717",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-02-07 15:09:00",
+      "deadline": null,
+      "description": "<p>Of&iacute;cio GP/SEGOV n&ordm; 80/2022 comunicando Veto parcial n&ordm; 28/2022 ao PLO 132/21 encaminhado para an&aacute;lise da Comiss&atilde;o de Legisla&ccedil;&atilde;o e Justi&ccedil;a.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F259609_tram.pdf",
+          "filename": "259609_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Distribuído para as Comissões"
+    },
+    {
+      "date": "2022-11-09 10:04:39",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 08/11/2022 16:36:59. Matéria incorporada em 09/11/2022 10:04:39, sob protocolo nº 13913/2022</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F251953_tram.pdf",
+          "filename": "251953_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "13913/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=131717",
+  "substitute": [],
+  "title": "Veto nº 28/2022",
+  "voteResult": []
+}

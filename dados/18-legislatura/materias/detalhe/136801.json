@@ -1,0 +1,205 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/136801",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "C",
+      "conclusionLabel": "Contrário",
+      "date": "2023-06-21",
+      "description": "Relatoria de Rinaldo Júnior",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1474_parecer.pdf",
+          "filename": "1474_parecer.pdf",
+          "size": "999.2 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 138/2023"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/46",
+          "@type": "Comissão",
+          "description": "CDHC",
+          "title": "Comissão de Direitos Humanos e Cidadania",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=46"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-12-27",
+      "description": "Relatoria de Marco Aurélio Filho",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2893_parecer.pdf",
+          "filename": "2893_parecer.pdf",
+          "size": "289.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CDHC nº 51/2024"
+    }
+  ],
+  "date": "2023-04-11",
+  "description": "Institui o Alerta de Pessoa Desaparecida -   APD, no Município do Recife. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F136801_texto_integral.pdf",
+      "filename": "136801_texto_integral.pdf",
+      "size": "841.1 KB"
+    }
+  ],
+  "id": "136801",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-05 12:14:34",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>\r\n<p>\"ART. 242. AS PROPOSI&Ccedil;&Otilde;ES EM TRAMITA&Ccedil;&Atilde;O QUE, AT&Eacute; A &Uacute;LTIMA REUNI&Atilde;O ORDIN&Aacute;RIA DE UMA LEGISLATURA, N&Atilde;O TENHAM SIDO AINDA DELIBERADAS SER&Atilde;O ARQUIVADAS NA &Uacute;LTIMA REUNI&Atilde;O ORDIN&Aacute;RIA DO ANO SUBSEQUENTE, SE ASSIM AINDA PERMANECEREM.\"</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506372_tram.pdf",
+          "filename": "506372_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2024-12-27 11:34:51",
+      "deadline": null,
+      "description": "<p>Parecer CLJ n&ordm; 138/2023 PELA REJEI&Ccedil;&Atilde;O E PARECER CDHC N&deg; 51/2024 PELA APROVA&Ccedil;&Atilde;O.<br />Aguardando CSC.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F395906_tram.pdf",
+          "filename": "395906_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-06-21 13:34:01",
+      "deadline": null,
+      "description": "<p>Parecer CLJ n&ordm; 138/2023 PELA <span style=\"color: #e03e2d;\">REJEI&Ccedil;&Atilde;O</span>.<br />Aguardando CDHC e CSC.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F295749_tram.pdf",
+          "filename": "295749_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-04-13 09:02:57",
+      "deadline": null,
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 11/04/2023. AGUARDANDO PRAZO DE EMENDAS. (PRAZO FINAL: 26/04/2023)<br /><br /></p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F275340_tram.pdf",
+          "filename": "275340_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2023-04-11 13:48:00",
+      "deadline": "2023-04-26",
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 11/04/2023. AGUARDANDO PRAZO DE EMENDAS. (PRAZO FINAL: 26/04/2023)<br />&nbsp;<br />&nbsp;</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F275620_tram.pdf",
+          "filename": "275620_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2023-04-11 08:48:42",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 10/04/2023 13:58:15. Matéria incorporada em 11/04/2023 08:48:42, sob protocolo nº 5187/2023</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F274570_tram.pdf",
+          "filename": "274570_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "5187/2023",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=136801",
+  "signedProposition": {
+    "checksum": "P2254793903/33254",
+    "cod_proposicao": 33254,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F33254_signed.pdf",
+    "filename": "33254_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 61/2023",
+  "voteResult": []
+}

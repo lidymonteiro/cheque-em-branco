@@ -1,0 +1,146 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/126642",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Tadeu Calheiros"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/52",
+          "@type": "Comissão",
+          "description": "CPUO",
+          "title": "Comissão de Planejamento Urbano e Obras",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=52"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-11-18",
+      "description": "Relatoria de Zé Neto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F933_parecer.pdf",
+          "filename": "933_parecer.pdf",
+          "size": "615.4 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CPUO nº 24/2022"
+    }
+  ],
+  "date": "2022-06-06",
+  "description": "Estabelece, no município do Recife, a instalação\r\nde semáforos com sinais sonoros que estejam em\r\nconsonância com a Resolução nº 704, de 10 de\r\noutubro de 2017, do Conselho Nacional de\r\nTrânsito (CONTRAN).",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F126642_texto_integral.pdf",
+      "filename": "126642_texto_integral.pdf",
+      "size": "578.2 KB"
+    }
+  ],
+  "id": "126642",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:14:25",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506945_tram.pdf",
+          "filename": "506945_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-11-18 09:04:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 24/22-CPUO PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ E CAMU.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F252279_tram.pdf",
+          "filename": "252279_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-06-06 09:24:53",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 06/06/2022 às 09h24 - protocolo nº 7608/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F228842_tram.pdf",
+          "filename": "228842_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    },
+    {
+      "date": "2022-06-06 00:00:00",
+      "deadline": "2022-06-20",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 06/06/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 20/06/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F229261_tram.pdf",
+          "filename": "229261_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "7608/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=126642",
+  "signedProposition": {
+    "checksum": "P2949314713/22738",
+    "cod_proposicao": 22738,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F22738_signed.pdf",
+    "filename": "22738_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 205/2022",
+  "voteResult": []
+}

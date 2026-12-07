@@ -1,0 +1,223 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/119736",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Marco Aurélio Filho"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "C",
+      "conclusionLabel": "Contrário",
+      "date": "2022-04-27",
+      "description": "Relatoria de Rinaldo Júnior",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F309_parecer.pdf",
+          "filename": "309_parecer.pdf",
+          "size": "445.3 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela rejeição",
+      "title": "Parecer CLJ nº 132/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/31",
+          "@type": "Comissão",
+          "description": "CECTE",
+          "title": "Comissão de Educação, Cultura, Turismo e Esportes",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=31"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-05-04",
+      "description": "Relatoria de Professora Ana Lúcia",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F342_parecer.pdf",
+          "filename": "342_parecer.pdf",
+          "size": "568.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CECTE nº 105/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/43",
+          "@type": "Comissão",
+          "description": "CS",
+          "title": "Comissão de Saúde",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=43"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-07-01",
+      "description": "Relatoria de Tadeu Calheiros",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F597_parecer.pdf",
+          "filename": "597_parecer.pdf",
+          "size": "443.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CS nº 25/2022"
+    }
+  ],
+  "date": "2022-01-27",
+  "description": "Considera essencial o serviço dos estabelecimentos destinados à prática de atividades físicas durante pandemias e epidemias no município do Recife.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F119736_texto_integral.pdf",
+      "filename": "119736_texto_integral.pdf",
+      "size": "345.8 KB"
+    }
+  ],
+  "id": "119736",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 10:03:47",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507183_tram.pdf",
+          "filename": "507183_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-07-01 12:57:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 132/22-CLJ PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>E N&ordm; 105/22-CECTE E N&ordm; 26/22-CS, AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA..</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F236432_tram.pdf",
+          "filename": "236432_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2022-05-04 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 132/22-CLJ PELA <span style=\"color: #e03e2d;\">REJEI&Ccedil;&Atilde;O</span>.</p>\r\n<p><span style=\"color: #000000;\">E N&ordm; 105/22-CECTE PELA APROVA&Ccedil;&Atilde;O.</span></p>\r\n<p>AGUARDANDO SA&Uacute;DE.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F220237_tram.pdf",
+          "filename": "220237_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-04-27 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 132/22-CLJ PELA <span style=\"color: #e03e2d;\">REJEI&Ccedil;&Atilde;O</span>.</p>\r\n<p>AGUARDANDO SA&Uacute;DE E CECTE.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F218520_tram.pdf",
+          "filename": "218520_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-02-09 13:59:39",
+      "deadline": "2022-02-21",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REMOTA DO DIA 07/02/2022.&nbsp;<br />PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 21/02/2022.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2022-01-27 09:32:23",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 27/01/2022 às 09h32 - protocolo nº 395/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F189519_tram.pdf",
+          "filename": "189519_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "395/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=119736",
+  "signedProposition": {
+    "checksum": "P1382870901/13193",
+    "cod_proposicao": 13193,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F13193_signed.pdf",
+    "filename": "13193_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 40/2022",
+  "voteResult": []
+}

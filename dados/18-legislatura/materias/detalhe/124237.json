@@ -1,0 +1,146 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/124237",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "C",
+      "conclusionLabel": "Contrário",
+      "date": "2022-06-03",
+      "description": "Relatoria de Rinaldo Júnior",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F485_parecer.pdf",
+          "filename": "485_parecer.pdf",
+          "size": "668.9 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela rejeição",
+      "title": "Parecer CLJ nº 177/2022"
+    }
+  ],
+  "date": "2022-04-20",
+  "description": "Institui a realização de atividade extracurricular contra o uso de drogas no âmbito das escolas situadas no município do Recife.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F124237_texto_integral.pdf",
+      "filename": "124237_texto_integral.pdf",
+      "size": "196.3 KB"
+    }
+  ],
+  "id": "124237",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:02:30",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507037_tram.pdf",
+          "filename": "507037_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-06-03 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 177/22-CLJ PELA <span style=\"color: #e03e2d;\">REJEI&Ccedil;&Atilde;O</span>.</p>\r\n<p>AGUARDANDO CECTE.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F228800_tram.pdf",
+          "filename": "228800_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-04-25 00:00:00",
+      "deadline": "2022-05-09",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 25/04/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 09/05/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F217638_tram.pdf",
+          "filename": "217638_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    },
+    {
+      "date": "2022-04-20 09:42:35",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 20/04/2022 às 09h42 - protocolo nº 5241/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F217298_tram.pdf",
+          "filename": "217298_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "5241/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=124237",
+  "signedProposition": {
+    "checksum": "P359428641/16096",
+    "cod_proposicao": 16096,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F16096_signed.pdf",
+    "filename": "16096_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 152/2022",
+  "voteResult": []
+}

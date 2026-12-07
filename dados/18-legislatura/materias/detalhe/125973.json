@@ -1,0 +1,91 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/125973",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=125973&modal=1",
+  "amendment": [],
+  "attached": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104363",
+      "@type": "Materia",
+      "annexationDate": "2023-02-08",
+      "description": "INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE O “DIA MARIELLE FRANCO DE ENFRENTAMENTO À VIOLÊNCIA POLÍTICA CONTRA MULHERES NEGRAS, LGBTQIA+ E PERIFÉRICAS”.\r\n",
+      "id": "104363",
+      "title": "Projeto de Lei Ordinária nº 62/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2022-05-24",
+  "description": "VETO PARCIAL AO PLO Nº 62/21 - Inclui no Calendário Oficial de Eventos do Município do Recife, o \"Dia Júlia Santiago de Enfrentamento à Violência Política contra as Mulheres\".",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F125973_texto_integral.pdf",
+      "filename": "125973_texto_integral.pdf",
+      "size": "914.2 KB"
+    }
+  ],
+  "id": "125973",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-02-07 15:00:00",
+      "deadline": null,
+      "description": "<p>Of&iacute;cio GP/SEGOV n&ordm; 34/2022 comunicando Veto parcial n&ordm; 21/2022 ao PLO 62/21 encaminhado para an&aacute;lise da Comiss&atilde;o de Legisla&ccedil;&atilde;o e Justi&ccedil;a.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F259598_tram.pdf",
+          "filename": "259598_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Distribuído para as Comissões"
+    },
+    {
+      "date": "2022-05-24 09:06:50",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 24/05/2022 às 09h06 - protocolo nº 6947/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F224332_tram.pdf",
+          "filename": "224332_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "6947/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=125973",
+  "substitute": [],
+  "title": "Veto nº 21/2022",
+  "voteResult": []
+}

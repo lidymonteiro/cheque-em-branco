@@ -1,0 +1,129 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/131083",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Rinaldo Júnior"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/31",
+          "@type": "Comissão",
+          "description": "CECTE",
+          "title": "Comissão de Educação, Cultura, Turismo e Esportes",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=31"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-12-01",
+      "description": "Relatoria de Professora Ana Lúcia",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F979_parecer.pdf",
+          "filename": "979_parecer.pdf",
+          "size": "569.4 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CECTE nº 238/2022"
+    }
+  ],
+  "date": "2022-10-17",
+  "description": "Dispõe sobre o benefício do pagamento de meia-entrada para doadores regulares de sangue ou de medula óssea em espetáculos artístico-culturais e esportivos realizados no âmbito do município do Recife, e dá outras providências.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F131083_texto_integral.pdf",
+      "filename": "131083_texto_integral.pdf",
+      "size": "514.5 KB"
+    }
+  ],
+  "id": "131083",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-12 11:17:59",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506856_tram.pdf",
+          "filename": "506856_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-10-18 14:32:44",
+      "deadline": "2022-11-01",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA DIA 18/10/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 01/11/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F249583_tram.pdf",
+          "filename": "249583_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2022-10-17 12:18:37",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 17/10/2022 10:50:24. Matéria incorporada em 17/10/2022 12:18:37, sob protocolo nº 12710/2022</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F248648_tram.pdf",
+          "filename": "248648_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "12710/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=131083",
+  "signedProposition": {
+    "checksum": "P1109557001/23514",
+    "cod_proposicao": 23514,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F23514_signed.pdf",
+    "filename": "23514_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 274/2022",
+  "voteResult": []
+}

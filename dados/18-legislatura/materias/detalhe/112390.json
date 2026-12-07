@@ -1,0 +1,199 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/112390",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/145900",
+      "@type": "Materia",
+      "description": "Veto Total ao PLO 293-2021 que institui a “Política Municipal de Vacinação contra a Leishmaniose Animal” no município do Recife.",
+      "id": "145900",
+      "isVeto": true,
+      "title": "Veto nº 24/2023"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Andreza Romero"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-11-08",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1840_parecer.pdf",
+          "filename": "1840_parecer.pdf",
+          "size": "679.8 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 99/2023"
+    }
+  ],
+  "date": "2021-08-25",
+  "description": "INSTITUI A &amp;#8220;POLÍTICA MUNICIPAL DE VACINAÇÃO CONTRA A LEISHMANIOSE ANIMAL&amp;#8221; NO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F112390_texto_integral.pdf",
+      "filename": "112390_texto_integral.pdf",
+      "size": "231.5 KB"
+    }
+  ],
+  "id": "112390",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2024-12-19 09:10:24",
+      "deadline": null,
+      "description": "<p>ACEITO O VETO NA REUNI&Atilde;O ORDIN&Aacute;RIA DO DIA 17/12/2024.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F395455_tram.pdf",
+          "filename": "395455_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Aceito veto total do Prefeito"
+    },
+    {
+      "date": "2023-10-31 10:06:51",
+      "deadline": null,
+      "description": "<p>VETO TOTAL DA PROPOSI&Ccedil;&Atilde;O SEGUNDO OF&Iacute;CIO N&ordm; 65/2023-GP-SEGOV DE 24/10/2023 PUBLICADO NO DI&Aacute;RIO OFICIAL N&ordm; 141 DE 31/10/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F318228_tram.pdf",
+          "filename": "318228_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Veto total da proposição"
+    },
+    {
+      "date": "2023-10-26 11:21:00",
+      "deadline": null,
+      "description": "<p>Parecer CR 99/2023 incorporado em 08/11/2023 as 11:21</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F319477_tram.pdf",
+          "filename": "319477_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2023-10-03 08:54:19",
+      "deadline": "2023-10-25",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 624/2023-CMR, RECEBIDO EM 02/10/2023 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 25/10/2023.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F313673_tram.pdf",
+          "filename": "313673_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2023-09-26 14:43:23",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER DE REDA&Ccedil;&Atilde;O N&ordm; 99/2023 NO PROLONGAMENTO DA ORDEM DO DIA 26/09/2023.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F312847_tram.pdf",
+          "filename": "312847_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2023-09-26 14:09:42",
+      "deadline": null,
+      "description": "<p>APROVADO NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 26/09/2023.&nbsp;</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F312846_tram.pdf",
+          "filename": "312846_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2021-08-30 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 30/08/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 31/08/2021 ATÉ 15/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=112390",
+  "signedProposition": {
+    "checksum": "P1467180392/39720",
+    "cod_proposicao": 39720,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F39720_signed.pdf",
+    "filename": "39720_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 293/2021",
+  "voteResult": []
+}

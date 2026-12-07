@@ -1,0 +1,146 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/140109",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Cida Pedrosa"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-08-29",
+      "description": "Relatoria de Zé Neto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1614_parecer.pdf",
+          "filename": "1614_parecer.pdf",
+          "size": "941.4 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 187/2023"
+    }
+  ],
+  "date": "2023-06-05",
+  "description": "Denomina “Jardim do Poço Gregório Bezerra” o parque a ser construído no Bairro do Poço da Panela.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F140109_texto_integral.pdf",
+      "filename": "140109_texto_integral.pdf",
+      "size": "2.1 MB"
+    }
+  ],
+  "id": "140109",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-05 11:39:13",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>\r\n<p>\"ART. 242. AS PROPOSI&Ccedil;&Otilde;ES EM TRAMITA&Ccedil;&Atilde;O QUE, AT&Eacute; A &Uacute;LTIMA REUNI&Atilde;O ORDIN&Aacute;RIA DE UMA LEGISLATURA, N&Atilde;O TENHAM SIDO AINDA DELIBERADAS SER&Atilde;O ARQUIVADAS NA &Uacute;LTIMA REUNI&Atilde;O ORDIN&Aacute;RIA DO ANO SUBSEQUENTE, SE ASSIM AINDA PERMANECEREM.\"</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506281_tram.pdf",
+          "filename": "506281_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2023-08-29 11:43:44",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 187/2023-CLJ PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CECTE.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F307284_tram.pdf",
+          "filename": "307284_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-06-06 13:57:30",
+      "deadline": "2023-06-20",
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 06/06/2023. AGUARDANDO PRAZO DE EMENDAS. (PRAZO FINAL: 20/06/2023)</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F291431_tram.pdf",
+          "filename": "291431_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2023-06-05 16:52:33",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 05/06/2023 11:57:08. Matéria incorporada em 05/06/2023 16:52:33, sob protocolo nº 9645/2023</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F290692_tram.pdf",
+          "filename": "290692_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "9645/2023",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=140109",
+  "signedProposition": {
+    "checksum": "P1356769761/36213",
+    "cod_proposicao": 36213,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F36213_signed.pdf",
+    "filename": "36213_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 124/2023",
+  "voteResult": []
+}

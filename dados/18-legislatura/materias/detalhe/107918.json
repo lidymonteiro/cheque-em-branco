@@ -1,0 +1,236 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107918",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=107918&modal=1",
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110484",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O\r\nPROJETO DE LEI ORDINÁRIA (PLO) Nº 194/2021, QUE HOMENAGEIA\r\nO ESTADO DE ISRAEL COM UM MONUMENTO NO BAIRRO DO RECIFE E\r\nDÁ OUTRAS PROVIDÊNCIAS, PELA APROVAÇÃO. ",
+      "id": "110484",
+      "isVeto": false,
+      "title": "Parecer nº 366/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-05-06",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F358_parecer.pdf",
+          "filename": "358_parecer.pdf",
+          "size": "337.7 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 85/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/31",
+          "@type": "Comissão",
+          "description": "CECTE",
+          "title": "Comissão de Educação, Cultura, Turismo e Esportes",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=31"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-05-06",
+      "description": "Relatoria de Professora Ana Lúcia",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F361_parecer.pdf",
+          "filename": "361_parecer.pdf",
+          "size": "515.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CECTE nº 111/2022"
+    }
+  ],
+  "date": "2021-05-31",
+  "description": "HOMENAGEIA O ESTADO DE ISRAEL COM UM MONUMENTO NO BAIRRO DO RECIFE E DÁ OUTRAS PROVIDÊNCIAS. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F107918_texto_integral.pdf",
+      "filename": "107918_texto_integral.pdf",
+      "size": "952.2 KB"
+    }
+  ],
+  "id": "107918",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-06-06 00:00:00",
+      "deadline": null,
+      "description": "<p>VETO TOTAL DA PROPOSI&Ccedil;&Atilde;O SEGUNDO OF&Iacute;CIO N&ordm; 41/2022-GP-SEGOV DE 02/06/22 PUBLICADO NO DI&Aacute;RIO OFICIAL N&ordm; 75 DE 04/06/2022.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F228839_tram.pdf",
+          "filename": "228839_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Veto total da proposição"
+    },
+    {
+      "date": "2022-05-12 00:00:00",
+      "deadline": "2022-06-02",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 301/2022-CMR, RECEBIDO EM 12/05/2022 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 02/06/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F222950_tram.pdf",
+          "filename": "222950_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-05-09 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER N&ordm; 85/2022 DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O OPINANDO PELA APROVA&Ccedil;&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 09/05/2022. AGUARDANDO PUBLICA&Ccedil;&Atilde;O.&nbsp;</p>",
+      "destinationUnit": "Comissão de Redação",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F220778_tram.pdf",
+          "filename": "220778_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2022-05-03 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA DO DIA 03/05/2022.&nbsp;</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F220279_tram.pdf",
+          "filename": "220279_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-05-02 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA DO DIA 02/05/2022.&nbsp;</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F220278_tram.pdf",
+          "filename": "220278_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-02-11 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 366/21-CLJ E N&ordm; 29/22-CECTE, AMBOS OPINANDO PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F198590_tram.pdf",
+          "filename": "198590_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-07-27 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 366/21-CLJ OPINANDO PELA APROVAÇÃO. AGUARDANDO CECTE.",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-31 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 31/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 01/06/2021 À 15/06/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107918",
+  "signedProposition": {
+    "checksum": "P717223205/8615",
+    "cod_proposicao": 8615,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F8615_signed.pdf",
+    "filename": "8615_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 194/2021",
+  "voteResult": []
+}

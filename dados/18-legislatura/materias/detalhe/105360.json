@@ -1,0 +1,92 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105360",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107527",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 99/2021, QUE MODIFICA A LEI MUNICIPAL N° 18.751, DE 15 DE SETEMBRO DE 2020, QUE DETERMINA QUE ESTABELECIMENTOS PRIVADOS INSTALADOS NO MUNICÍPIO DO RECIFE CONSIDERADOS COMO DE SERVIÇOS ESSENCIAIS FORNEÇAM MÁSCARAS, ÁLCOOL 70% E DISPONHAM DE PIA COM ÁGUA E SABÃO EM LOCAL DE FÁCIL ACESSO AOS SEUS FUNCIONÁRIOS; PELA APROVAÇÃO DO SUBSTITUTIVO DA RELATORIA.\r\n",
+      "id": "107527",
+      "isVeto": false,
+      "title": "Parecer nº 191/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Ivan Moraes"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-08",
+  "description": "MODIFICA A LEI MUNICIPAL Nº 18.751, DE 15 DE SETEMBRO DE 2020, QUE DETERMINA QUE ESTABELECIMENTOS PRIVADOS INSTALADOS NO MUNICÍPIO DO RECIFE CONSIDERADOS COMO DE SERVIÇOS ESSENCIAIS FORNEÇAM MÁSCARAS, ÁLCOOL 70% E DISPONHAM DE PIA COM ÁGUA E SABÃO EM LOCAL DE  FÁCIL ACESSO AOS SEUS FUNCIONÁRIOS.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105360_texto_integral.pdf",
+      "filename": "105360_texto_integral.pdf",
+      "size": "461.7 KB"
+    }
+  ],
+  "id": "105360",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:30:22",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507105_tram.pdf",
+          "filename": "507105_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER 191/21-CLJ OPINANDO PELA APROVAÇÃO DO SUBSTITUTIVO APRESENTADO PELA RELATORIA. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-04-12 00:00:00",
+      "deadline": "2021-04-27",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 12/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 13 à 27/04/2021.(VER COMISSÕES NO DESPACHO INICIAL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105360",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 99/2021",
+  "voteResult": []
+}

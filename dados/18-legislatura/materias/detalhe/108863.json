@@ -1,0 +1,173 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/108863",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Felipe Alecrim",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 108863,
+      "date": "2021-06-30 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11775.pdf",
+          "filename": "11775.pdf",
+          "size": "377.3 KB"
+        }
+      ],
+      "id": "11775",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "EMENDA SUPRESSIVA Nº 01"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111942",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE LEI\r\nORDINÁRIA Nº 224/2021, QUE DISPÕE SOBRE O\r\nPROGRAMA DE ERRADICAÇÃO DA POBREZA\r\nMENSTRUAL NO MUNICÍPIO DO RECIFE E\r\nINSTITUI A &#8220;SEMANA DE SAÚDE E HIGIENE\r\nMENSTRUAL&#8221; E O &#8220;DIA MUNICIPAL DA\r\nDIGNIDADE MENSTRUAL&#8221;. PELA APROVAÇÃO.",
+      "id": "111942",
+      "isVeto": false,
+      "title": "Parecer nº 501/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112111",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) N.º 224/2021, DISPÕE SOBRE O PROGRAMA DE ERRADICAÇÃO DA POBREZA MENSTRUAL NO MUNICÍPIO DO RECIFE E INSTITUI A \"SEMANA DA SAÚDE E HIGIENE MENSTRUAL\" E O \"DIA MUNICIPAL DA\r\nDIGNIDADE MENSTRUAL\"; PELA REJEIÇÃO.",
+      "id": "112111",
+      "isVeto": false,
+      "title": "Parecer nº 510/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115290",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE sobre o Projeto de Lei Ordinária (PLO) n.º 224/2021, que “Dispõe sobre o Programa de Erradicação da Pobreza Menstrual no Município do Recife e institui a \"Semana da Saúde e Higiene Menstrual\" e o \"Dia Municipal da Dignidade Menstrual”,",
+      "id": "115290",
+      "isVeto": false,
+      "title": "Parecer nº 709/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Liana Cirne"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/43",
+          "@type": "Comissão",
+          "description": "CS",
+          "title": "Comissão de Saúde",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=43"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-02-21",
+      "description": "Relatoria de Natália de Menudo",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F33_parecer.pdf",
+          "filename": "33_parecer.pdf",
+          "size": "176.1 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela rejeição",
+      "title": "Parecer CS nº 1/2022"
+    }
+  ],
+  "date": "2021-06-16",
+  "description": "DISPÕE SOBRE O PROGRAMA DE ERRADICAÇÃO DA POBREZA MENSTRUAL NO MUNICÍPIO DO RECIFE E INSTITUI A \"SEMANA DA SAU&amp;#769;DE E HIGIENE MENSTRUAL\" E O \"DIA MUNICIPAL DA DIGNIDADE MENSTRUAL\"",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F108863_texto_integral.pdf",
+      "filename": "108863_texto_integral.pdf",
+      "size": "584.2 KB"
+    }
+  ],
+  "id": "108863",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-09-27 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO MEMORANDO Nº 33/2021, DA AUTORA DA PROPOSIÇÃO, SOLICITANDO ARQUIVAMENTO DO PROJETO.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-08-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 501/21-CECTE PELA APROVAÇÃO\r\nE Nº 510/21-CLJ PELA REJEIÇÃO. AGUARDANDO CDDM E SAÚDE.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-19 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 501/21-CECTE PELA APROVAÇÃO. AGUARDANDO CLJ, CDDM E SAÚDE.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-16 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 16/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 17/06/2021 A 01/07/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=108863",
+  "signedProposition": {
+    "checksum": "P2502401944/9051",
+    "cod_proposicao": 9051,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F9051_signed.pdf",
+    "filename": "9051_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 224/2021",
+  "voteResult": []
+}

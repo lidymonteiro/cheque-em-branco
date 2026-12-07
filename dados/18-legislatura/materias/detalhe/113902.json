@@ -1,0 +1,78 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/113902",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Comissão Executiva",
+      "firstAuthor": true,
+      "title": "Comissão Executiva"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-09-27",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 1023,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1023",
+      "num_norma": 2749,
+      "sgl_norma": "RS",
+      "title": "RS 2749/2021"
+    }
+  ],
+  "description": "DISPÕE SOBRE A CRIAÇÃO, NO ÂMBITO DA CÂMARA DOS VEREADORES DO MUNICÍPIO DO RECIFE, DA \"PROCURADORIA ESPECIAL DA MULHER\" E DÁ OUTRAS PROVIDÊNCIAS.",
+  "file": [],
+  "id": "113902",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-09-30 00:00:00",
+      "deadline": null,
+      "description": "RESOLUÇÃO Nº 2749 PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 135, DE 30/09/2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-09-28 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NA ORDEM DO DIA DA REUNIÃO REMOTA DO DIA 28/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-09-27 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 27/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=113902",
+  "substitute": [],
+  "title": "Projeto de Resolução nº 29/2021",
+  "voteResult": []
+}

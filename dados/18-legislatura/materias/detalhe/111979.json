@@ -1,0 +1,99 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/111979",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116183",
+      "@type": "Materia",
+      "description": "Da Comissão de legislação e Justiça sobre o PLO 281/2021, que DISPÕE SOBRE A CRIAÇÃO DO \"PROGRAMA LEITURA NOS ÔNIBUS\", A SER IMPLANTADO NOS VEÍCULOS DE TRANSPORTE COLETIVO QUE OPERAM NO MUNICÍPIO DO RECIFE; pela REJEIÇÃO.",
+      "id": "116183",
+      "isVeto": false,
+      "title": "Parecer nº 785/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-08-19",
+  "description": "DISPÕE SOBRE A CRIAÇÃO DO \"PROGRAMA\r\nLEITURA NOS ÔNIBUS\", A SER IMPLANTADO NOS\r\nVEÍCULOS DE TRANSPORTE COLETIVO QUE OPERAM\r\nNO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F111979_texto_integral.pdf",
+      "filename": "111979_texto_integral.pdf",
+      "size": "420.3 KB"
+    }
+  ],
+  "id": "111979",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-12 11:44:18",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506867_tram.pdf",
+          "filename": "506867_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 785/21-CLJ PELA REJEI&Ccedil;&Atilde;O.&nbsp;</p>\r\n<p>AGUARDANDO CECTE</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176714_tram.pdf",
+          "filename": "176714_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-23 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 23/08/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 24/08/2021 ATÉ 08/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=111979",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 281/2021",
+  "voteResult": []
+}

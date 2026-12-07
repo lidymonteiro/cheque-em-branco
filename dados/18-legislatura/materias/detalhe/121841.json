@@ -1,0 +1,230 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/121841",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Doduel Varela"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "C",
+      "conclusionLabel": "Contrário",
+      "date": "2022-05-12",
+      "description": "Relatoria de Rinaldo Júnior",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F402_parecer.pdf",
+          "filename": "402_parecer.pdf",
+          "size": "676.7 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela rejeição",
+      "title": "Parecer CLJ nº 156/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/57",
+          "@type": "Comissão",
+          "description": "CDDM",
+          "title": "Comissão de Defesa dos Direitos da Mulher",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=57"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-06-09",
+      "description": "Relatoria de Cida Pedrosa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F498_parecer.pdf",
+          "filename": "498_parecer.pdf",
+          "size": "484.4 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CDDM nº 19/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/50",
+          "@type": "Comissão",
+          "description": "CFO",
+          "title": "Comissão de Finanças e Orçamento",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=50"
+        }
+      ],
+      "conclusion": "C",
+      "conclusionLabel": "Contrário",
+      "date": "2022-06-20",
+      "description": "Relatoria de Aderaldo Pinto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F539_parecer.pdf",
+          "filename": "539_parecer.pdf",
+          "size": "2.9 MB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela rejeição",
+      "title": "Parecer CFO nº 58/2022"
+    }
+  ],
+  "date": "2022-03-08",
+  "description": "Assegura a isenção da tarifa de transporte coletivo público urbano no município do Recife às mulheres vítimas de violência doméstica e familiar. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F121841_texto_integral.pdf",
+      "filename": "121841_texto_integral.pdf",
+      "size": "405.6 KB"
+    }
+  ],
+  "id": "121841",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-14 07:50:19",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507197_tram.pdf",
+          "filename": "507197_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-06-20 13:28:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 156/22-CLJ E N&ordm; 58/22-CFO, AMBOS PELA REJEI&Ccedil;&Atilde;O</p>\r\n<p>e N&ordm; 19/22-CDDM PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F231898_tram.pdf",
+          "filename": "231898_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2022-06-09 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 156/22-CLJ PELA REJEI&Ccedil;&Atilde;O</p>\r\n<p>e N&ordm; 19/22-CDDM PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F230032_tram.pdf",
+          "filename": "230032_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-05-12 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 156/22-CLJ PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CDDM E CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F222252_tram.pdf",
+          "filename": "222252_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-03-08 09:19:22",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 08/03/2022 às 09h19 - protocolo nº 2634/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F205022_tram.pdf",
+          "filename": "205022_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    },
+    {
+      "date": "2022-03-08 00:00:00",
+      "deadline": "2022-03-22",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 08/03/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 22/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F205552_tram.pdf",
+          "filename": "205552_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "2634/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=121841",
+  "signedProposition": {
+    "checksum": "P2275503278/14521",
+    "cod_proposicao": 14521,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F14521_signed.pdf",
+    "filename": "14521_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 94/2022",
+  "voteResult": []
+}

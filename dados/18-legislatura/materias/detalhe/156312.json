@@ -1,0 +1,436 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/156312",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": true,
+      "authorship": "Consultoria Legislativa",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 156312,
+      "date": "2024-10-22 14:58:04",
+      "description": "Ficha de Revisão das Proposições",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "31913",
+      "ind_publico": 0,
+      "lgpdNotice": "(protegido pela LGPD)",
+      "odtDownload": null,
+      "protegidoLgpd": true,
+      "title": "Ficha de admissibilidade"
+    },
+    {
+      "acessoRestrito": true,
+      "authorship": "Autor",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 156312,
+      "date": "2025-07-02 08:04:59",
+      "description": "Anexo",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "61045",
+      "ind_publico": 0,
+      "lgpdNotice": "(protegido pela LGPD)",
+      "odtDownload": null,
+      "protegidoLgpd": true,
+      "title": "Ficha de apoiamento da Emenda de Plenário"
+    }
+  ],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=156312&modal=1",
+  "amendment": [
+    {
+      "authorship": [
+        {
+          "description": "Parlamentar",
+          "title": "Luiz Eustáquio"
+        }
+      ],
+      "date": "2025-07-02",
+      "description": "Emenda aditiva ao Projeto de Lei Ordinária nº 205/2024 que Institui a “Política de Combate à Intolerância Religiosa no Ambiente Escolar” no âmbito do município do Recife.\r\n",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=emenda%2F2998_emenda.pdf",
+          "filename": "2998_emenda.pdf",
+          "size": "119.5 KB"
+        }
+      ],
+      "id": "2998",
+      "title": "Emenda Aditiva nº 1"
+    }
+  ],
+  "attached": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/165882",
+      "@type": "Materia",
+      "annexationDate": "2025-08-08",
+      "description": "ADITAMENTO AO PARECER 149/2025 ao Projeto de Lei Ordinária (PLO) n.º 205/2024, institui a “Política de Combate à Intolerância Religiosa no Ambiente Escolar” no âmbito do município do Recife",
+      "id": "165882",
+      "title": "Aditamento a Parecer nº 1/2025"
+    }
+  ],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/165882",
+      "@type": "Materia",
+      "description": "ADITAMENTO AO PARECER 149/2025 ao Projeto de Lei Ordinária (PLO) n.º 205/2024, institui a “Política de Combate à Intolerância Religiosa no Ambiente Escolar” no âmbito do município do Recife",
+      "id": "165882",
+      "isVeto": false,
+      "title": "Aditamento a Parecer nº 1/2025"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Luiz Eustáquio"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/46",
+          "@type": "Comissão",
+          "description": "CDHC",
+          "title": "Comissão de Direitos Humanos e Cidadania",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=46"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2025-05-28",
+      "description": "Relatoria de Natália de Menudo",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F3324_parecer.pdf",
+          "filename": "3324_parecer.pdf",
+          "size": "299.6 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CDHC nº 19/2025"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2025-06-30",
+      "description": "Relatoria de Rinaldo Júnior",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F3419_parecer.pdf",
+          "filename": "3419_parecer.pdf",
+          "size": "575.1 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela aprovação  com emenda",
+      "title": "Parecer CLJ nº 149/2025"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2025-10-09",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F3765_parecer.pdf",
+          "filename": "3765_parecer.pdf",
+          "size": "427.8 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado com Emendas",
+      "title": "Parecer CR nº 68/2025"
+    }
+  ],
+  "date": "2024-10-22",
+  "derivedNorm": [
+    {
+      "ano_norma": 2025,
+      "cod_norma": 2148,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=2148",
+      "num_norma": 19427,
+      "sgl_norma": "LEI",
+      "title": "LEI 19427/2025"
+    }
+  ],
+  "description": "Institui a “Política de Combate à Intolerância Religiosa no Ambiente Escolar” no âmbito do município do Recife.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F156312_texto_integral.pdf",
+      "filename": "156312_texto_integral.pdf",
+      "size": "607.7 KB"
+    }
+  ],
+  "id": "156312",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2025-10-07 07:42:38",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.427/2025, PROMULGADO EM 06/10/2025, PUBLICADA NO DI&Aacute;RIO OFICIAL DO<br />MUNIC&Iacute;PIO N&ordm; 126, DE 07/10/2025.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F475842_tram.pdf",
+          "filename": "475842_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2025-10-06 11:56:07",
+      "deadline": null,
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 394/2025-CMR, RECEBIDO EM 06/10/2025 PELO EXECUTIVO MUNICIPAL. PARA ENUMERAR E PUBLICAR A LEI.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F475739_tram.pdf",
+          "filename": "475739_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2025-09-11 09:22:09",
+      "deadline": "2025-10-01",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 365/2025-CMR, RECEBIDO EM 10/09/2025 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 01/10/2025.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F468900_tram.pdf",
+          "filename": "468900_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2025-09-02 14:04:17",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O, EM REUNI&Atilde;O PLEN&Aacute;RIA DO DIA 02/09/2025.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F467208_tram.pdf",
+          "filename": "467208_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2025-09-01 16:08:14",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O, EM REUNI&Atilde;O PLEN&Aacute;RIA DO DIA 01/09/2025.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F465855_tram.pdf",
+          "filename": "465855_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2025-08-08 09:08:27",
+      "deadline": null,
+      "description": "<p>RECEBIDO ADITAMENTO N&ordm; 01/2025 AO PARECER N&ordm; 149/2025. AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F460444_tram.pdf",
+          "filename": "460444_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2025-07-02 08:03:03",
+      "deadline": null,
+      "description": "<p>RETORNA &Agrave;S COMISS&Otilde;ES EM FACE DA APRESENTA&Ccedil;&Atilde;O DA EMENDA DE AUTORIA DO VEREADOR LUIZ EUST&Aacute;QUIO.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F454251_tram.pdf",
+          "filename": "454251_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Emenda apresentada"
+    },
+    {
+      "date": "2025-06-30 08:57:22",
+      "deadline": null,
+      "description": "<p>Recebido parecer n&ordm; 149/2025-CLJ, pela aprova&ccedil;&atilde;o.</p>\r\n<p>Aguardando CECTE e CIRER.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F453007_tram.pdf",
+          "filename": "453007_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2025-05-28 16:49:27",
+      "deadline": null,
+      "description": "<p>PARECER RECEBIDO CDHC N&ordm; 19/2025 EM 28/05/2025, PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ, CECTE E CIRER.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F447722_tram.pdf",
+          "filename": "447722_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2024-10-31 09:38:51",
+      "deadline": "2024-11-12",
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 29/10/2024 EM REUNI&Atilde;O PLEN&Aacute;RIA. AGUARDANDO PRAZO DE EMENDAS (PRAZO FINAL: 12/11/2024).</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F389546_tram.pdf",
+          "filename": "389546_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2024-10-22 14:53:24",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 22/10/2024 14:50:00. Matéria incorporada em 22/10/2024 14:53:24, sob protocolo nº 32278/2024</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F389086_tram.pdf",
+          "filename": "389086_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "32278/2024",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=156312",
+  "signedProposition": {
+    "checksum": "P3054199821/60902",
+    "cod_proposicao": 60902,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F60902_signed.pdf",
+    "filename": "60902_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 205/2024",
+  "voteResult": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@sessoes/1286",
+      "cod_ordem": 86777,
+      "cod_sessao_plen": 1286,
+      "date": "2025-09-01",
+      "description": "47ª Reunião Ordinária",
+      "fase_nome": "Pauta",
+      "origem": "ordem_dia",
+      "quorum": "Maioria simples",
+      "result": [
+        {
+          "absent": 0,
+          "abstention": 0,
+          "contrary": 3,
+          "favorable": 22
+        }
+      ],
+      "resultModalUrl": "https://e-processo.recife.pe.leg.br/consultas/sessao_plenaria/sessao_plenaria_mostrar_painel_proc?cod_sessao_plen=1286&cod_ordem=86777&cod_materia=156312&tipo_materia=ordemdia&modal=1",
+      "tipo_materia": "ordemdia",
+      "title": "Aprovado",
+      "turn": "1ª Discussão",
+      "votingType": "Simbólica"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/118938",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/119468",
+      "@type": "Materia",
+      "description": "PARECER DE REDAÇÃO OPINANDO PELA APROVAÇÃO DO PLO 440/2021.",
+      "id": "119468",
+      "isVeto": false,
+      "title": "Parecer nº 920/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Comissão Executiva",
+      "firstAuthor": true,
+      "title": "Comissão Executiva"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-12-14",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 881,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=881",
+      "num_norma": 18881,
+      "sgl_norma": "LEI",
+      "title": "LEI 18881/2021"
+    }
+  ],
+  "description": "Dispõe sobre a alteração de denominações dos cargos integrantes do Quadro de Pessoal do Poder Legislativo Municipal e dá outras providências",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F118938_texto_integral.pdf",
+      "filename": "118938_texto_integral.pdf",
+      "size": "928.6 KB"
+    }
+  ],
+  "id": "118938",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-12-22 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.881/2021, SANCIONADA EM 20/12/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 171, DE 21/12/2021. ARQUIVADO ORIGINAL DA PROPOSI&Ccedil;&Atilde;O NOS DOCUMENTOS DE REDA&Ccedil;&Atilde;O FINAL DO EXERC&Iacute;CIO DE 2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F186290_tram.pdf",
+          "filename": "186290_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado"
+    },
+    {
+      "date": "2021-12-22 00:00:00",
+      "deadline": null,
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 2360/2021-CMR, RECEBIDO EM 20/12/2021 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO, AT&Eacute; 12/01/2022</p><p>Protocolado na Prefeitura do Recife sob nº 006340 em 22-12-2021 14:30:14</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F186289_tram.pdf",
+          "filename": "186289_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-12-21 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM PRIMEIRA E SEGUNDA DISCUSS&Atilde;O NA ORDEM DO DIA DA REUNI&Atilde;O ORDIN&Aacute;RIA REMOTA DO DIA 20/12/2021.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F185961_tram.pdf",
+          "filename": "185961_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-12-17 13:16:11",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 17/12/2021 às 13h16 - protocolo nº 4463/2021 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F185574_tram.pdf",
+          "filename": "185574_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "4463/2021",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=118938",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 440/2021",
+  "voteResult": []
+}

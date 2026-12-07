@@ -1,0 +1,143 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/103986",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/105095",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 40/2021, QUE PERMITE O ACESSO E A CIRCULAÇÃO DOS VEÍCULOS DAS UNIDADES DOS CONSELHOS TUTELARES DO MUNICÍPIO DO RECIFE NAS FAIXAS EXCLUSIVAS PARA ÔNIBUS, PELA REJEIÇÃO.",
+      "id": "105095",
+      "isVeto": false,
+      "title": "Parecer nº 76/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/106249",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE ACESSIBILIDADE E MOBILIDADE URBANA SOBRE O PLO 40/2021, QUE PERMITE O ACESSO E A CIRCULAÇÃO DOS VEÍCULOS DAS UNIDADES DOS CONSELHOS TUTELARES DO MUNICÍPIO DO RECIFE NAS FAIXAS EXCLUSIVAS PARA ÔNIBUS,DE AUTORIA DA VEREADORA PROFESSORA ANA LÚCIA. PELA REJEIÇÃO. ",
+      "id": "106249",
+      "isVeto": false,
+      "title": "Parecer nº 106/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/45",
+          "@type": "Comissão",
+          "description": "CAMU",
+          "title": "Comissão de Acessibilidade e Mobilidade Urbana",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=45"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2021-03-31",
+      "description": "Relatoria de Paulo Muniz",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F253_parecer.pdf",
+          "filename": "253_parecer.pdf",
+          "size": "1 MB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CAMU nº 106/2021"
+    }
+  ],
+  "date": "2021-02-25",
+  "description": "PERMITE O ACESSO E A CIRCULAÇÃO DOS VEÍCULOS DAS UNIDADES DOS CONSELHOS TUTELARES DO MUNICÍPIO DO RECIFE NAS FAIXAS EXCLUSIVAS PARA ÔNIBUS.\r\n\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F103986_texto_integral.pdf",
+      "filename": "103986_texto_integral.pdf",
+      "size": "302.7 KB"
+    }
+  ],
+  "id": "103986",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-06 07:59:40",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506440_tram.pdf",
+          "filename": "506440_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-04-29 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 76/21-CLJ e 106/21-CAMU, AMBOS OPINANDO PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>Recebido parecer 88/2022 da CLJ, pela APROVA&Ccedil;&Atilde;O.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F144066_tram.pdf",
+          "filename": "144066_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissão de Acessibilidade e Mobilidade Urbana",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-04-05 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 76/21-CLJ OPINANDO PELA REJEIÇÃO. AGUARDANDO CAMU.",
+      "destinationUnit": "Comissão de Acessibilidade e Mobilidade Urbana",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-01 00:00:00",
+      "deadline": "2021-03-15",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 01/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 02 À 15/03/2021.(VER COMISSÕES NO DESPACHO INICIAL)   ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=103986",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 40/2021",
+  "voteResult": []
+}

@@ -1,0 +1,299 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/146481",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": true,
+      "authorship": "Consultoria Legislativa",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 146481,
+      "date": "2023-11-17 08:01:29",
+      "description": "Ficha de Revisão das Proposições",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "11986",
+      "ind_publico": 0,
+      "lgpdNotice": "(protegido pela LGPD)",
+      "odtDownload": null,
+      "protegidoLgpd": true,
+      "title": "Ficha Admissibilidade"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/154851",
+      "@type": "Materia",
+      "description": "Veto Parcial ao PLO n.º 277/2023, que institui o \"Dia Municipal da Menina\" no Calendário Oficial de Eventos do Município do Recife.",
+      "id": "154851",
+      "isVeto": true,
+      "title": "Veto nº 11/2024"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Elaine Cristina"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-03-07",
+      "description": "Relatoria de Zé Neto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2173_parecer.pdf",
+          "filename": "2173_parecer.pdf",
+          "size": "908.8 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 27/2024"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-12-30",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F3011_parecer.pdf",
+          "filename": "3011_parecer.pdf",
+          "size": "354.6 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 120/2024"
+    }
+  ],
+  "date": "2023-11-17",
+  "derivedNorm": [
+    {
+      "ano_norma": 2024,
+      "cod_norma": 1849,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1849",
+      "num_norma": 19299,
+      "sgl_norma": "LEI",
+      "title": "LEI 19299/2024"
+    }
+  ],
+  "description": "Institui o “Dia Municipal da Menina” no Calendário Oficial de Eventos do Município do Recife\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F146481_texto_integral.pdf",
+      "filename": "146481_texto_integral.pdf",
+      "size": "232.3 KB"
+    }
+  ],
+  "id": "146481",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2024-12-10 09:25:11",
+      "deadline": null,
+      "description": "<p>ACEITO VETO, EM REUNI&Atilde;O PLEN&Aacute;RIA, NO DIA 09/12/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F392959_tram.pdf",
+          "filename": "392959_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2024-07-30 09:15:12",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.299/2024, SANCIONADA PARCIALMENTE EM 24/07/2024, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 102, DE 25/07/2024 COM OF&Iacute;CIO N&ordm; 37/24-SEGOV.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F371306_tram.pdf",
+          "filename": "371306_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Veto parcial da proposição"
+    },
+    {
+      "date": "2024-07-05 12:26:10",
+      "deadline": "2024-07-25",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 279/2024-CMR, RECEBIDO EM 03/07/2024 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 25/07/2024.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F367538_tram.pdf",
+          "filename": "367538_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2024-07-02 16:47:22",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER DE REDA&Ccedil;&Atilde;O N&ordm; 120/2024 EM DISCUSS&Atilde;O &Uacute;NICA NO PROLONGAMENTO DA EXTRAORDIN&Aacute;RIA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F366387_tram.pdf",
+          "filename": "366387_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2024-07-02 16:46:46",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA EXTRAORDIN&Aacute;RIA DIA 02/07/2024.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F366386_tram.pdf",
+          "filename": "366386_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2024-07-02 16:46:24",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA DIA 02/07/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F366385_tram.pdf",
+          "filename": "366385_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2024-03-07 10:51:58",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 27/2024-CLJ PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CPPJ, CDHC, CSC.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F335495_tram.pdf",
+          "filename": "335495_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-11-20 13:34:50",
+      "deadline": "2023-12-04",
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 20/11/2023. AGUARDANDO PRAZO DE EMENDAS (PRAZO FINAL : 04/12/2023).</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F321194_tram.pdf",
+          "filename": "321194_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2023-11-17 08:01:01",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 14/11/2023 15:33:43. Matéria incorporada em 17/11/2023 08:01:01, sob protocolo nº 19310/2023</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F320790_tram.pdf",
+          "filename": "320790_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "19310/2023",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=146481",
+  "signedProposition": {
+    "checksum": "P2390398453/43787",
+    "cod_proposicao": 43787,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F43787_signed.pdf",
+    "filename": "43787_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 277/2023",
+  "voteResult": []
+}

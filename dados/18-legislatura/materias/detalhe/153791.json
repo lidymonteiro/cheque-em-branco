@@ -1,0 +1,235 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/153791",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": true,
+      "authorship": "Consultoria Legislativa",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 153791,
+      "date": "2024-06-17 08:02:59",
+      "description": "Anexo",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "16181",
+      "ind_publico": 0,
+      "lgpdNotice": "(protegido pela LGPD)",
+      "odtDownload": null,
+      "protegidoLgpd": true,
+      "title": "Ficha Admissibilidade"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Felipe Alecrim"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/43",
+          "@type": "Comissão",
+          "description": "CS",
+          "title": "Comissão de Saúde",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=43"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-11-13",
+      "description": "Relatoria de Paulo Muniz",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2767_parecer.pdf",
+          "filename": "2767_parecer.pdf",
+          "size": "576.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CS nº 109/2024"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2025-08-07",
+      "description": "Relatoria de Rinaldo Júnior",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F3479_parecer.pdf",
+          "filename": "3479_parecer.pdf",
+          "size": "450.2 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela aprovação  com emenda",
+      "title": "Parecer CLJ nº 170/2025"
+    }
+  ],
+  "date": "2024-06-17",
+  "description": "Estabelece a obrigatoriedade para os estabelecimentos da Rede Municipal de Saúde de orientar e esclarecer as gestantes sobre os riscos e as consequências do procedimento abortivo.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F153791_texto_integral.pdf",
+      "filename": "153791_texto_integral.pdf",
+      "size": "276.1 KB"
+    }
+  ],
+  "id": "153791",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2025-08-26 14:12:51",
+      "deadline": null,
+      "description": "<p>REJEITADO, EM REUNI&Atilde;O PLEN&Aacute;RIA DO DIA 26/08/2025.&nbsp;</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F465061_tram.pdf",
+          "filename": "465061_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Proposição rejeitada / arquivada"
+    },
+    {
+      "date": "2025-08-07 11:31:14",
+      "deadline": null,
+      "description": "<p>Recebido parecer N&ordm; 170/2025 - CLJ, pela aprova&ccedil;&atilde;o com emenda.&nbsp;</p>\r\n<p>Aguardando CDDM.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F460341_tram.pdf",
+          "filename": "460341_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2024-11-13 10:46:23",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 109/2024-CS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ E CDDM.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F390734_tram.pdf",
+          "filename": "390734_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2024-06-17 14:03:11",
+      "deadline": "2024-07-02",
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 17/06/2024 EM REUNI&Atilde;O PLEN&Aacute;RIA. AGUARDANDO PRAZO DE EMENDAS (PRAZO FINAL: 02/07/2024).</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F359552_tram.pdf",
+          "filename": "359552_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2024-06-17 07:57:05",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 14/06/2024 15:34:01. Matéria incorporada em 17/06/2024 07:57:05, sob protocolo nº 13260/2024</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F359459_tram.pdf",
+          "filename": "359459_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "13260/2024",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=153791",
+  "signedProposition": {
+    "checksum": "P172181040/52272",
+    "cod_proposicao": 52272,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F52272_signed.pdf",
+    "filename": "52272_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 147/2024",
+  "voteResult": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@sessoes/1284",
+      "cod_ordem": 86380,
+      "cod_sessao_plen": 1284,
+      "date": "2025-08-26",
+      "description": "46ª Reunião Ordinária",
+      "fase_nome": "Pauta",
+      "origem": "ordem_dia",
+      "quorum": "Maioria simples",
+      "result": [
+        {
+          "absent": 0,
+          "abstention": 0,
+          "contrary": 15,
+          "favorable": 12
+        }
+      ],
+      "resultModalUrl": "https://e-processo.recife.pe.leg.br/consultas/sessao_plenaria/sessao_plenaria_mostrar_painel_proc?cod_sessao_plen=1284&cod_ordem=86380&cod_materia=153791&tipo_materia=ordemdia&modal=1",
+      "tipo_materia": "ordemdia",
+      "title": "Rejeitada",
+      "turn": "1ª Discussão",
+      "votingType": "Simbólica"
+    }
+  ]
+}

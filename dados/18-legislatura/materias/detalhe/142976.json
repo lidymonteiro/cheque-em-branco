@@ -1,0 +1,146 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/142976",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Marco Aurélio Filho"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/46",
+          "@type": "Comissão",
+          "description": "CDHC",
+          "title": "Comissão de Direitos Humanos e Cidadania",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=46"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-12-23",
+      "description": "Relatoria de Joselito Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2858_parecer.pdf",
+          "filename": "2858_parecer.pdf",
+          "size": "407.2 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CDHC nº 24/2024"
+    }
+  ],
+  "date": "2023-08-21",
+  "description": "Estabelece medidas de proteção e segurança aos entregadores que prestam serviço por intermédio de empresa de aplicativo em condomínios do\r\nmunicípio do Recife.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F142976_texto_integral.pdf",
+      "filename": "142976_texto_integral.pdf",
+      "size": "237.3 KB"
+    }
+  ],
+  "id": "142976",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-05 11:14:00",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>\r\n<p>\"ART. 242. AS PROPOSI&Ccedil;&Otilde;ES EM TRAMITA&Ccedil;&Atilde;O QUE, AT&Eacute; A &Uacute;LTIMA REUNI&Atilde;O ORDIN&Aacute;RIA DE UMA LEGISLATURA, N&Atilde;O TENHAM SIDO AINDA DELIBERADAS SER&Atilde;O ARQUIVADAS NA &Uacute;LTIMA REUNI&Atilde;O ORDIN&Aacute;RIA DO ANO SUBSEQUENTE, SE ASSIM AINDA PERMANECEREM.\"</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506219_tram.pdf",
+          "filename": "506219_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2024-12-23 10:34:51",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER CDHC N&ordm; 24/2024 PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ E SEGURAN&Ccedil;A CIDAD&Atilde;.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F395623_tram.pdf",
+          "filename": "395623_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-08-21 13:55:40",
+      "deadline": "2023-09-04",
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 21/08/2023. AGUARDANDO PRAZO DE EMENDAS. (PRAZO FINAL: 04/09/2023)</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F304961_tram.pdf",
+          "filename": "304961_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2023-08-21 09:23:45",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 21/08/2023 09:17:49. Matéria incorporada em 21/08/2023 09:23:45, sob protocolo nº 13699/2023</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F304934_tram.pdf",
+          "filename": "304934_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "13699/2023",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=142976",
+  "signedProposition": {
+    "checksum": "P655813867/53803",
+    "cod_proposicao": 53803,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F53803_signed.pdf",
+    "filename": "53803_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 191/2023",
+  "voteResult": []
+}

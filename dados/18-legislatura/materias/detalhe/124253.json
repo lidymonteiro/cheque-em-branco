@@ -1,0 +1,91 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/124253",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=124253&modal=1",
+  "amendment": [],
+  "attached": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109060",
+      "@type": "Materia",
+      "annexationDate": "2022-04-20",
+      "description": "ASSEGURA AOS USUÁRIOS DO TRANSPORTE COLETIVO MUNICIPAL COM DEFICIÊNCIA OU MOBILIDADE REDUZIDA O DIREITO DE DESEMBARQUE ENTRE AS PARADAS OBRIGATÓRIAS DO TRANSPORTE PÚBLICO DE PASSAGEIROS.\r\n",
+      "id": "109060",
+      "title": "Projeto de Lei Ordinária nº 234/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2022-04-20",
+  "description": "Veto Total ao PLO 234/2021 de autoria do ver Fabiano Ferraz que Assegura aos usuários do transporte coletivo municipal com deficiência ou mobilidade reduzida o direito de desembarque entre as paradas obrigatórias do transporte público de passageiros. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F124253_texto_integral.pdf",
+      "filename": "124253_texto_integral.pdf",
+      "size": "708.2 KB"
+    }
+  ],
+  "id": "124253",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-02-07 14:30:00",
+      "deadline": null,
+      "description": "<p>Of&iacute;cio GP/SEGOV n&ordm; 23/2022 comunicando Veto Total n&ordm; 12/2022 ao PLO 234/21 encaminhado para an&aacute;lise da Comiss&atilde;o de Legisla&ccedil;&atilde;o e Justi&ccedil;a.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F259579_tram.pdf",
+          "filename": "259579_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Distribuído para as Comissões"
+    },
+    {
+      "date": "2022-04-20 10:45:57",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 20/04/2022 às 10h45 - protocolo nº 5256/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F217314_tram.pdf",
+          "filename": "217314_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "5256/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=124253",
+  "substitute": [],
+  "title": "Veto nº 12/2022",
+  "voteResult": []
+}

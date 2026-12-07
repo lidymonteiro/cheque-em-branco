@@ -1,0 +1,123 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/112395",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115275",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA sobre o Projeto de\r\nResolução(PRES) nº 27/2021 “Institui, No\r\nÂmbito Da Câmara Municipal Do Recife, A\r\n“Frente Parlamentar Para Discussão Acerca\r\nDa Concessão Do Porte De Arma De Fogo\r\nAos Agentes De Segurança Do Município Do\r\nRecife.” pela Aprovação.\r\n",
+      "id": "115275",
+      "isVeto": false,
+      "title": "Parecer nº 705/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fabiano Ferraz"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-08-25",
+  "description": "INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A “FRENTE PARLAMENTAR PARA DISCUSSÃO\r\nACERCA DA CONCESSÃO DO PORTE DE ARMA DE FOGO AOS AGENTES DE SEGURANÇA DO MUNICÍPIO DO\r\nRECIFE\".",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F112395_texto_integral.pdf",
+      "filename": "112395_texto_integral.pdf",
+      "size": "423.9 KB"
+    }
+  ],
+  "id": "112395",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-11-09 00:00:00",
+      "deadline": null,
+      "description": "<p>RETIRADO PELO AUTOR EM 09/11/2021. (MEMORANDO N&ordm; 46/2021)</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F170133_tram.pdf",
+          "filename": "170133_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Retirado pelo autor / arquivado"
+    },
+    {
+      "date": "2021-10-25 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 705/21-CLJ PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CSC.</p>",
+      "destinationUnit": "Comissão de Segurança Cidadã",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F164260_tram.pdf",
+          "filename": "164260_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-30 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 30/08/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 31/08/2021 ATÉ 14/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=112395",
+  "substitute": [],
+  "title": "Projeto de Resolução nº 27/2021",
+  "voteResult": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@sessoes/389",
+      "cod_ordem": 36231,
+      "cod_sessao_plen": 389,
+      "date": "2021-10-26",
+      "description": "64ª Reunião Ordinária",
+      "fase_nome": "Pauta",
+      "origem": "ordem_dia",
+      "quorum": "Maioria simples",
+      "result": [
+        {
+          "absent": 0,
+          "abstention": 0,
+          "contrary": 0,
+          "favorable": 0
+        }
+      ],
+      "resultModalUrl": "https://e-processo.recife.pe.leg.br/consultas/sessao_plenaria/sessao_plenaria_mostrar_painel_proc?cod_sessao_plen=389&cod_ordem=36231&cod_materia=112395&tipo_materia=ordemdia&modal=1",
+      "tipo_materia": "ordemdia",
+      "title": "64ª Reunião Ordinária",
+      "turn": "Discussão Única",
+      "votingType": "Simbólica"
+    }
+  ]
+}

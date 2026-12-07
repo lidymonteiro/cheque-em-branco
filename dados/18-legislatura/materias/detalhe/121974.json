@@ -1,0 +1,334 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/121974",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/122572",
+      "@type": "Materia",
+      "description": "Pela APROVAÇÃO, com emendas modificativas e emenda aditiva da Relatoria ao PLE 07/2022.",
+      "id": "122572",
+      "isVeto": false,
+      "title": "Aditamento a Parecer nº 1/2022"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/50",
+          "@type": "Comissão",
+          "description": "CFO",
+          "title": "Comissão de Finanças e Orçamento",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=50"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-16",
+      "description": "Relatoria de Samuel Salazar",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F104_parecer.pdf",
+          "filename": "104_parecer.pdf",
+          "size": "1021.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CFO nº 38/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-16",
+      "description": "Relatoria de Felipe Francismar",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F108_parecer.pdf",
+          "filename": "108_parecer.pdf",
+          "size": "622.6 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 64/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/57",
+          "@type": "Comissão",
+          "description": "CDDM",
+          "title": "Comissão de Defesa dos Direitos da Mulher",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=57"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-17",
+      "description": "Relatoria de Cida Pedrosa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F121_parecer.pdf",
+          "filename": "121_parecer.pdf",
+          "size": "325.9 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CDDM nº 7/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/54",
+          "@type": "Comissão",
+          "description": "CPPJ",
+          "title": "Comissão de Políticas Públicas da Juventude",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=54"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-18",
+      "description": "Relatoria de Felipe Alecrim",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F130_parecer.pdf",
+          "filename": "130_parecer.pdf",
+          "size": "1 MB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CPPJ nº 1/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-25",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F175_parecer.pdf",
+          "filename": "175_parecer.pdf",
+          "size": "337.8 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 54/2022"
+    }
+  ],
+  "date": "2022-03-10",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 1722,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1722",
+      "num_norma": 18908,
+      "sgl_norma": "LEI",
+      "title": "LEI 18908/2022"
+    }
+  ],
+  "description": "Institui e disciplina o Auxílio Municipal denominado \"Cria Esperança\", destinado a beneficiar órfãos e órfãs vítimas do feminicídio. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F121974_texto_integral.pdf",
+      "filename": "121974_texto_integral.pdf",
+      "size": "1.6 MB"
+    }
+  ],
+  "id": "121974",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-04-01 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.908/2022, SANCIONADA PARCIALMENTE EM 06/04/2022, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 47, DE 07/04/2022.</p>\r\n<p>ARQUIVADO ORIGINAL DA PROPOSI&Ccedil;&Atilde;O NO AUT&Oacute;GRAFOS DO EXERC&Iacute;CIO DE 2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F214378_tram.pdf",
+          "filename": "214378_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado parcialmente"
+    },
+    {
+      "date": "2022-03-29 00:00:00",
+      "deadline": "2022-04-20",
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 196/2022-CMR, RECEBIDO EM 29/03/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F212522_tram.pdf",
+          "filename": "212522_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-03-22 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER N&ordm; 54/2022 DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O APROVADO NO PROLONGAMENTO DA ORDEM DO DIA DA REUNI&Atilde;O EXTRAORDIN&Aacute;RIA DO DIA 22/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F210173_tram.pdf",
+          "filename": "210173_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2022-03-22 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; e 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 22/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F209471_tram.pdf",
+          "filename": "209471_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-03-17 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECERES N&ordm; 38/22-CFO, N&ordm; 64/22-CLJ, E N&ordm; 07/22-CDDM, TODOS PELA APROVA&Ccedil;&Atilde;O.&nbsp;</p>\r\n<p>AGUARDANDO CPPJ</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208527_tram.pdf",
+          "filename": "208527_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-03-16 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECERES N&ordm; 38/22-CFO E N&ordm; 64/22-CLJ, AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CPPJ E DIREITOS DA MULHER.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208361_tram.pdf",
+          "filename": "208361_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-03-14 00:00:00",
+      "deadline": null,
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 14/03/2022. DISPENSADO O PRAZO PARA RECEBIMENTO DE EMENDAS.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208085_tram.pdf",
+          "filename": "208085_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2022-03-10 07:57:28",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 10/03/2022 às 07h57 - protocolo nº 2764/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F206004_tram.pdf",
+          "filename": "206004_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Urgência",
+  "processingRegime_id": "2",
+  "protocol": "2764/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=121974",
+  "signedProposition": {
+    "checksum": "P3536365078/10850",
+    "cod_proposicao": 10850,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F10850_signed.pdf",
+    "filename": "10850_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 7/2022",
+  "voteResult": []
+}

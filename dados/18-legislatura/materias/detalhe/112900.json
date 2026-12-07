@@ -1,0 +1,99 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/112900",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116883",
+      "@type": "Materia",
+      "description": "Da Comissão de Legislação e Justiça sobre o PLO 308/2021, que INSTITUI, NO ÂMBITO DO MUNICÍPIO DO RECIFE, O “PROGRAMA DE TRANSPARÊNCIA PÚBLICA DAS DOAÇÕES EFETUADAS AO PODER EXECUTIVO”; pela REJEIÇÃO.\r\n",
+      "id": "116883",
+      "isVeto": false,
+      "title": "Parecer nº 821/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-09-08",
+  "description": "INSTITUI, NO ÂMBITO DO MUNICÍPIO DO RECIFE, O &amp;#8220;PROGRAMA DE TRANSPARÊNCIA PÚBLICA DAS DOAÇÕES EFETUADAS AO PODER EXECUTIVO&amp;#8221;.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F112900_texto_integral.pdf",
+      "filename": "112900_texto_integral.pdf",
+      "size": "943.9 KB"
+    }
+  ],
+  "id": "112900",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-12 10:36:06",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506832_tram.pdf",
+          "filename": "506832_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 821/21-CLJ PELA <span style=\"color: #e03e2d;\">REJEI&Ccedil;&Atilde;O</span>.</p>\r\n<p>AGUARDANDO CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176737_tram.pdf",
+          "filename": "176737_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-13 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 13/09/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 14/09/2021 ATÉ 27/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=112900",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 308/2021",
+  "voteResult": []
+}

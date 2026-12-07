@@ -1,0 +1,833 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/138424",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Ivan Moraes"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-08-23",
+      "description": "Relatoria de Zé Neto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1604_parecer.pdf",
+          "filename": "1604_parecer.pdf",
+          "size": "974.2 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 180/2023"
+    }
+  ],
+  "date": "2023-05-08",
+  "derivedNorm": [
+    {
+      "ano_norma": 2023,
+      "cod_norma": 374,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=374",
+      "num_norma": 1099,
+      "sgl_norma": "DL",
+      "title": "DL 1099/2023"
+    }
+  ],
+  "description": "Concede o Título de Cidadão do Recife ao musicista Juliano Holanda.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F138424_texto_integral.pdf",
+      "filename": "138424_texto_integral.pdf",
+      "size": "183.8 KB"
+    }
+  ],
+  "id": "138424",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-09-14 09:57:14",
+      "deadline": null,
+      "description": "<p>DECRETO LEGISLATIVO N&ordm; 1099/23, PROMULGADO EM 11/09/2023, PUBLICADO NO DI&Aacute;RIO OFICIAL N&ordm; 119 DE 14/09/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F310330_tram.pdf",
+          "filename": "310330_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2023-09-11 14:31:12",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA NA ORDEM DO DIA REALIZADA EM 11/09/2023.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F309411_tram.pdf",
+          "filename": "309411_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2023-08-23 17:14:36",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 180/2023-CLJ PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CECTE.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F306142_tram.pdf",
+          "filename": "306142_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-05-09 16:28:27",
+      "deadline": "2023-05-23",
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 09/05/2023. AGUARDANDO PRAZO DE EMENDAS. (PRAZO FINAL: 23/05/2023)</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F282331_tram.pdf",
+          "filename": "282331_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2023-05-08 13:00:04",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 08/05/2023 12:54:23. Matéria incorporada em 08/05/2023 13:00:04, sob protocolo nº 7277/2023</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F281792_tram.pdf",
+          "filename": "281792_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "7277/2023",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=138424",
+  "signedProposition": {
+    "checksum": "P3416487760/35851",
+    "cod_proposicao": 35851,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F35851_signed.pdf",
+    "filename": "35851_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 18/2023",
+  "voteResult": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@sessoes/811",
+      "cod_ordem": 64059,
+      "cod_sessao_plen": 811,
+      "date": "2023-09-11",
+      "description": "51ª Reunião Ordinária",
+      "fase_nome": "Pauta",
+      "origem": "ordem_dia",
+      "quorum": "Maioria qualificada - 3/5",
+      "result": [
+        {
+          "absent": 27,
+          "abstention": 0,
+          "contrary": 0,
+          "favorable": 12,
+          "presidency": 0
+        }
+      ],
+      "resultModalUrl": "https://e-processo.recife.pe.leg.br/consultas/sessao_plenaria/sessao_plenaria_mostrar_painel_proc?cod_sessao_plen=811&cod_ordem=64059&cod_materia=138424&tipo_materia=ordemdia&modal=1",
+      "tipo_materia": "ordemdia",
+      "title": "Aprovado",
+      "turn": "Discussão Única",
+      "votes": [
+        {
+          "absent": [
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/8",
+              "@type": "Vereador",
+              "description": "Eduardo Marques",
+              "nome_exibicao": "Eduardo Marques",
+              "nome_exibicao_partido": "Eduardo Marques",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Eduardo Marques",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/42",
+              "@type": "Vereador",
+              "description": "Osmar Ricardo Cabral Barreto",
+              "nome_exibicao": "Osmar Ricardo",
+              "nome_exibicao_partido": "Osmar Ricardo",
+              "party": [
+                {
+                  "title": "Partido dos Trabalhadores",
+                  "token": "PT"
+                }
+              ],
+              "title": "Osmar Ricardo",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/111",
+              "@type": "Vereador",
+              "description": "Luiz Eustáquio ",
+              "nome_exibicao": "Luiz Eustáquio",
+              "nome_exibicao_partido": "Luiz Eustáquio",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Luiz Eustáquio",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/123",
+              "@type": "Vereador",
+              "description": "Aline Mariano",
+              "nome_exibicao": "Aline Mariano",
+              "nome_exibicao_partido": "Aline Mariano",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Aline Mariano",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/127",
+              "@type": "Vereador",
+              "description": "Gilberto Alves",
+              "nome_exibicao": "Gilberto Alves",
+              "nome_exibicao_partido": "Gilberto Alves",
+              "party": [
+                {
+                  "title": "Partido Renovação Democrática ",
+                  "token": "PRD"
+                }
+              ],
+              "title": "Gilberto Alves",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/130",
+              "@type": "Vereador",
+              "description": "Jairo Brito",
+              "nome_exibicao": "Jairo Britto",
+              "nome_exibicao_partido": "Jairo Britto",
+              "party": [
+                {
+                  "title": "Partido dos Trabalhadores",
+                  "token": "PT"
+                }
+              ],
+              "title": "Jairo Britto",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/145",
+              "@type": "Vereador",
+              "description": "Aderaldo Pinto",
+              "nome_exibicao": "Aderaldo Pinto",
+              "nome_exibicao_partido": "Aderaldo Pinto",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Aderaldo Pinto",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/155",
+              "@type": "Vereador",
+              "description": "Michele Collins",
+              "nome_exibicao": "Michele Collins",
+              "nome_exibicao_partido": "Michele Collins",
+              "party": [
+                {
+                  "title": "Partido Progressista",
+                  "token": "PP"
+                }
+              ],
+              "title": "Michele Collins",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/163",
+              "@type": "Vereador",
+              "description": "Fred Ferreira",
+              "nome_exibicao": "Fred Ferreira",
+              "nome_exibicao_partido": "Fred Ferreira",
+              "party": [
+                {
+                  "title": "Partido Liberal",
+                  "token": "PL"
+                }
+              ],
+              "title": "Fred Ferreira",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/165",
+              "@type": "Vereador",
+              "description": "Ana Lúcia do Rego Ferreira",
+              "nome_exibicao": "Professora Ana Lúcia",
+              "nome_exibicao_partido": "Professora Ana Lúcia",
+              "party": [
+                {
+                  "title": "Republicanos",
+                  "token": "REP"
+                }
+              ],
+              "title": "Professora Ana Lúcia",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/167",
+              "@type": "Vereador",
+              "description": "Chico Kiko",
+              "nome_exibicao": "Chico Kiko",
+              "nome_exibicao_partido": "Chico Kiko",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Chico Kiko",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/168",
+              "@type": "Vereador",
+              "description": "Alcides Teixeira Neto",
+              "nome_exibicao": "Alcides Teixeira Neto",
+              "nome_exibicao_partido": "Alcides Teixeira Neto",
+              "party": [
+                {
+                  "title": "AVANTE",
+                  "token": "Avante"
+                }
+              ],
+              "title": "Alcides Teixeira Neto",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/170",
+              "@type": "Vereador",
+              "description": "Ivan Moraes",
+              "nome_exibicao": "Ivan Moraes",
+              "nome_exibicao_partido": "Ivan Moraes",
+              "party": [
+                {
+                  "title": "Partido Socialismo e Leberdade",
+                  "token": "PSOL"
+                }
+              ],
+              "title": "Ivan Moraes",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/171",
+              "@type": "Vereador",
+              "description": "Inaldo Gerson Pereira Freires",
+              "nome_exibicao": "Júnior Bocão",
+              "nome_exibicao_partido": "Júnior Bocão",
+              "party": [
+                {
+                  "title": "Partido Social Democrata",
+                  "token": "PSD"
+                }
+              ],
+              "title": "Júnior Bocão",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/172",
+              "@type": "Vereador",
+              "description": "Hélio Guabiraba",
+              "nome_exibicao": "Hélio Guabiraba",
+              "nome_exibicao_partido": "Hélio Guabiraba",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Hélio Guabiraba",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/177",
+              "@type": "Vereador",
+              "description": "Samuel Salazar",
+              "nome_exibicao": "Samuel Salazar",
+              "nome_exibicao_partido": "Samuel Salazar",
+              "party": [
+                {
+                  "title": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+                  "token": "MDB"
+                }
+              ],
+              "title": "Samuel Salazar",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/404",
+              "@type": "Vereador",
+              "description": "Joselito Ferreira",
+              "nome_exibicao": "Joselito Ferreira",
+              "nome_exibicao_partido": "Joselito Ferreira",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Joselito Ferreira",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/407",
+              "@type": "Vereador",
+              "description": "Paulo Muniz",
+              "nome_exibicao": "Paulo Muniz",
+              "nome_exibicao_partido": "Paulo Muniz",
+              "party": [
+                {
+                  "title": "Partido Liberal",
+                  "token": "PL"
+                }
+              ],
+              "title": "Paulo Muniz",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/409",
+              "@type": "Vereador",
+              "description": "Tadeu Calheiros",
+              "nome_exibicao": "Tadeu Calheiros",
+              "nome_exibicao_partido": "Tadeu Calheiros",
+              "party": [
+                {
+                  "title": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+                  "token": "MDB"
+                }
+              ],
+              "title": "Tadeu Calheiros",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/411",
+              "@type": "Vereador",
+              "description": "Felipe Alecrim",
+              "nome_exibicao": "Felipe Alecrim",
+              "nome_exibicao_partido": "Felipe Alecrim",
+              "party": [
+                {
+                  "title": "Novo",
+                  "token": "NOVO"
+                }
+              ],
+              "title": "Felipe Alecrim",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/413",
+              "@type": "Vereador",
+              "description": "Alcides Cardoso",
+              "nome_exibicao": "Alcides Cardoso",
+              "nome_exibicao_partido": "Alcides Cardoso",
+              "party": [
+                {
+                  "title": "Partido Liberal",
+                  "token": "PL"
+                }
+              ],
+              "title": "Alcides Cardoso",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/416",
+              "@type": "Vereador",
+              "description": "Doduel Varela",
+              "nome_exibicao": "Doduel Varela",
+              "nome_exibicao_partido": "Doduel Varela",
+              "party": [
+                {
+                  "title": "Partido Social Democrata",
+                  "token": "PSD"
+                }
+              ],
+              "title": "Doduel Varela",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/417",
+              "@type": "Vereador",
+              "description": "Prof Mirinho",
+              "nome_exibicao": "Prof Mirinho",
+              "nome_exibicao_partido": "Prof Mirinho",
+              "party": [
+                {
+                  "title": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+                  "token": "MDB"
+                }
+              ],
+              "title": "Prof Mirinho",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/420",
+              "@type": "Vereador",
+              "description": "Marcos Antônio Gomes da Silva Júnior",
+              "nome_exibicao": "Marcos di Bria Júnior",
+              "nome_exibicao_partido": "Marcos di Bria Júnior",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Marcos di Bria Júnior",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/422",
+              "@type": "Vereador",
+              "description": "Ronaldo Lopes",
+              "nome_exibicao": "Ronaldo Lopes",
+              "nome_exibicao_partido": "Ronaldo Lopes",
+              "party": [
+                {
+                  "title": "Partido Progressista",
+                  "token": "PP"
+                }
+              ],
+              "title": "Ronaldo Lopes",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/423",
+              "@type": "Vereador",
+              "description": "Victor André Gomes Cavalcanti Batista",
+              "nome_exibicao": "Victor André Gomes",
+              "nome_exibicao_partido": "Victor André Gomes",
+              "party": [
+                {
+                  "title": "Partido Verde",
+                  "token": "PV"
+                }
+              ],
+              "title": "Victor André Gomes",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/425",
+              "@type": "Vereador",
+              "description": "Ebinho Florêncio",
+              "nome_exibicao": "Ebinho Florêncio",
+              "nome_exibicao_partido": "Ebinho Florêncio",
+              "party": [
+                {
+                  "title": "Rede",
+                  "token": "REDE"
+                }
+              ],
+              "title": "Ebinho Florêncio",
+              "vote": "Ausente",
+              "voting_id": "38608"
+            }
+          ],
+          "abstention": [],
+          "contrary": [],
+          "favorable": [
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/108",
+              "@type": "Vereador",
+              "description": "Almir Fernando",
+              "nome_exibicao": "Almir Fernando",
+              "nome_exibicao_partido": "Almir Fernando",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Almir Fernando",
+              "vote": "Sim",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/148",
+              "@type": "Vereador",
+              "description": "Davi Muniz",
+              "nome_exibicao": "Davi Muniz",
+              "nome_exibicao_partido": "Davi Muniz",
+              "party": [
+                {
+                  "title": "Partido Social Democrata",
+                  "token": "PSD"
+                }
+              ],
+              "title": "Davi Muniz",
+              "vote": "Sim",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/150",
+              "@type": "Vereador",
+              "description": "Eriberto Rafael",
+              "nome_exibicao": "Eriberto Rafael",
+              "nome_exibicao_partido": "Eriberto Rafael",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Eriberto Rafael",
+              "vote": "Sim",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/152",
+              "@type": "Vereador",
+              "description": "Felipe Francismar",
+              "nome_exibicao": "Felipe Francismar",
+              "nome_exibicao_partido": "Felipe Francismar",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Felipe Francismar",
+              "vote": "Sim",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/158",
+              "@type": "Vereador",
+              "description": "Wilton Brito",
+              "nome_exibicao": "Wilton Brito",
+              "nome_exibicao_partido": "Wilton Brito",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Wilton Brito",
+              "vote": "Sim",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/160",
+              "@type": "Vereador",
+              "description": "Romero Jatobá Cavalcanti Neto",
+              "nome_exibicao": "Romerinho Jatobá",
+              "nome_exibicao_partido": "Romerinho Jatobá",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Romerinho Jatobá",
+              "vote": "Sim",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/166",
+              "@type": "Vereador",
+              "description": "Rinaldo Júnior",
+              "nome_exibicao": "Rinaldo Júnior",
+              "nome_exibicao_partido": "Rinaldo Júnior",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Rinaldo Júnior",
+              "vote": "Sim",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/406",
+              "@type": "Vereador",
+              "description": "Liana Cirne",
+              "nome_exibicao": "Liana Cirne",
+              "nome_exibicao_partido": "Liana Cirne",
+              "party": [
+                {
+                  "title": "Partido dos Trabalhadores",
+                  "token": "PT"
+                }
+              ],
+              "title": "Liana Cirne",
+              "vote": "Sim",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/408",
+              "@type": "Vereador",
+              "description": "Marco Aurélio Filho",
+              "nome_exibicao": "Marco Aurélio Filho",
+              "nome_exibicao_partido": "Marco Aurélio Filho",
+              "party": [
+                {
+                  "title": "Partido Verde",
+                  "token": "PV"
+                }
+              ],
+              "title": "Marco Aurélio Filho",
+              "vote": "Sim",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/414",
+              "@type": "Vereador",
+              "description": "Cida Pedrosa",
+              "nome_exibicao": "Cida Pedrosa",
+              "nome_exibicao_partido": "Cida Pedrosa",
+              "party": [
+                {
+                  "title": "Partido Comunista do Brasil",
+                  "token": "PCdoB"
+                }
+              ],
+              "title": "Cida Pedrosa",
+              "vote": "Sim",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/415",
+              "@type": "Vereador",
+              "description": "José Lourenço de Sobral Neto",
+              "nome_exibicao": "Zé Neto",
+              "nome_exibicao_partido": "Zé Neto",
+              "party": [
+                {
+                  "title": "Partido Socialista Brasileiro",
+                  "token": "PSB"
+                }
+              ],
+              "title": "Zé Neto",
+              "vote": "Sim",
+              "voting_id": "38608"
+            },
+            {
+              "@id": "https://e-processo.recife.pe.leg.br/@@vereadores/424",
+              "@type": "Vereador",
+              "description": "Elaine Cristina",
+              "nome_exibicao": "Elaine Cristina",
+              "nome_exibicao_partido": "Elaine Cristina",
+              "party": [
+                {
+                  "title": "Partido Socialismo e Leberdade",
+                  "token": "PSOL"
+                }
+              ],
+              "title": "Elaine Cristina",
+              "vote": "Sim",
+              "voting_id": "38608"
+            }
+          ],
+          "presidency": []
+        }
+      ],
+      "votingType": "Nominal"
+    }
+  ]
+}

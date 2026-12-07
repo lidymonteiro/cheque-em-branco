@@ -1,0 +1,291 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/108564",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110509",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE. PROJETO DE LEI ORDINÁRIA\r\nNº 210/2021, QUE &#8220;DISPÕE SOBRE CONCESSÃO DE\r\nPRIORIDADE NO ATENDIMENTO AOS USUÁRIOS\r\nPORTADORES DE DIABETES, NA REALIZAÇÃO DE\r\nEXAMES MÉDICOS EM JEJUM TOTAL, NAS UNIDADES\r\nDE SAÚDE DO MUNICÍPIO DO RECIFE&#8221;. PELA APROVAÇÃO.",
+      "id": "110509",
+      "isVeto": false,
+      "title": "Parecer nº 376/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Andreza Romero"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-06-06",
+      "description": "Relatoria de Michele Collins",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1466_parecer.pdf",
+          "filename": "1466_parecer.pdf",
+          "size": "1 MB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 133/2023"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-09-27",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1729_parecer.pdf",
+          "filename": "1729_parecer.pdf",
+          "size": "648.8 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 96/2023"
+    }
+  ],
+  "date": "2021-06-10",
+  "derivedNorm": [
+    {
+      "ano_norma": 2023,
+      "cod_norma": 1387,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1387",
+      "num_norma": 19109,
+      "sgl_norma": "LEI",
+      "title": "LEI 19109/2023"
+    }
+  ],
+  "description": "DISPÕE SOBRE CONCESSÃO DE PRIORIDADE NO ATENDIMENTO AOS USUÁRIOS PORTADORES DE DIABETES, NA REALIZAÇÃO DE EXAMES MÉDICOS EM JEJUM TOTAL, NAS UNIDADES DE SAÚDE DO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F108564_texto_integral.pdf",
+      "filename": "108564_texto_integral.pdf",
+      "size": "815.7 KB"
+    }
+  ],
+  "id": "108564",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-10-19 09:49:31",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.109/2023, SANCIONADA EM 17/10/2023, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 136, DE 19/10/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F315892_tram.pdf",
+          "filename": "315892_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2023-09-27 12:10:19",
+      "deadline": null,
+      "description": "<p>Parecer CR 96/2023 incorporado em 27/09/2023 as 12:10</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F313022_tram.pdf",
+          "filename": "313022_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2023-09-25 09:48:00",
+      "deadline": "2023-10-18",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 604/2023-CMR, RECEBIDO EM 25/09/2023 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 18/10/2023.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F315891_tram.pdf",
+          "filename": "315891_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2023-09-19 14:39:58",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER DE REDA&Ccedil;&Atilde;O N&ordm; 95/2023 EM DISCUSS&Atilde;O &Uacute;NICA NO PROLONGAMENTO DA ORDEM DO DIA 19/09/2023.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F311455_tram.pdf",
+          "filename": "311455_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2023-09-19 14:39:22",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 19/09/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F311454_tram.pdf",
+          "filename": "311454_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-09-18 13:50:23",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 18/09/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F310758_tram.pdf",
+          "filename": "310758_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-06-06 12:19:40",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECERES N&ordm; 376/21-CS e N&ordm; 133/2023-CLJ, AMBOS PELA APROVA&Ccedil;&Atilde;O.<br /><br />AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F291424_tram.pdf",
+          "filename": "291424_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-07-28 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 376/21-CS OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-14 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 14/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 15/06/2021 A 29/06/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2021-06-14 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 14/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 15/06/2021 A 29/06/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2021-06-14 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 14/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 15/06/2021 A 29/06/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2021-06-14 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 14/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 15/06/2021 A 29/06/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=108564",
+  "signedProposition": {
+    "checksum": "P4522959/32633",
+    "cod_proposicao": 32633,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F32633_signed.pdf",
+    "filename": "32633_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 210/2021",
+  "voteResult": []
+}

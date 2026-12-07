@@ -1,0 +1,92 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107903",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110568",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E\r\nESPORTES SOBRE O PROJETO DE LEI ORDINÁRIA Nº 188/2021,\r\nQUE &#8220;ALTERA A META 4 DO ANEXO DA LEI MUNICIPAL Nº 18.147,\r\nDE 22 DE JUNHO DE 2015, QUE APROVA O PLANO MUNICIPAL DE\r\nEDUCAÇÃO&#8221;. PELA APROVAÇÃO. ",
+      "id": "110568",
+      "isVeto": false,
+      "title": "Parecer nº 401/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-31",
+  "description": "ALTERA A META 4 DO ANEXO DA LEI MUNICIPAL Nº 18.147, DE 22 DE JUNHO DE 2015, QUE APROVA O PLANO MUNICIPAL DE EDUCAÇÃO.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F107903_texto_integral.pdf",
+      "filename": "107903_texto_integral.pdf",
+      "size": "954.2 KB"
+    }
+  ],
+  "id": "107903",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:40:24",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506982_tram.pdf",
+          "filename": "506982_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-07-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 401/21-CECTE PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-31 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 31/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 01/06/2021 À 15/06/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107903",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 188/2021",
+  "voteResult": []
+}

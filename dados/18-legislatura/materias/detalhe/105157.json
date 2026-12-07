@@ -1,0 +1,230 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105157",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=105157&modal=1",
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/106918",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE SOBRE O PLO 91/2021, QUE ASSEGURA A INSERÇÃO DE MENSAGENS DE INCENTIVO À DOAÇÃO DE SANGUE EM NOTIFICAÇÕES, BOLETOS E DEMAIS CORRESPONDÊNCIAS EMITIDAS PELA ADMINISTRAÇÃO DIRETA E INDIRETA, PELAS CONCESSIONÁRIAS MUNICIPAIS E PELAS EMPRESAS TERCEIRIZADAS PRESTADORAS DE SERVIÇOS PÚBLICOS PARA O MUNICÍPIO DO RECIFE, DE AUTORIA DA VEREADORA ANA LÚCIA. PELA APROVAÇÃO.",
+      "id": "106918",
+      "isVeto": false,
+      "title": "Parecer nº 147/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107504",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 91/2021, QUE ASSEGURA A INSERÇÃO DE MENSAGENS DE INCENTIVO À DOAÇÃO DE SANGUE EM NOTIFICAÇÕES, BOLETOS E DEMAIS CORRESPONDÊNCIAS EMITIDAS PELA ADMINISTRAÇÃO DIRETA E INDIRETA, PELAS CONCESSIONÁRIAS MUNICIPAIS E PELAS EMPRESAS TERCEIRIZADAS PRESTADORAS DE SERVIÇOS PÚBLICOS PARA O MUNICÍPIO DO RECIFE, PELA APROVAÇÃO.",
+      "id": "107504",
+      "isVeto": false,
+      "title": "Parecer nº 183/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108936",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE LEI\r\nORDINÁRIA Nº 091/2021, QUE &#8220;ASSEGURA A\r\nINSERÇÃO DE MENSAGENS DE INCENTIVO À\r\nDOAÇÃO DE SANGUE EM NOTIFICAÇÕES,\r\nBOLETOS E DEMAIS CORRESPONDÊNCIAS\r\nEMITIDAS PELA ADMINISTRAÇÃO DIRETA E\r\nINDIRETA, PELAS CONCESSIONÁRIAS\r\nMUNICIPAIS E PELAS EMPRESAS\r\nTERCEIRIZADAS E PRESTADORAS DE\r\nSERVIÇOS PÚBLICOS PARA O MUNICÍPIO DE\r\nRECIFE&#8221;. PELA APROVAÇÃO",
+      "id": "108936",
+      "isVeto": false,
+      "title": "Parecer nº 279/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-06-01",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1445_parecer.pdf",
+          "filename": "1445_parecer.pdf",
+          "size": "371.8 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 44/2023"
+    }
+  ],
+  "date": "2021-04-06",
+  "description": "ASSEGURA A INSERÇÃO DE MENSAGENS DE INCENTIVO À DOAÇÃO DE SANGUE EM NOTIFICAÇÕES, BOLETOS E DEMAIS CORRESPONDÊNCIAS EMITIDAS PELA ADMINISTRAÇÃO DIRETA E INDIRETA, PELAS CONCESSIONÁRIAS MUNICIPAIS E PELAS EMPRESAS TERCEIRIZADAS PRESTADORAS DE SERVIÇOS PÚBLICOS PARA O MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105157_texto_integral.pdf",
+      "filename": "105157_texto_integral.pdf",
+      "size": "217.1 KB"
+    }
+  ],
+  "id": "105157",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-06-06 09:00:09",
+      "deadline": null,
+      "description": "<p>VETO TOTAL DA PROPOSI&Ccedil;&Atilde;O SEGUNDO OF&Iacute;CIO N&ordm; 35/2023-GP-SEGOV DE 02/06/23<br />PUBLICADO NO DI&Aacute;RIO OFICIAL N&ordm; 70 DE 06/06/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F291066_tram.pdf",
+          "filename": "291066_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Veto total da proposição"
+    },
+    {
+      "date": "2023-05-16 09:01:11",
+      "deadline": "2023-06-05",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 320/2023-CMR, RECEBIDO EM 15/05/2023 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 05/06/2023.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F283597_tram.pdf",
+          "filename": "283597_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2023-05-10 09:43:26",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER DE REDA&Ccedil;&Atilde;O N&ordm; 44/2023 NO PROLONGAMENTO DA EXTRAORDIN&Aacute;RIA DO DIA 09/05/2023.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F282551_tram.pdf",
+          "filename": "282551_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2023-05-09 09:42:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 09/05/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F282550_tram.pdf",
+          "filename": "282550_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-05-08 09:41:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 08/05/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F282549_tram.pdf",
+          "filename": "282549_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-06-17 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 147/21-CS, 183/21-CLJ E 279/21-CECTE, TODOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 147/21-CS e 183/21-CLJ, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO CECTE.",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-10 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 147/21-CS OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ E CECTE.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-06 00:00:00",
+      "deadline": "2021-04-20",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 06/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 07 à 20/04/2021.(VER COMISSÕES NO DESPACHO INICIAL)  ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105157",
+  "signedProposition": {
+    "checksum": "P2323477047/32348",
+    "cod_proposicao": 32348,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F32348_signed.pdf",
+    "filename": "32348_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 91/2021",
+  "voteResult": []
+}

@@ -1,0 +1,151 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/108851",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116160",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE SEGURANÇA CIDADÃ, sobre o Projeto de Lei\r\nOrdinária (PLO) n.º 219/2021, que dispõe sobre, veda a\r\nnomeação para cargos em comissão de pessoas que tenham sido\r\ncondenadas pelas leis federais nº11.340 de 7 de agosto de 2006\r\n(lei do feminicídio),no âmbito do município do Recife. Pela\r\nAPROVAÇÃO.",
+      "id": "116160",
+      "isVeto": false,
+      "title": "Parecer nº 769/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/118396",
+      "@type": "Materia",
+      "description": "PARECER DE REDAÇÃO OPINANDO PELA APROVAÇÃO DO PLE 219/2021",
+      "id": "118396",
+      "isVeto": false,
+      "title": "Parecer nº 905/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Doduel Varela"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-06-16",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 1739,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1739",
+      "num_norma": 18891,
+      "sgl_norma": "LEI",
+      "title": "LEI 18891/2022"
+    }
+  ],
+  "description": "VEDA A NOMEAÇÃO PARA CARGOS EM COMISSÃO DE PESSOAS QUE TENHAM SIDO CONDENADAS PELAS LEIS FEDERAIS Nº 11.340, DE 7 DE AGOSTO DE 2006 (LEI MARIA DA PENHA) E Nº 13.104, DE 9 DE MARÇO DE 2015 (LEI DO FEMINICÍDIO), NO ÂMBITO DO MUNICÍPIO DO RECIFE.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F108851_texto_integral.pdf",
+      "filename": "108851_texto_integral.pdf",
+      "size": "1.1 MB"
+    }
+  ],
+  "id": "108851",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-01-10 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.891/2021, SANCIONADA EM 05/01/2022, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 03, DE 08/01/2022. ARQUIVADO ORIGINAL DA PROPOSI&Ccedil;&Atilde;O NOS DOCUMENTOS DE REDA&Ccedil;&Atilde;O FINAL DO EXERC&Iacute;CIO DE 2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F189193_tram.pdf",
+          "filename": "189193_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2021-12-28 00:00:00",
+      "deadline": null,
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 2347/2021-CMR, RECEBIDO EM 15/12/2021 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO, &nbsp;AT&Eacute; 07/01/2022.</p><p>Protocolado na Prefeitura do Recife sob nº 006545 em 28-12-2021 08:28:12</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F187048_tram.pdf",
+          "filename": "187048_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-12-20 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM SEGUNDA DISCUSS&Atilde;O NA REUNI&Atilde;O EXTRAORDIN&Aacute;RIA REMOTA DO DIA 13/12/2021.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F185864_tram.pdf",
+          "filename": "185864_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2021-11-24 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 769/21-CSC PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CDDM E CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F175578_tram.pdf",
+          "filename": "175578_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-16 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 16/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 17/06/2021 A 01/07/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=108851",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 219/2021",
+  "voteResult": []
+}

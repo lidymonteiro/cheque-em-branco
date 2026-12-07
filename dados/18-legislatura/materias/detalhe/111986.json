@@ -1,0 +1,122 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/111986",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115761",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE DIREITOS\r\nHUMANOS E CIDADANIA sobre o\r\nProjeto de Lei Ordinária de nº\r\n284/2021, que Dispõe sobre o cadastro\r\npreferencial das vítimas de\r\ndesabamentos ou incêndios nos\r\nprogramas habitacionais do Município\r\ndo Recife destinados à população de\r\nbaixa renda. PELA APROVAÇÃO.\r\n",
+      "id": "115761",
+      "isVeto": false,
+      "title": "Parecer nº 742/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-08-19",
+  "description": "DISPÕE SOBRE O CADASTRO PREFERENCIAL\r\nDAS VÍTIMAS DE DESABAMENTOS OU\r\nINCÊNDIOS NOS PROGRAMAS HABITACIONAIS\r\nDO MUNICÍPIO DO RECIFE DESTINADOS À\r\nPOPULAÇÃO DE BAIXA RENDA.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F111986_texto_integral.pdf",
+      "filename": "111986_texto_integral.pdf",
+      "size": "765.5 KB"
+    }
+  ],
+  "id": "111986",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-12 11:15:48",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506854_tram.pdf",
+          "filename": "506854_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-11-05 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 742/21-CDHC PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ, CPUO E CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F169743_tram.pdf",
+          "filename": "169743_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-11-05 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 742/21-CDHC PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ, CPUO E CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F169742_tram.pdf",
+          "filename": "169742_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-23 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 23/08/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 24/08/2021 ATÉ 08/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=111986",
+  "signedProposition": {
+    "checksum": "P2941730458/788",
+    "cod_proposicao": 788,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F788_signed.pdf",
+    "filename": "788_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 284/2021",
+  "voteResult": []
+}

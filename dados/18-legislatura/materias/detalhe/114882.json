@@ -1,0 +1,212 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/114882",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Ver. Marco Aurélio Filho",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 114882,
+      "date": "2021-10-15 00:00:00",
+      "description": "Anexo",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11823.pdf",
+          "filename": "11823.pdf",
+          "size": "224.6 KB"
+        }
+      ],
+      "id": "11823",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "Lista de apoiamento"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115623",
+      "@type": "Materia",
+      "description": "Da Comissão de Legislação e Justiça sobre o PDL 27/2021, que concede a Medalha de Mérito José Mariano ao Senhor José Roberto Tadros; pela APROVAÇÃO.",
+      "id": "115623",
+      "isVeto": false,
+      "title": "Parecer nº 717/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115625",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES sobre o Projeto de\r\nDecreto Legislativo (PDL) n.º 27/2021, que\r\nconcede a Medalha de Mérito José Mariano\r\nao Senhor José Roberto Tadros. Pela\r\nAPROVAÇÃO.",
+      "id": "115625",
+      "isVeto": false,
+      "title": "Parecer nº 719/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Marco Aurélio Filho"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-10-15",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 610,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=610",
+      "num_norma": 994,
+      "sgl_norma": "DL",
+      "title": "DL 994/2021"
+    }
+  ],
+  "description": "Concede a Medalha de Mérito José Mariano ao Senhor José Roberto Tadros.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F114882_texto_integral.pdf",
+      "filename": "114882_texto_integral.pdf",
+      "size": "560.1 KB"
+    }
+  ],
+  "id": "114882",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-11-11 00:00:00",
+      "deadline": null,
+      "description": "<p>DECRETO LEGISLATIVO N&ordm; 994/2021, SANCIONADO EM 09/11/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 154, DE 11/11/2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F170536_tram.pdf",
+          "filename": "170536_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-11-09 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 09/11/2021. AGUARDANDO PUBLICA&Ccedil;&Atilde;O NO DI&Aacute;RIO OFICIAL.</p>",
+      "destinationUnit": "DAD - Protocolo Geral",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F170126_tram.pdf",
+          "filename": "170126_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2021-11-03 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 717/21-CLJ E 719/21-CECTE, AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA..</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F168771_tram.pdf",
+          "filename": "168771_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-10-19 00:00:00",
+      "deadline": null,
+      "description": "<p>APRESENTADO NO EXPEDIENTE DA REUNI&Atilde;O ORDIN&Aacute;RIA REMOTA DO DIA 18/10/2021. DISPENSADO PRAZO DE EMENDAS. AGUARDANDO COMISS&Otilde;ES.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F163427_tram.pdf",
+          "filename": "163427_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-10-18 00:00:00",
+      "deadline": "2021-10-18",
+      "description": "<p>APRESENTADO NO EXPEDIENTE DA REUNI&Atilde;O ORDIN&Aacute;RIA REMOTA DO DIA 18/10/2021. DISPENSADO PRAZO DE EMENDAS.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F163425_tram.pdf",
+          "filename": "163425_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2021-10-15 11:26:22",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 15/10/2021 às 11h26 - protocolo nº 483/2021 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F163259_tram.pdf",
+          "filename": "163259_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "483/2021",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=114882",
+  "signedProposition": {
+    "checksum": "P2561504022/1577",
+    "cod_proposicao": 1577,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F1577_signed.pdf",
+    "filename": "1577_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 27/2021",
+  "voteResult": []
+}

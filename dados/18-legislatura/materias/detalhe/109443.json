@@ -1,0 +1,141 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/109443",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113028",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) N.º 236/2021, DISPÕE\r\nSOBRE A OBRIGATORIEDADE DA UTILIZAÇÃO DE\r\nPULSEIRA COM SENSOR ELETRÔNICO SONORO\r\nPARA IDENTIFICAÇÃO E SEGURANÇA DE RECÉMNASCIDO NOS HOSPITAIS E MATERNIDADES\r\nPÚBLICOS E PRIVADOS DO MUNICÍPIO DO\r\nRECIFE; PELA REJEIÇÃO.",
+      "id": "113028",
+      "isVeto": false,
+      "title": "Parecer nº 580/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/43",
+          "@type": "Comissão",
+          "description": "CS",
+          "title": "Comissão de Saúde",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=43"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-16",
+      "description": "Relatoria de Natália de Menudo",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F107_parecer.pdf",
+          "filename": "107_parecer.pdf",
+          "size": "452.9 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CS nº 5/2022"
+    }
+  ],
+  "date": "2021-06-28",
+  "description": "DISPÕE SOBRE A OBRIGATORIEDADE DA UTILIZAÇÃO DE PULSEIRA COM SENSOR ELETRÔNICO SONORO PARA\r\nIDENTIFICAÇÃO E SEGURANÇA DE RECÉM-NASCIDO NOS HOSPITAIS E MATERNIDADES PÚBLICOS E PRIVADOS DO MUNICÍPIO DO RECIFE.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F109443_texto_integral.pdf",
+      "filename": "109443_texto_integral.pdf",
+      "size": "541.7 KB"
+    }
+  ],
+  "id": "109443",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-05 11:58:56",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506340_tram.pdf",
+          "filename": "506340_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-03-16 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 580/21-CLJ PELA REJEI&Ccedil;&Atilde;O</p>\r\n<p>e n&ordm; 05/22-SA&Uacute;DE PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208404_tram.pdf",
+          "filename": "208404_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-09 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 580/21-CLJ PELA REJEIÇÃO. AGUARDANDO SAÚDE.",
+      "destinationUnit": "Comissão de Saúde",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 30/06/2021 ATÉ 09/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=109443",
+  "signedProposition": {
+    "checksum": "P4005613268/10939",
+    "cod_proposicao": 10939,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F10939_signed.pdf",
+    "filename": "10939_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 236/2021",
+  "voteResult": []
+}

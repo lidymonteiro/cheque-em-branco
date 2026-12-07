@@ -1,0 +1,257 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/120341",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/50",
+          "@type": "Comissão",
+          "description": "CFO",
+          "title": "Comissão de Finanças e Orçamento",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=50"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-04",
+      "description": "Relatoria de Samuel Salazar",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F63_parecer.pdf",
+          "filename": "63_parecer.pdf",
+          "size": "996.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CFO nº 36/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-04",
+      "description": "Relatoria de Rinaldo Júnior",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F67_parecer.pdf",
+          "filename": "67_parecer.pdf",
+          "size": "591.5 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 40/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-10",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F91_parecer.pdf",
+          "filename": "91_parecer.pdf",
+          "size": "340.7 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 47/2022"
+    }
+  ],
+  "date": "2022-02-11",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 1732,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1732",
+      "num_norma": 18898,
+      "sgl_norma": "LEI",
+      "title": "LEI 18898/2022"
+    }
+  ],
+  "description": "Altera o art. 7º da Lei Municipal nº 16.729, de 27 de dezembro de 2001, e o artigo 51 da Lei Municipal nº 17.108, de 27 de julho de 2005, disciplinando o funcionamento dos órgãos colegiados da entidade gestora do Regime Próprio de Previdência Social do Município do Recife.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F120341_texto_integral.pdf",
+      "filename": "120341_texto_integral.pdf",
+      "size": "1.1 MB"
+    }
+  ],
+  "id": "120341",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-03-11 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.898/2022, SANCIONADA EM 11/03/2022, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 35, DE 12/03/2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208422_tram.pdf",
+          "filename": "208422_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2022-03-09 00:00:00",
+      "deadline": "2022-03-30",
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 121/2022-CMR, RECEBIDO EM 09/03/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO.</p><p>Protocolado na Prefeitura Municipal sob nº  em </p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208421_tram.pdf",
+          "filename": "208421_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-03-08 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER N&ordm; 47/2022, DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O, EM DISCUSS&Atilde;O &Uacute;NICA NA ORDEM DO DIA DA REUNI&Atilde;O EXTRAORDIN&Aacute;RIA REMOTA DO DIA 08/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208420_tram.pdf",
+          "filename": "208420_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Reunião Extraordinária"
+    },
+    {
+      "date": "2022-03-08 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 08/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F205574_tram.pdf",
+          "filename": "205574_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-03-07 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 07/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F204537_tram.pdf",
+          "filename": "204537_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-02-22 00:00:00",
+      "deadline": "2022-02-28",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 14/02/2022. PRAZO DE EMENDAS AT&Eacute; 28/02/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F200425_tram.pdf",
+          "filename": "200425_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2022-02-11 08:52:41",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 11/02/2022 às 08h52 - protocolo nº 1108/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F198606_tram.pdf",
+          "filename": "198606_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "1108/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=120341",
+  "signedProposition": {
+    "checksum": "P880593742/9865",
+    "cod_proposicao": 9865,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F9865_signed.pdf",
+    "filename": "9865_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 5/2022",
+  "voteResult": []
+}

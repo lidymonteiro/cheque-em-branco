@@ -1,0 +1,227 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104888",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111138",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIO\r\n(PLO) Nº 88/2021 &#8220;OBRIGA AS ESCOLAS PÚBLICAS\r\nE PRIVADAS SITUADAS NO MUNICÍPIO DO RECIFE A\r\nELABORAR O PLANO DE EVACUAÇÃO EM SITUAÇÕES\r\nDE RISCO&#8221;. PELA APROVAÇÃO.",
+      "id": "111138",
+      "isVeto": false,
+      "title": "Parecer nº 436/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/131715",
+      "@type": "Materia",
+      "description": "Veto total do executivo ao PLO nº88/2022 Que Obriga as escolas públicas e privadas situadas no município do Recife a elaborar o Plano de Evacuação em Situações de Risco.",
+      "id": "131715",
+      "isVeto": true,
+      "title": "Veto nº 27/2022"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Eriberto Rafael"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-09-26",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F838_parecer.pdf",
+          "filename": "838_parecer.pdf",
+          "size": "346.7 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 154/2022"
+    }
+  ],
+  "date": "2021-03-29",
+  "description": "OBRIGA AS ESCOLAS PÚBLICAS E PRIVADAS SITUADAS NO MUNICÍPIO DO RECIFE A ELABORAR O PLANO DE EVACUAÇÃO EM SITUAÇÕES DE RISCO.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104888_texto_integral.pdf",
+      "filename": "104888_texto_integral.pdf",
+      "size": "204.1 KB"
+    }
+  ],
+  "id": "104888",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-06-29 15:18:49",
+      "deadline": null,
+      "description": "<p>ACEITO O VETO TOTAL NA REUNI&Atilde;O ORDIN&Aacute;RIA DO DIA 26/06/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F297746_tram.pdf",
+          "filename": "297746_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Aceito veto total do Prefeito"
+    },
+    {
+      "date": "2022-11-07 12:25:14",
+      "deadline": null,
+      "description": "<p>VETO TOTAL DA PROPOSI&Ccedil;&Atilde;O SEGUNDO OF&Iacute;CIO N&ordm; 81/2022-GP-SEGOV DE 25/10/22 PUBLICADO NO DI&Aacute;RIO OFICIAL N&ordm; 165 DE 05/11/2022.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F251123_tram.pdf",
+          "filename": "251123_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Veto total da proposição"
+    },
+    {
+      "date": "2022-09-27 13:29:00",
+      "deadline": "2022-10-26",
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 584/2022-CMR, RECEBIDO EM 04/10/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI.</p>\r\n<p>PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO.</p>\r\n<p>Protocolado na Prefeitura Municipal sob n&ordm; em</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F247748_tram.pdf",
+          "filename": "247748_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-09-20 13:58:20",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER DE REDA&Ccedil;&Atilde;O N&ordm; 154/2022 NO PROLONGAMENTO DA ORDEM DO DIA EM 20/09/2022.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F247265_tram.pdf",
+          "filename": "247265_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2022-09-20 13:54:43",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 20/09/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F247264_tram.pdf",
+          "filename": "247264_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-09-19 16:33:06",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 19/09/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F247135_tram.pdf",
+          "filename": "247135_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 195/21-CECTE E Nº 436/21-CLJ, AMBOS PELA APROVAÇÃO. AGUARDANDO CFO.",
+      "destinationUnit": "Comissão de Finanças e Orçamento",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 195/21-CECTE PELA APROVAÇÃO. AGUARDANDO CLJ E CFO.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-30 00:00:00",
+      "deadline": "2021-04-14",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 30/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 31/03 à 14/04/2021.(VER COMISSÕES NO DESPACHO INICIAL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104888",
+  "signedProposition": {
+    "checksum": "P4119546585/20789",
+    "cod_proposicao": 20789,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F20789_signed.pdf",
+    "filename": "20789_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 88/2021",
+  "voteResult": []
+}

@@ -1,0 +1,100 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/106727",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110525",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE. PLO Nº 158/21. OBRIGA AS ESCOLAS PÚBLICAS E PRIVADAS\r\nLOCALIZADAS NO MUNICÍPIO DO RECIFE A\r\nDISPONIBILIZAR ASSENTOS EM LOCAIS\r\nPREFERENCIAIS PARA ALUNOS COM TRANSTORNO\r\nDE DÉFICIT DE ATENÇÃO (TDA), TRANSTORNO\r\nDE DÉFICIT DE ATENÇÃO E HIPERATIVIDADE\r\n(TDAH) E DISLEXIA.\r\nPELA APROVAÇÃO.",
+      "id": "110525",
+      "isVeto": false,
+      "title": "Parecer nº 382/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110608",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE LEI\r\nORDINÁRIA Nº 158/2021, QUE &#8220;OBRIGA AS\r\nESCOLAS PÚBLICAS E PRIVADAS\r\nLOCALIZADAS NO MUNICÍPIO DO RECIFE A\r\nDISPONIBILIZAR ASSENTOS EM LOCAIS\r\nPREFERENCIAIS PARA ALUNOS COM\r\nTRANSTORNO DE DÉFICIT DE ATENÇÃO (TDA)\r\nE TRANSTORNO DE DÉFICT DE ATENÇÃO E\r\nHIPERATIVIDADE (TDAH)&#8221;. PELA APROVAÇÃO.\r\n",
+      "id": "110608",
+      "isVeto": false,
+      "title": "Parecer nº 410/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Hélio Guabiraba"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-06",
+  "description": "OBRIGA AS ESCOLAS PÚBLICAS E PRIVADAS LOCALIZADAS NO MUNICÍPIO DO RECIFE A DISPONIBILIZAR ASSENTOS EM LOCAIS PREFERENCIAIS PARA ALUNOS COM TRANSTORNO DE DÉFICIT DE ATENÇÃO (TDA), TRANSTORNO DE DÉFICIT DE ATENÇÃO E HIPERATIVIDADE (TDAH) E DISLEXIA.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F106727_texto_integral.pdf",
+      "filename": "106727_texto_integral.pdf",
+      "size": "478.4 KB"
+    }
+  ],
+  "id": "106727",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:57:41",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507028_tram.pdf",
+          "filename": "507028_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-07-28 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 382/21-CS e Nº 410/21-CECTE, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-10 00:00:00",
+      "deadline": "2021-05-24",
+      "description": " APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 10/05/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 11 À 24/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=106727",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 158/2021",
+  "voteResult": []
+}

@@ -1,0 +1,55 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/157376",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=157376&modal=1",
+  "amendment": [],
+  "attached": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/79995",
+      "@type": "Materia",
+      "annexationDate": "2024-12-12",
+      "description": "DISPÕE SOBRE A CRIAÇÃO DO CARTÃO DIGITAL DE VACINAÇÃO,NO ÂMBITO DO MUNICÍPIO DO RECIFE, E DÁ OUTRAS PROVIDÊNCIAS.\r\n\t\t\t\t\t\t\r\n",
+      "id": "79995",
+      "title": "Projeto de Lei Ordinária nº 95/2018"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": false,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-29",
+  "description": "Veto Total ao PLO 95/2018.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F157376_texto_integral.pdf",
+      "filename": "157376_texto_integral.pdf",
+      "size": "5.6 KB"
+    }
+  ],
+  "id": "157376",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=157376",
+  "substitute": [],
+  "title": "Veto nº 19/2021",
+  "voteResult": []
+}

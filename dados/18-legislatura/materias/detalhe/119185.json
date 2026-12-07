@@ -1,0 +1,205 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/119185",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Chico Kiko"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/45",
+          "@type": "Comissão",
+          "description": "CAMU",
+          "title": "Comissão de Acessibilidade e Mobilidade Urbana",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=45"
+        }
+      ],
+      "conclusion": "C",
+      "conclusionLabel": "Contrário",
+      "date": "2022-05-16",
+      "description": "Relatoria de Tadeu Calheiros",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F409_parecer.pdf",
+          "filename": "409_parecer.pdf",
+          "size": "856.9 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela rejeição",
+      "title": "Parecer CAMU nº 23/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "C",
+      "conclusionLabel": "Contrário",
+      "date": "2022-06-20",
+      "description": "Relatoria de Felipe Francismar",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F531_parecer.pdf",
+          "filename": "531_parecer.pdf",
+          "size": "879.6 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela rejeição",
+      "title": "Parecer CLJ nº 193/2022"
+    }
+  ],
+  "date": "2021-12-20",
+  "description": "Altera o art. 3º da Lei Municipal nº 16.504, de 20 de agosto de 1999, que Dispõe sobre a circulação no território do Recife, de táxis de outros municípios, e dá outras providências.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F119185_texto_integral.pdf",
+      "filename": "119185_texto_integral.pdf",
+      "size": "480.1 KB"
+    }
+  ],
+  "id": "119185",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-06-27 14:33:00",
+      "deadline": null,
+      "description": "<p>RETIRADO PELO AUTOR EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA DIA 27/06/2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F234563_tram.pdf",
+          "filename": "234563_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Retirado pelo autor / arquivado"
+    },
+    {
+      "date": "2022-06-20 12:03:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 23/22-CAMU&nbsp; E N&ordm; 193/22-CLJ, AMBOS PELA <span style=\"color: #e03e2d;\">REJEI&Ccedil;&Atilde;O</span>.</p>\r\n<p>AGUARDANDO CFO.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F231890_tram.pdf",
+          "filename": "231890_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-05-16 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 23/22-CAMU PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ E CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F223070_tram.pdf",
+          "filename": "223070_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-02-07 00:00:00",
+      "deadline": "2022-02-21",
+      "description": "<p>PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 21/02/2022.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F198141_tram.pdf",
+          "filename": "198141_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2022-02-07 00:00:00",
+      "deadline": null,
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 21/12/2021. DISPENSADO PRAZO DE EMENDAS.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F196975_tram.pdf",
+          "filename": "196975_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2021-12-20 10:58:40",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 20/12/2021 às 10h58 - protocolo nº 4708/2021 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F185823_tram.pdf",
+          "filename": "185823_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "4708/2021",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=119185",
+  "signedProposition": {
+    "checksum": "P2911188653/14550",
+    "cod_proposicao": 14550,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F14550_signed.pdf",
+    "filename": "14550_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 443/2021",
+  "voteResult": []
+}

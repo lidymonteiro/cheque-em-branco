@@ -1,0 +1,146 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/135565",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Andreza Romero"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/57",
+          "@type": "Comissão",
+          "description": "CDDM",
+          "title": "Comissão de Defesa dos Direitos da Mulher",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=57"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-09-06",
+      "description": "Relatoria de Elaine Cristina",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1648_parecer.pdf",
+          "filename": "1648_parecer.pdf",
+          "size": "630.9 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CDDM nº 24/2023"
+    }
+  ],
+  "date": "2023-03-22",
+  "description": "Obriga os estabelecimentos que prestam serviços financeiros no município do Recife a contratar vigilantes (agentes de segurança) do sexo feminino na forma que especifica.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F135565_texto_integral.pdf",
+      "filename": "135565_texto_integral.pdf",
+      "size": "248.6 KB"
+    }
+  ],
+  "id": "135565",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-09-06 11:18:23",
+      "deadline": null,
+      "description": "<p>Retirado de tramita&ccedil;&atilde;o por solicita&ccedil;&atilde;o da autora de acordo com o Proc. adm. 1794/2023</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F309018_tram.pdf",
+          "filename": "309018_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Protocolo",
+      "title": "Retirado pelo autor / arquivado"
+    },
+    {
+      "date": "2023-05-09 08:35:12",
+      "deadline": null,
+      "description": "<p>Retirado de tramita&ccedil;&atilde;o por solicita&ccedil;&atilde;o da autora de acordo com o Proc. adm. 1794/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F281927_tram.pdf",
+          "filename": "281927_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2023-03-27 15:02:37",
+      "deadline": "2023-04-12",
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 27/03/2023. AGUARDANDO PRAZO DE EMENDAS. (PRAZO FINAL: 12/04/2023)</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F268721_tram.pdf",
+          "filename": "268721_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2023-03-22 07:59:00",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 21/03/2023 14:17:17. Matéria incorporada em 22/03/2023 07:59:00, sob protocolo nº 3601/2023</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F267785_tram.pdf",
+          "filename": "267785_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "3601/2023",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=135565",
+  "signedProposition": {
+    "checksum": "P1078552823/36651",
+    "cod_proposicao": 36651,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F36651_signed.pdf",
+    "filename": "36651_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 39/2023",
+  "voteResult": []
+}

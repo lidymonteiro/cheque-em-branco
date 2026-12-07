@@ -1,0 +1,137 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107670",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111431",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE RESOLUÇÃO(PRES) Nº 21/2021 &#8220;INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A &#8220;FRENTE PARLAMENTAR DOS DIREITOS E BEM-ESTAR DOS ANIMAIS&#8221; PELA APROVAÇÃO.",
+      "id": "111431",
+      "isVeto": false,
+      "title": "Parecer nº 463/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113776",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE SOBRE O PROJETO DE RESOLUÇÃO Nº\r\n21/2021, QUE &#8220;INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE A &#8220;FRENTE PARLAMENTAR DOS DIREITOS E BEM ESTAR DOS ANIMAIS&#8221;. PELA APROVAÇÃO. ",
+      "id": "113776",
+      "isVeto": false,
+      "title": "Parecer nº 639/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Andreza Romero"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-26",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 1019,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1019",
+      "num_norma": 2752,
+      "sgl_norma": "RS",
+      "title": "RS 2752/2021"
+    }
+  ],
+  "description": "INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A &amp;#8220;FRENTE PARLAMENTAR DOS DIREITOS E BEM-ESTAR DOS ANIMAIS&amp;#8221;.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F107670_texto_integral.pdf",
+      "filename": "107670_texto_integral.pdf",
+      "size": "271.7 KB"
+    }
+  ],
+  "id": "107670",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-11-04 00:00:00",
+      "deadline": null,
+      "description": "<p>RESOLU&Ccedil;&Atilde;O N&ordm; 2752 PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 139, DE 09/10/2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F169604_tram.pdf",
+          "filename": "169604_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-10-04 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA NA ORDEM DO DIA DA REUNI&Atilde;O REMOTA DO DIA 04/10/2021.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F169581_tram.pdf",
+          "filename": "169581_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-09-22 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 463/21-CLJ E Nº 639/21-CS, AMBOS PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Saúde",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-08-12 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 463/21-CLJ PELA APROVAÇÃO. AGUARDANDO SAÚDE.",
+      "destinationUnit": "Comissão de Saúde",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-16 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 16/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 17/06/2021 A 01/07/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107670",
+  "substitute": [],
+  "title": "Projeto de Resolução nº 21/2021",
+  "voteResult": []
+}

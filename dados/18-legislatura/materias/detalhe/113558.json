@@ -1,0 +1,234 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/113558",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115666",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE LEGISLAÇÃO E JUSTIÇA\r\nacerca do Projeto de Lei (PLO) nº 329/2021\r\nque Inclui no Calendário Oficial de Eventos do\r\nMunicípio do Recife o “Dia do Sociológo”. Pela\r\nAPROVAÇÃO.",
+      "id": "115666",
+      "isVeto": false,
+      "title": "Parecer nº 733/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/117609",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO,\r\nCULTURA, TURISMO E ESPORTES,\r\nsobre o Projeto de Lei Ordinária nº 329/2021\r\nque Inclui no Calendário Oficial de Eventos\r\ndo Município do Recife o “Dia do\r\nSociólogo”. Pela APROVAÇÃO.",
+      "id": "117609",
+      "isVeto": false,
+      "title": "Parecer nº 862/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Dani Portela"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-09",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F83_parecer.pdf",
+          "filename": "83_parecer.pdf",
+          "size": "338.9 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 43/2022"
+    }
+  ],
+  "date": "2021-09-17",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 1726,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1726",
+      "num_norma": 18904,
+      "sgl_norma": "LEI",
+      "title": "LEI 18904/2022"
+    }
+  ],
+  "description": "INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE O &amp;#8220;DIA DO SOCIOLÓGO&amp;#8221;, A SER COMEMORADO, ANUALMENTE, EM 10 DE DEZEMBRO.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F113558_texto_integral.pdf",
+      "filename": "113558_texto_integral.pdf",
+      "size": "276.8 KB"
+    }
+  ],
+  "id": "113558",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-04-01 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.904/2022, SANCIONADA EM 01/04/2022, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 46, DE 05/04/2022.</p>\r\n<p>ARQUIVADO ORIGINAL DA PROPOSI&Ccedil;&Atilde;O NO AUT&Oacute;GRAFOS DO EXERC&Iacute;CIO DE 2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F214374_tram.pdf",
+          "filename": "214374_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2022-03-11 00:00:00",
+      "deadline": "2022-04-01",
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 138/2022-CMR, RECEBIDO EM 11/03/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI.</p>\r\n<p>PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO - AT&Eacute; 01/04/2022.</p><p>Protocolado na Prefeitura Municipal sob nº  em </p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208458_tram.pdf",
+          "filename": "208458_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-03-08 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER N&ordm; 43/2022 DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O APROVADO NO PROLONGAMENTO DA ORDEM DO DIA DA REUNI&Atilde;O EXTRAORDIN&Aacute;RIA DO DIA 08/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208457_tram.pdf",
+          "filename": "208457_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2022-03-08 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 08/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F205570_tram.pdf",
+          "filename": "205570_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-03-07 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 07/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F204533_tram.pdf",
+          "filename": "204533_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-12-02 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 733/21-CLJ E N&ordm; 862/21-CECTE, AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F179360_tram.pdf",
+          "filename": "179360_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-11-04 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 733/21-CLJ PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARANDO CECTE.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F168835_tram.pdf",
+          "filename": "168835_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-20 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 20/09/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 (DEZ) DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 21/09/2021 ATÉ 04/10/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=113558",
+  "signedProposition": {
+    "checksum": "P127128478/1741",
+    "cod_proposicao": 1741,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F1741_signed.pdf",
+    "filename": "1741_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 329/2021",
+  "voteResult": []
+}

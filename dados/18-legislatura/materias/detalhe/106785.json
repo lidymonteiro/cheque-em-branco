@@ -1,0 +1,227 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/106785",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110456",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 160/2021, QUE &#8220;DISPÕE SOBRE A PROIBIÇÃO DO CONFINAMENTO DE ANIMAIS NO MUNICÍPIO DO RECIFE&#8221;; PELA APROVAÇÃO.",
+      "id": "110456",
+      "isVeto": false,
+      "title": "Parecer nº 349/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110474",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) Nº 160/2021, QUE DISPÕE\r\nSOBRE A PROIBIÇÃO DO CONFINAMENTO DE\r\nANIMAIS NO MUNICÍPIO DO RECIFE.; PELA\r\nAPROVAÇÃO COM EMENDAS SUPRESSIVA E\r\nMODIFICATIVA DA RELATORIA.\r\n",
+      "id": "110474",
+      "isVeto": false,
+      "title": "Parecer nº 360/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Andreza Romero"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-18",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F127_parecer.pdf",
+          "filename": "127_parecer.pdf",
+          "size": "337.9 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 49/2022"
+    }
+  ],
+  "date": "2021-05-06",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 1719,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1719",
+      "num_norma": 18911,
+      "sgl_norma": "LEI",
+      "title": "LEI 18911/2022"
+    }
+  ],
+  "description": "DISPÕE SOBRE A PROIBIÇÃO DO CONFINAMENTO DE ANIMAIS NO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F106785_texto_integral.pdf",
+      "filename": "106785_texto_integral.pdf",
+      "size": "795.1 KB"
+    }
+  ],
+  "id": "106785",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-04-19 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.911/2022, SANCIONADA EM 18/04/2022, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 51, DE 19/04/2022.</p>\r\n<p>ARQUIVADO ORIGINAL DA PROPOSI&Ccedil;&Atilde;O NO AUT&Oacute;GRAFOS DO EXERC&Iacute;CIO DE 2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F217527_tram.pdf",
+          "filename": "217527_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2022-03-29 00:00:00",
+      "deadline": "2022-04-20",
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 196/2022-CMR, RECEBIDO EM 29/03/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F212518_tram.pdf",
+          "filename": "212518_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-03-21 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER N&ordm; 49/2022 DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O APROVADO NA REUNI&Atilde;O ORDIN&Aacute;RIA DO DIA 21/03/2022</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F210180_tram.pdf",
+          "filename": "210180_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2022-03-21 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 21/03/2022. AGUARDANDO REDA&Ccedil;&Atilde;O FINAL.</p>",
+      "destinationUnit": "DAD - Protocolo Geral",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208934_tram.pdf",
+          "filename": "208934_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2022-03-15 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA DIA 15/03/2022.&nbsp;</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F207808_tram.pdf",
+          "filename": "207808_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-03-14 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA DIA 14/03/2022.&nbsp;</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F207149_tram.pdf",
+          "filename": "207149_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-07-27 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 349/21-CFO PELA APROVAÇÃO E Nº 360/21-CLJ OPINANDO PELA APROVAÇÃO COM EMENDAS SUPRESSIVA E MODIFICATIVA. \r\nAGUARDANDO SAÚDE.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-10 00:00:00",
+      "deadline": "2021-05-24",
+      "description": " APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 10/05/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 11 À 24/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=106785",
+  "signedProposition": {
+    "checksum": "P4286068414/11091",
+    "cod_proposicao": 11091,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F11091_signed.pdf",
+    "filename": "11091_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 160/2021",
+  "voteResult": []
+}

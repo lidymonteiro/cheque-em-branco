@@ -1,0 +1,92 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104885",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108345",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 85/2021, QUE DISPÕE SOBRE A PRIORIDADE DE VAGA E TRANSFERÊNCIA EM CRECHES E ESCOLAS PÚBLICAS E PRIVADAS, PARA FILHO (A) DE MULHER VÍTIMA DE VIOLÊNCIA DOMÉSTICA E FAMILIAR, NO MUNICÍPIO DO RECIFE; PELA APROVAÇÃO, COM EMENDA MODIFICATIVA DA RELATORIA.",
+      "id": "108345",
+      "isVeto": false,
+      "title": "Parecer nº 248/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fabiano Ferraz"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-29",
+  "description": "DISPÕE SOBRE A PRIORIDADE DE VAGA E TRANSFERÊNCIA EM CRECHES E ESCOLAS PÚBLICAS E PRIVADAS, PARA FILHO (A) DE MULHER VÍTIMA DE VIOLÊNCIA DOMÉSTICA E FAMILIAR, MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104885_texto_integral.pdf",
+      "filename": "104885_texto_integral.pdf",
+      "size": "723.8 KB"
+    }
+  ],
+  "id": "104885",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:33:42",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507120_tram.pdf",
+          "filename": "507120_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-06-07 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 248/21-CLJ OPINANDO PELA APROVAÇÃO COM EMENDA MODIFICATIVA. AGUARDANDO COMISSÃO DA DEFESA DOS DIREITOS DA MULHER.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-30 00:00:00",
+      "deadline": "2021-04-14",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 30/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 31/03 à 14/04/2021.(VER COMISSÕES NO DESPACHO INICIAL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104885",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 85/2021",
+  "voteResult": []
+}

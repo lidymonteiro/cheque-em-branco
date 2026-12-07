@@ -1,0 +1,151 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105696",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "PREFEITO DO RECIFE",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 105696,
+      "date": "2021-07-29 00:00:00",
+      "description": "Veto ao Projeto de Lei do Executivo",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "11783",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "Veto Total do Executivo"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108943",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE ACESSIBILIDADE E\r\nMOBILIDADE URBANA SOBRE O PLO\r\n115/2021, PELA APROVAÇÃO.\r\n",
+      "id": "108943",
+      "isVeto": false,
+      "title": "Parecer nº 281/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109538",
+      "@type": "Materia",
+      "description": "PARECER DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA AO PLO Nº115/2021 OPINANDO PELA APROVAÇÃO.",
+      "id": "109538",
+      "isVeto": false,
+      "title": "Parecer nº 327/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/157580",
+      "@type": "Materia",
+      "description": "Veto Total ao PLO 115/2021.",
+      "id": "157580",
+      "isVeto": true,
+      "title": "Veto nº 28/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Doduel Varela"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-20",
+  "description": "DISPÕE SOBRE O DEVER DE INSERÇÃO DE SINALIZAÇÃO INDICATIVA COM O SÍMBOLO MUNDIAL DA CONSCIENTIZAÇÃO COM TRANSTORNO DO ESPECTRO AUTISTA &amp;#8211; TEA, EM TODOS OS ESTACIONAMENTOS PÚBLICOS E PRIVADOS NO MUNICÍPIO DO RECIFE E ADOTA OUTRAS PROVIDÊNCIAS.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105696_texto_integral.pdf",
+      "filename": "105696_texto_integral.pdf",
+      "size": "618 KB"
+    }
+  ],
+  "id": "105696",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2024-12-19 10:04:52",
+      "deadline": null,
+      "description": "<p>ACEITO O VETO NA REUNI&Atilde;O ORDIN&Aacute;RIA DO DIA 17/12/2024.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F395482_tram.pdf",
+          "filename": "395482_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Aceito veto total do Prefeito"
+    },
+    {
+      "date": "2021-08-02 00:00:00",
+      "deadline": null,
+      "description": "VETO TOTAL APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Veto total da proposição"
+    },
+    {
+      "date": "2021-07-12 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO REDAÇÃO FINAL DO PRESENTE PROJETO, PELO OFÍCIO Nº 1324/2021-CMR, DE 05/07/2021 AO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR OU VETAR E PUBLICAR A LEI. PRAZO DE 06/07 a 27/07/2021.  ",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-06-17 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 281/21-CAMU E 327/21-CLJ AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO SAÚDE.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-20 00:00:00",
+      "deadline": "2021-05-05",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 20/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 22/04 À 05/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105696",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 115/2021",
+  "voteResult": []
+}

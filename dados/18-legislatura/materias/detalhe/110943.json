@@ -1,0 +1,164 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/110943",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Doduel Varela",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 110943,
+      "date": "2021-08-19 00:00:00",
+      "description": "Emenda a Projeto de Lei do Legislativo",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11794.pdf",
+          "filename": "11794.pdf",
+          "size": "974.1 KB"
+        }
+      ],
+      "id": "11794",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "Substitutivo nº 01-Nº 271/2021"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/114779",
+      "@type": "Materia",
+      "description": "PARECER DA CLJ SOBRE O Substitutivo ao Projeto de Lei\r\nOrdinária (PLO) nº 271/2021, Substitui o\r\nProjeto de Lei Ordinária Nº 271, de 2021, que\r\nDispõe sobre a concessão do porte de armas\r\nde fogo para os(as) Agentes da Guarda\r\nMunicipal do Recife. PELA REJEIÇÃO.",
+      "id": "114779",
+      "isVeto": false,
+      "title": "Parecer nº 674/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115676",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE SEGURANÇA CIDADÃ,\r\nsobre o substitutivo nº 01/2021, ao Projeto\r\nde Lei Ordinária (PLO) n.º 271/2021, que\r\nDispõe sobre a concessão do porte de armas de\r\nfogo para os(as) Agentes da Guarda Municipal do\r\nRecife.. Pela APROVAÇÃO.",
+      "id": "115676",
+      "isVeto": false,
+      "title": "Parecer nº 737/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Doduel Varela"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-08-05",
+  "description": "DISPÕE SOBRE A CONCESSÃO DO PORTE DE\r\nARMAS DE FOGO PARA OS(AS) AGENTES DA\r\nGUARDA MUNICIPAL DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F110943_texto_integral.pdf",
+      "filename": "110943_texto_integral.pdf",
+      "size": "969.5 KB"
+    }
+  ],
+  "id": "110943",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 07:46:57",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506890_tram.pdf",
+          "filename": "506890_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-11-04 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 674/21-CLJ OPINANDO PELA REJEI&Ccedil;&Atilde;O DO SUBSTITUTIVO N&ordm; 01/21.</p>\r\n<p>E PARECER N&ordm; 731/21-CSC PELA APROVA&Ccedil;&Atilde;O DO SUBSTITUTIVO N&ordm; 01/21.</p>\r\n<p>AGUARDANDO CFO.</p>",
+      "destinationUnit": "Comissão de Finanças e Orçamento",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F168848_tram.pdf",
+          "filename": "168848_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-10-14 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 674/21-CLJ OPINANDO PELA REJEI&Ccedil;&Atilde;O DO SUBSTITUTIVO DO PRESENTE PROJETO.</p>\r\n<p>AGUARDANDO CFO E CSC.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F163204_tram.pdf",
+          "filename": "163204_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-19 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO SUBSTITUTIVO Nº 01",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 10/08/2021 ATÉ 23/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=110943",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 271/2021",
+  "voteResult": []
+}

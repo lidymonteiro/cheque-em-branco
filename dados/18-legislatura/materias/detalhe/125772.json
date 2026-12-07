@@ -1,0 +1,358 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/125772",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=125772&modal=1",
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/150136",
+      "@type": "Materia",
+      "description": "ADITAMENTO AO PARECER nº 50/2023 do Projeto de Lei Ordinária (PLO) nº 193/2022, que dispõe sobre a instalação de caixas coletoras para retenção de material sólido nas obras e serviços de construção e manutenção de bueiros e galerias de águas pluviais realizados em empreendimentos privados no município do Recife.",
+      "id": "150136",
+      "isVeto": false,
+      "title": "Aditamento a Parecer nº 1/2024"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Zé Neto"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/52",
+          "@type": "Comissão",
+          "description": "CPUO",
+          "title": "Comissão de Planejamento Urbano e Obras",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=52"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-11-18",
+      "description": "Relatoria de Wilton Brito",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F931_parecer.pdf",
+          "filename": "931_parecer.pdf",
+          "size": "681.5 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CPUO nº 22/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-04-18",
+      "description": "Relatoria de Zé Neto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1213_parecer.pdf",
+          "filename": "1213_parecer.pdf",
+          "size": "904.7 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 50/2023"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-12-27",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2918_parecer.pdf",
+          "filename": "2918_parecer.pdf",
+          "size": "408 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 34/2024"
+    }
+  ],
+  "date": "2022-05-19",
+  "derivedNorm": [
+    {
+      "ano_norma": 2024,
+      "cod_norma": 1819,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1819",
+      "num_norma": 19226,
+      "sgl_norma": "LEI",
+      "title": "LEI 19226/2024"
+    }
+  ],
+  "description": "Dispõe sobre a instalação de caixas coletoras para retenção de material sólido nas obras e serviços de construção e manutenção de bueiros e galerias de águas pluviais realizados em empreendimentos privados no município do Recife.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F125772_texto_integral.pdf",
+      "filename": "125772_texto_integral.pdf",
+      "size": "574.4 KB"
+    }
+  ],
+  "id": "125772",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2024-05-15 09:16:45",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.226/2024, SANCIONADO EM 07/05/2024, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 63, DE 14/05/2024.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F350681_tram.pdf",
+          "filename": "350681_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado"
+    },
+    {
+      "date": "2024-04-18 08:30:24",
+      "deadline": "2024-05-07",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 155/2024-CMR, RECEBIDO EM 15/04/2024 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 07/05/2024.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F344759_tram.pdf",
+          "filename": "344759_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2024-04-02 12:59:23",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA PARECER N&deg; 34/2024 NO PROLONGAMENTO DA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA EM 02/04/2024.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F340839_tram.pdf",
+          "filename": "340839_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2024-04-02 12:57:57",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&deg; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 02/04/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F340823_tram.pdf",
+          "filename": "340823_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2024-04-01 13:10:08",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&deg; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 01/04/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F340276_tram.pdf",
+          "filename": "340276_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-11-23 08:02:48",
+      "deadline": null,
+      "description": "<p>Substitutivo nº 1 incorporado em 23/11/2023 às 08:02</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F321860_tram.pdf",
+          "filename": "321860_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Substitutivo apresentado"
+    },
+    {
+      "date": "2023-11-21 13:44:00",
+      "deadline": null,
+      "description": "<p>RETORNOU &Agrave;S COMISS&Otilde;ES EM FACE DO SUBSTITUTIVO DE AUTORIA DO VEREADOR Z&Eacute; NETO EM 21/11/2023.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F321844_tram.pdf",
+          "filename": "321844_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-04-18 11:03:11",
+      "deadline": null,
+      "description": "<p>RECEBIDOS PARECERES N&ordm;S 22/2022-CPUO E 50/2023-CLJ, AMBOS OPINANDO PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O NA PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F276859_tram.pdf",
+          "filename": "276859_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2022-11-18 08:52:05",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm;22/2022-CPUO PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F252277_tram.pdf",
+          "filename": "252277_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-05-23 00:00:00",
+      "deadline": "2022-06-06",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA DIA 23/05/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 06/06/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F224234_tram.pdf",
+          "filename": "224234_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2022-05-19 08:22:48",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 19/05/2022 às 08h22 - protocolo nº 6751/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F223947_tram.pdf",
+          "filename": "223947_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "6751/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=125772",
+  "signedProposition": {
+    "checksum": "P1188316683/22740",
+    "cod_proposicao": 22740,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F22740_signed.pdf",
+    "filename": "22740_signed.pdf"
+  },
+  "substitute": [
+    {
+      "authorship": [
+        {
+          "description": "Parlamentar",
+          "title": "Zé Neto"
+        }
+      ],
+      "date": "2023-11-21",
+      "description": "Substitutivo ao Projeto de Lei Ordinária nº 193/2022 que Dispõe sobre a instalação de caixas coletoras para retenção de material sólido nas obras e serviços de construção e manutenção de bueiros e galerias de águas pluviais realizados em empreendimentos privados no município do Recife.",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=substitutivo%2F12_substitutivo.pdf",
+          "filename": "12_substitutivo.pdf",
+          "size": "344.8 KB"
+        }
+      ],
+      "id": "12",
+      "title": "Substitutivo nº 1"
+    }
+  ],
+  "title": "Projeto de Lei Ordinária nº 193/2022",
+  "voteResult": []
+}

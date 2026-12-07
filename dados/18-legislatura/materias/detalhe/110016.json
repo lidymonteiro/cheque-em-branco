@@ -1,0 +1,150 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/110016",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113011",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE RESOLUÇÃO\r\n(PRES) Nº 26/2021, QUE INSTITUI O &#8220;SELO\r\nVALDEMAR DE OLIVEIRA DE EMPRESA AMIGA DA\r\nCULTURA&#8221; NO ÂMBITO DA CÂMARA MUNICIPAL DO\r\nRECIFE, PELA APROVAÇÃO.",
+      "id": "113011",
+      "isVeto": false,
+      "title": "Parecer nº 576/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115630",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES sobre o Projeto de\r\nResolução nº 026/2021, que INSTITUI O “SELO\r\nVALDEMAR DE OLIVEIRA DE EMPRESA AMIGA\r\nDA CULTURA” NO ÂMBITO DA CÂMARA\r\nMUNICIPAL DO RECIFE. Pela Aprovação.",
+      "id": "115630",
+      "isVeto": false,
+      "title": "Parecer nº 723/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Zé Neto"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-07-05",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 1022,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1022",
+      "num_norma": 2756,
+      "sgl_norma": "RS",
+      "title": "RS 2756/2021"
+    }
+  ],
+  "description": "INSTITUI O “SELO VALDEMAR DE OLIVEIRA DE EMPRESA AMIGA DA CULTURA” NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F110016_texto_integral.pdf",
+      "filename": "110016_texto_integral.pdf",
+      "size": "688.2 KB"
+    }
+  ],
+  "id": "110016",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>RESOLU&Ccedil;&Atilde;O N&ordm; 2756/2021, PROMULGADA EM 09/11/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 156, DE 18/11/2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176916_tram.pdf",
+          "filename": "176916_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-11-09 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 09/11/2021. AGUARDANDO PUBLICA&Ccedil;&Atilde;O NO DI&Aacute;RIO OFICIAL.</p>",
+      "destinationUnit": "DAD - Protocolo Geral",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F170130_tram.pdf",
+          "filename": "170130_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2021-11-03 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECERES N&ordm; 576/21-CLJ E N&ordm; 723/21-CECTE, AMBOSOPINANDO PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA..</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F168785_tram.pdf",
+          "filename": "168785_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-09 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 576/21-CLJ OPINANDO PELA APROVAÇÃO. AGUARDANDO CECTE.",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-02 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=110016",
+  "signedProposition": {
+    "checksum": "P2122670/1726",
+    "cod_proposicao": 1726,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F1726_signed.pdf",
+    "filename": "1726_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Resolução nº 26/2021",
+  "voteResult": []
+}

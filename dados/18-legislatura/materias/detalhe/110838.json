@@ -1,0 +1,163 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/110838",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111545",
+      "@type": "Materia",
+      "description": "PARECER DA COMISSÃO DE FINANÇAS E ORÇAMENTO OPINANDO PELA APROVAÇÃO DO PLE 25/2021",
+      "id": "111545",
+      "isVeto": false,
+      "title": "Parecer nº 473/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111595",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI DO EXECUTIVO (PLE) NO 25/2021, ALTERA A LEI MUNICIPAL NO 18.811, DE 7 DE JULHO DE 2021, QUE INSTITUI O \"PROGRAMA DE DESLIGAMENTO VOLUNTÁRIO - PDV\" DOS EMPREGADOS PÚBLICOS DA ADMINISTRAÇÃO INDIRETA DO MUNICÍPIO DO RECIFE..PELA APROVAÇÃO.",
+      "id": "111595",
+      "isVeto": false,
+      "title": "Parecer nº 474/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-08-03",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 728,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=728",
+      "num_norma": 18820,
+      "sgl_norma": "LEI",
+      "title": "LEI 18820/2021"
+    }
+  ],
+  "description": "ALTERA A LEI MUNICIPAL Nº 18.811, DE 7 DE JULHO DE 2021, QUE INSTITUI O \"PROGRAMA DE DESLIGAMENTO VOLUNTÁRIO - PDV\" DOS EMPREGADOS PÚBLICOS DA ADMINISTRAÇÃO INDIRETA DO MUNICÍPIO DO RECIFE.",
+  "file": [],
+  "id": "110838",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-08-19 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.820/2021, SANCIONADA EM 18/08/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 115, DE 19/08/2021. ARQUIVADO ORIGINAL DA PROPOSI&Ccedil;&Atilde;O NOS DOCUMENTOS DE REDA&Ccedil;&Atilde;O FINAL DO EXERC&Iacute;CIO DE 2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F158590_tram.pdf",
+          "filename": "158590_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "SANCIONADA"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "REDAÇÃO FINAL ENCAMINHADA PELO OFÍCIO Nº 1581/2021-CMR, RECEBIDO EM 17/08/2021 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS ÚTEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO, DE 18/08 ATÉ 09/09/2021",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "APROVADO O PARECER Nº 491/2021 DA COMISSÃO DE REDAÇÃO EM DISCUSSÃO ÚNICA NO PROLONGAMENTO DA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 17/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 17/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia/Reunião Extraordinária (Discussão)"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA 17/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-13 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 473/21-CFO e 474/20-CLJ, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-08-12 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 473/21-CFO OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "POR SOLICITAÇÃO DO LIDER DO GOVERNO, SAMUEL SALAZAR, FOI DISPENSADO O PRAZO DE APRESENTAÇÃO DE EMENDAS NA REUNIÃO ORDINARIA REMOTA DO DIA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 10/08/2021 ATÉ 23/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Urgência",
+  "processingRegime_id": "2",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=110838",
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 25/2021",
+  "voteResult": []
+}

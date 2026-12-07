@@ -1,0 +1,199 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/115896",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/118667",
+      "@type": "Materia",
+      "description": "Da Comissão de Acessibilidade e Mobilidade Urbana sobre o Projeto de Lei nº 370/2021, que institui a gratuidade (Passe Livre) no sistema de transporte público coletivo para pessoas de baixa renda portadoras do Vírus da Síndrome da Imunodeficiência Adquirida (HIV/AIDS), de autoria do Vereador Ivan Moraes. PELA APROVAÇÃO.",
+      "id": "118667",
+      "isVeto": false,
+      "title": "Parecer nº 913/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/119462",
+      "@type": "Materia",
+      "description": "Da Comissão de Direitos Humanos e Cidadania opinando pela APROVAÇÃO do Projeto de Lei Ordinária nº 370/2021.",
+      "id": "119462",
+      "isVeto": false,
+      "title": "Parecer nº 10/2022"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Ivan Moraes"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/43",
+          "@type": "Comissão",
+          "description": "CS",
+          "title": "Comissão de Saúde",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=43"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-16",
+      "description": "Relatoria de Natália de Menudo",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F106_parecer.pdf",
+          "filename": "106_parecer.pdf",
+          "size": "476.9 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CS nº 4/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/45",
+          "@type": "Comissão",
+          "description": "CAMU",
+          "title": "Comissão de Acessibilidade e Mobilidade Urbana",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=45"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2021-12-13",
+      "description": "Relatoria de Tadeu Calheiros",
+      "file": [],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CAMU nº 913/2021"
+    }
+  ],
+  "date": "2021-11-09",
+  "description": "Institui a gratuidade (Passe Livre) no sistema de transporte público coletivo para pessoas de baixa renda portadoras do Vírus da Síndrome da Imunodeficiência Adquirida (HIV/AIDS).",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F115896_texto_integral.pdf",
+      "filename": "115896_texto_integral.pdf",
+      "size": "363.7 KB"
+    }
+  ],
+  "id": "115896",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-05 11:12:00",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506212_tram.pdf",
+          "filename": "506212_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-02-10 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 913/21-CAMU,&nbsp; N&ordm; 10/22-CDHC E N&ordm; 04/22-SA&Uacute;DE, TODOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ E CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F198174_tram.pdf",
+          "filename": "198174_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-12-15 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 913/21-CAMU PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ, CFO, SA&Uacute;DE, E CDHC.</p>\r\n<p>&nbsp;</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F185256_tram.pdf",
+          "filename": "185256_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-11-09 08:15:37",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 09/11/2021 às 08h15 - protocolo nº 1457/2021 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F170033_tram.pdf",
+          "filename": "170033_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    },
+    {
+      "date": "2021-11-09 00:00:00",
+      "deadline": "2021-11-24",
+      "description": "<p>APRESENTADO EM PLEN&Aacute;RIO EM REUNI&Atilde;O ORDIN&Aacute;RIA REMOTA DO DIA 09/11/2021. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 24/11/2021.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F170134_tram.pdf",
+          "filename": "170134_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "1457/2021",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=115896",
+  "signedProposition": {
+    "checksum": "P3136438691/8809",
+    "cod_proposicao": 8809,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F8809_signed.pdf",
+    "filename": "8809_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 370/2021",
+  "voteResult": []
+}

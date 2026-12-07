@@ -1,0 +1,137 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104884",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113826",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) N.º 84/2021, ESTABELECE,\r\nNO MUNICÍPIO DO RECIFE, A OBRIGATORIEDADE\r\nDE REALIZAÇÃO DE REUNIÃO PRÉVIA PARA A\r\nDECRETAÇÃO DE FECHAMENTO PARCIAL OU TOTAL\r\nDE ESTABELECIMENTOS COMERCIAIS E AFINS EM\r\nDECORRÊNCIA DA PANDEMIA DA COVID-19;\r\nPELA REJEIÇÃO.",
+      "id": "113826",
+      "isVeto": false,
+      "title": "Parecer nº 646/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116890",
+      "@type": "Materia",
+      "description": "da COMISSÃO DE DESENVOLVIMENTO ECONÔMICO sobre o Projeto de Lei n.º 84/2021.  PELA REJEIÇÃO.",
+      "id": "116890",
+      "isVeto": false,
+      "title": "Parecer nº 828/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Renato Antunes"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-29",
+  "description": "ESTABELECE, NO MUNICÍPIO DO RECIFE, A OBRIGATORIEDADE DE REALIZAÇÃO DE REUNIÃO PRÉVIA PARA A DECRETAÇÃO DE FECHAMENTO PARCIAL OU TOTAL DE ESTABELECIMENTOS COMERCIAIS E AFINS EM DECORRÊNCIA DA PANDEMIA DA COVID-19.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104884_texto_integral.pdf",
+      "filename": "104884_texto_integral.pdf",
+      "size": "253 KB"
+    }
+  ],
+  "id": "104884",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:34:04",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507121_tram.pdf",
+          "filename": "507121_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECERES N&ordm; 646/21-CLJ E N&ordm; 828/21-CDE, AMBOS PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176750_tram.pdf",
+          "filename": "176750_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 646/21-CLJ PELA REJEIÇÃO. AGUARDANDO CDE.",
+      "destinationUnit": "Comissão de Desenvolvimento Econômico",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 646/21-CLJ PELA REJEIÇÃO. AGUARDANDO CDE.",
+      "destinationUnit": "Comissão de Desenvolvimento Econômico",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 646/21-CLJ PELA REJEIÇÃO. AGUARDANDO CDE.",
+      "destinationUnit": "Comissão de Desenvolvimento Econômico",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-30 00:00:00",
+      "deadline": "2021-04-14",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 30/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 31/03 à 14/04/2021.(VER COMISSÕES NO DESPACHO INICIAL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104884",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 84/2021",
+  "voteResult": []
+}

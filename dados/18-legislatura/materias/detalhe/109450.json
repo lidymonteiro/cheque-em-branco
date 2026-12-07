@@ -1,0 +1,105 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/109450",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/114763",
+      "@type": "Materia",
+      "description": "Sobre o PLO nº 243/2021. Obriga os estacionamentos públicos e\r\nprivados, localizados no município do\r\nRecife, a disponibilizarem aviso aos\r\nproprietários de automóveis sobre o\r\nesquecimento ou o abandono de animais\r\nno interior dos veículos.\r\nPela Aprovação.",
+      "id": "114763",
+      "isVeto": false,
+      "title": "Parecer nº 662/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Andreza Romero"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-06-28",
+  "description": "OBRIGA OS ESTACIONAMENTOS PÚBLICOS E PRIVADOS, LOCALIZADOS NO MUNICÍPIO DO RECIFE, A DISPONIBILIZAR AVISO AOS PROPRIETÁRIOS DE AUTOMÓVEIS SOBRE O ESQUECIMENTO OU O ABANDONO DE ANIMAIS NO INTERIOR DOS VEÍCULOS.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F109450_texto_integral.pdf",
+      "filename": "109450_texto_integral.pdf",
+      "size": "375 KB"
+    }
+  ],
+  "id": "109450",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 07:52:39",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506901_tram.pdf",
+          "filename": "506901_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-10-21 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 662/21-CS.</p>\r\n<p>AGUARDANDO CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F163684_tram.pdf",
+          "filename": "163684_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 30/06/2021 ATÉ 09/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=109450",
+  "signedProposition": {
+    "checksum": "P1078224233/729",
+    "cod_proposicao": 729,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F729_signed.pdf",
+    "filename": "729_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 243/2021",
+  "voteResult": []
+}

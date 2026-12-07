@@ -1,0 +1,97 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105573",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108353",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 110/2021, QUE SUSPENDE O CUMPRIMENTO DE MEDIDAS JUDICIAIS, EXTRAJUDICIAIS OU ADMINISTRATIVAS QUE RESULTEM EM DESPEJOS, DESOCUPAÇÕES OU REMOÇÕES FORÇADAS NO MUNICÍPIO DO RECIFE, ENQUANTO\r\nPERDURAR O ESTADO DE CALAMIDADE PÚBLICA DECORRENTE DA PANDEMIA DA COVID-19; PELA REJEIÇÃO. ",
+      "id": "108353",
+      "isVeto": false,
+      "title": "Parecer nº 252/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Ivan Moraes"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Dani Portela"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-19",
+  "description": "SUSPENDE O CUMPRIMENTO DE MEDIDAS JUDICIAIS, EXTRAJUDICIAIS OU ADMINISTRATIVAS QUE RESULTEM EM DESPEJOS, DESOCUPAÇÕES OU REMOÇÕES FORÇADAS NO MUNICÍPIO DO RECIFE, ENQUANTO PERDURAR O ESTADO DE CALAMIDADE PÚBLICA DECORRENTE DA PANDEMIA DA COVID-19.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105573_texto_integral.pdf",
+      "filename": "105573_texto_integral.pdf",
+      "size": "395.4 KB"
+    }
+  ],
+  "id": "105573",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:28:10",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507098_tram.pdf",
+          "filename": "507098_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-06-07 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 252/21-CLJ OPINANDO PELA REJEIÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-04-19 00:00:00",
+      "deadline": "2021-05-04",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 1/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES APÓS CUMPRIDO PRAZO PARA RECEBIMENTO DE EMENDAS DE 20/04 À 04/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105573",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 110/2021",
+  "voteResult": []
+}

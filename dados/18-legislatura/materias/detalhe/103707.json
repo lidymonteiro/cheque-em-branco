@@ -1,0 +1,137 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/103707",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107784",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE MEIO AMBIENTE SOBRE O PROJETO DE RESOLUÇÃO 09/2021, PELA APROVAÇÃO.",
+      "id": "107784",
+      "isVeto": false,
+      "title": "Parecer nº 210/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112468",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO\r\nE JUSTIÇA SOBRE O PROJETO DE\r\nRESOLUÇÃO (PRES) Nº 09/2021, QUE\r\nDISPÕE SOBRE O DESCARTE ADEQUADO DE\r\nPILHAS E BATERIAS NA CÂMARA MUNICIPAL\r\nDO RECIFE; PELA APROVAÇÃO.",
+      "id": "112468",
+      "isVeto": false,
+      "title": "Parecer nº 541/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Samuel Salazar"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-02-22",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 1014,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1014",
+      "num_norma": 2763,
+      "sgl_norma": "RS",
+      "title": "RS 2763/2022"
+    }
+  ],
+  "description": "DISPÕE SOBRE O DESCARTE ADEQUADO DE PILHAS E BATERIAS NA CÂMARA MUNICIPAL DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F103707_texto_integral.pdf",
+      "filename": "103707_texto_integral.pdf",
+      "size": "496.4 KB"
+    }
+  ],
+  "id": "103707",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-03-21 00:00:00",
+      "deadline": null,
+      "description": "<p>RESOLU&Ccedil;&Atilde;O N&ordm; 2763/2022, PROMULGADA EM 21/03/2022, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 42, DE 29/03/2022 e REPUBLICADA POR INCORRE&Ccedil;&Atilde;O DO N&Uacute;MERO EM 05/11/2022 - DOM N&ordm; 165/22.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F212523_tram.pdf",
+          "filename": "212523_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2022-03-21 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 21/03/2022. AGUARDANDO REDA&Ccedil;&Atilde;O FINAL.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208955_tram.pdf",
+          "filename": "208955_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2021-08-26 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 210/21-CMA E Nº 541/21-CLJ, AMBOS OPINANDO PELA APROVAÇÃO. \r\nAGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Legislação e Justiça-inativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-05-27 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 210/21-CMA OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Legislação e Justiça-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-23 00:00:00",
+      "deadline": "2021-03-09",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 23/02/2021. ENVIADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 24/02 À 09/03/2021. VER COMISSÕES NO DESPACHO INICIAL. ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=103707",
+  "substitute": [],
+  "title": "Projeto de Resolução nº 9/2021",
+  "voteResult": []
+}

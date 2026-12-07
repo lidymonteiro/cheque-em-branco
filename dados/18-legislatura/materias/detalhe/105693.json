@@ -1,0 +1,130 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105693",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Ivan Moraes e Dani Portela",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 105693,
+      "date": "2021-05-05 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11352.pdf",
+          "filename": "11352.pdf",
+          "size": "357.5 KB"
+        }
+      ],
+      "id": "11352",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "EMENDA MODIFICATIVA Nº1"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111128",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) Nº 113/2021 &#8220;TORNA OBRIGATÓRIA A\r\nDISPONIBILIZAÇÃO DE INFORMAÇÃO PARA O\r\nCOMBATE À SÍNDROME ALCOÓLICA FETAL (SAF) EM\r\nLANCHONETES, BARES E RESTAURANTES LOCALIZADOS\r\nNO MUNICÍPIO DO RECIFE.&#8221; PELA APROVAÇÃO COM A EMENDA MODIFICATIVA 01/21 DE AUTORIA DA VEREADORA DANI PORTELA E DO VEREADOR IVAN MORAES.",
+      "id": "111128",
+      "isVeto": false,
+      "title": "Parecer nº 432/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111734",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E\r\nORÇAMENTO SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) N.º 113/2021, QUE &#8220;TORNA OBRIGATÓRIA A\r\nDISPONIBILIZAÇÃO DE INFORMAÇÃO PARA O COMBATE À\r\nSÍNDROME ALCOÓLICA FETAL (SAF) EM LANCHONETES,\r\nBARES E RESTAURANTES LOCALIZADOS NO MUNICÍPIO DO\r\nRECIFE.&#8221; APROVAÇÃO DO TEXTO ORIGINAL E PELA\r\nREJEIÇÃO DA EMENDA MODIFICATIVA Nº01/2021 AO PLO.",
+      "id": "111734",
+      "isVeto": false,
+      "title": "Parecer nº 481/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-20",
+  "description": "TORNA OBRIGATÓRIA A DISPONIBILIZAÇÃO DE INFORMAÇÃO PARA O COMBATE À SÍNDROME ALCOÓLICA FETAL (SAF) EM LANCHONETES, BARES E RESTAURANTES LOCALIZADOS NO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105693_texto_integral.pdf",
+      "filename": "105693_texto_integral.pdf",
+      "size": "333.8 KB"
+    }
+  ],
+  "id": "105693",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:27:27",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507096_tram.pdf",
+          "filename": "507096_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 432/21-CLJ OPINANDO PELA APROVAÇÃO COM A EMENDA MODIFICATIVA \r\nE Nº 481/21-CFO OPINANDO PELA APROVAÇÃO DO PROJETO E REJEIÇÃO DA EMENDA MODIFICATIVA. \r\n\r\nAGUARDANDO SAÚDE.",
+      "destinationUnit": "Comissão de Saúde",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-20 00:00:00",
+      "deadline": "2021-05-05",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 20/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 22/04 À 05/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105693",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 113/2021",
+  "voteResult": []
+}

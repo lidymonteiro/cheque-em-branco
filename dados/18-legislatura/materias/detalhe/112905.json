@@ -1,0 +1,203 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/112905",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/114757",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE LEGISLAÇÃO E JUSTIÇA\r\nsobre o Projeto de Lei Ordinária (PLO) nº\r\n316/2021, que dispõe sobre as garantias\r\nconstitucionais no ambiente escolar das redes de\r\nensino pública e privada no município do Recife;\r\npela APROVAÇÃO, com EMENDA\r\nSUPRESSIVA DA RELATORIA. ",
+      "id": "114757",
+      "isVeto": false,
+      "title": "Parecer nº 661/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115268",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE FINANÇAS E\r\nORÇAMENTO sobre o Projeto de Lei Ordinária\r\n(PLO) nº 316/2021, que dispõe sobre as\r\ngarantias constitucionais no ambiente escolar\r\ndas redes de ensino pública e privada no\r\nmunicípio do Recife; pela APROVAÇÃO, com\r\nEMENDA SUPRESSIVA DA RELATORIA. ",
+      "id": "115268",
+      "isVeto": false,
+      "title": "Parecer nº 698/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/122909",
+      "@type": "Materia",
+      "description": "Da Comissão de Legislação e Justiça sobre o PLO 316/2021, que DISPÕE SOBRE AS GARANTIAS CONSTITUCIONAIS NO AMBIENTE ESCOLAR DAS REDES DE ENSINO PÚBLICA E PRIVADA NO MUNICÍPIO DO RECIFE; pela REJEIÇÃO. ",
+      "id": "122909",
+      "isVeto": false,
+      "title": "Aditamento a Parecer nº 4/2022"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Dani Portela"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Ivan Moraes"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/31",
+          "@type": "Comissão",
+          "description": "CECTE",
+          "title": "Comissão de Educação, Cultura, Turismo e Esportes",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=31"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-04-19",
+      "description": "Relatoria de Cida Pedrosa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1222_parecer.pdf",
+          "filename": "1222_parecer.pdf",
+          "size": "544.6 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CECTE nº 31/2023"
+    }
+  ],
+  "date": "2021-09-08",
+  "description": "DISPÕE SOBRE AS GARANTIAS CONSTITUCIONAIS NO AMBIENTE ESCOLAR DAS REDES DE ENSINO PÚBLICA E PRIVADA NO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F112905_texto_integral.pdf",
+      "filename": "112905_texto_integral.pdf",
+      "size": "416.8 KB"
+    }
+  ],
+  "id": "112905",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-05 11:35:41",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506270_tram.pdf",
+          "filename": "506270_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2023-04-19 15:25:53",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 661/21-CLJ COM ADITAMENTO N&ordm; 04/22-CLJ pela REJEI&Ccedil;&Atilde;O.</p>\r\n<p>e PARECER N&ordm; 698/21-CFO pela APROVA&Ccedil;&Atilde;O, com EMENDA SUPRESSIVA DA RELATORIA.</p>\r\n<p>e PARECER N&ordm; 31/23-CECTE PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F277371_tram.pdf",
+          "filename": "277371_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2022-03-25 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 661/21-CLJ COM ADITAMENTO N&ordm; 04/22-CLJ pela REJEI&Ccedil;&Atilde;O.</p>\r\n<p>e PARECER N&ordm; 698/21-CFO pela APROVA&Ccedil;&Atilde;O, com EMENDA SUPRESSIVA DA RELATORIA.</p>\r\n<p>AGUARDANDO CECTE.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F210334_tram.pdf",
+          "filename": "210334_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-10-25 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 661/21-CLJ pela APROVA&Ccedil;&Atilde;O, com EMENDA SUPRESSIVA DA RELATORIA</p>\r\n<p>e PARECER N&ordm; 698/21-CFO pela APROVA&Ccedil;&Atilde;O, com EMENDA SUPRESSIVA DA RELATORIA.</p>\r\n<p>AGUARDANDO CECTE.</p>",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F164246_tram.pdf",
+          "filename": "164246_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-10-21 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARCER N&ordm; 661/21-CLJ pela APROVA&Ccedil;&Atilde;O, com EMENDA SUPRESSIVA DA RELATORIA.</p>\r\n<p>AGUARDANDO CFO E CECTE.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F163646_tram.pdf",
+          "filename": "163646_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-13 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 13/09/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 14/09/2021 ATÉ 27/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=112905",
+  "signedProposition": {
+    "checksum": "P2962944848/29446",
+    "cod_proposicao": 29446,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F29446_signed.pdf",
+    "filename": "29446_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 316/2021",
+  "voteResult": []
+}

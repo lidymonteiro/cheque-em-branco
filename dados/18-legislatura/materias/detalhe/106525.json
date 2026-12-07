@@ -1,0 +1,239 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/106525",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=106525&modal=1",
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108960",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) N.º 146/2021, DISPÕE SOBRE\r\nINSTITUIR CAMPANHA &#8220;ESCOLA AMIGA DOS\r\nANIMAIS&#8221; NA REDE PÚBLICA MUNICIPAL DE ENSINO.\r\nPELA APROVAÇÃO.",
+      "id": "108960",
+      "isVeto": false,
+      "title": "Parecer nº 289/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111932",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) Nº 146/2021 “DISPÕE SOBRE A INSTITUIÇÃO DA\r\nCAMPANHA “ESCOLA AMIGA DOS ANIMAIS” NA REDE\r\nPÚBLICA MUNICIPAL DE ENSINO.”. PELA APROVAÇÃO.\r\n",
+      "id": "111932",
+      "isVeto": false,
+      "title": "Parecer nº 498/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Andreza Romero"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-02-23",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F45_parecer.pdf",
+          "filename": "45_parecer.pdf",
+          "size": "334.5 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 39/2022"
+    }
+  ],
+  "date": "2021-05-04",
+  "description": "DISPÕE SOBRE A INSTITUIÇÃO DA CAMPANHA &amp;#8220;ESCOLA AMIGA DOS ANIMAIS&amp;#8221; NA REDE PÚBLICA MUNICIPAL DE ENSINO.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F106525_texto_integral.pdf",
+      "filename": "106525_texto_integral.pdf",
+      "size": "292.4 KB"
+    }
+  ],
+  "id": "106525",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-03-24 00:00:00",
+      "deadline": null,
+      "description": "<p>VETO TOTAL DA PROPOSI&Ccedil;&Atilde;O SEGUNDO OF&Iacute;CIO N&ordm; 015/2022-GP-SEGOV PUBLICADO NO DI&Aacute;RIO OFICIAL N&ordm; 40 DE 24/03/2022</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F224076_tram.pdf",
+          "filename": "224076_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Veto total da proposição"
+    },
+    {
+      "date": "2022-03-01 00:00:00",
+      "deadline": "2022-03-22",
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 107/2022-CMR, RECEBIDO EM 01/03/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI.</p>\r\n<p>PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO - AT&Eacute; 22/03/2022.</p><p>Protocolado na Prefeitura Municipal sob nº  em </p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208437_tram.pdf",
+          "filename": "208437_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-03-01 00:00:00",
+      "deadline": "2022-03-22",
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 107/2022-CMR, RECEBIDO EM 01/03/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI.</p>\r\n<p>PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO - AT&Eacute; 22/03/2022.</p><p>Protocolado na Prefeitura Municipal sob nº  em </p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-03-01 00:00:00",
+      "deadline": "2022-03-22",
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 107/2022-CMR, RECEBIDO EM 01/03/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI.</p>\r\n<p>PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO - AT&Eacute; 22/03/2022.</p><p>Protocolado na Prefeitura Municipal sob nº  em </p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208435_tram.pdf",
+          "filename": "208435_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-02-28 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER N&ordm; 39/2022 DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O APROVADO NA ORDEM DO DIA 28/02/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208434_tram.pdf",
+          "filename": "208434_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2022-02-22 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA DO DIA 22/02/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F200537_tram.pdf",
+          "filename": "200537_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-02-21 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA DO DIA 21/02/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F200124_tram.pdf",
+          "filename": "200124_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-19 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER \r\nNº 289/21-CECTE OPINANDO PELA APROVAÇÃO\r\nE Nº 146/21-CLJ OPINANDO PELA APROVAÇÃO COM EMENDA SUPRESSIVA E MODIFICATIVA DA RELATORIA. \r\nAGUARDANDO CMA.",
+      "destinationUnit": "Comissão de Meio Ambiente",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-17 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 289/21-CECTE OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ E CMA.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-04 00:00:00",
+      "deadline": "2021-05-18",
+      "description": " APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 04/05/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 05 À 18/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=106525",
+  "signedProposition": {
+    "checksum": "P4121955155/9483",
+    "cod_proposicao": 9483,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F9483_signed.pdf",
+    "filename": "9483_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 146/2021",
+  "voteResult": []
+}

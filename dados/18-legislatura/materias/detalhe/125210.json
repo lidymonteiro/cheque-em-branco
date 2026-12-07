@@ -1,0 +1,207 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/125210",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [
+    {
+      "authorship": [
+        {
+          "description": "Parlamentar",
+          "title": "Ivan Moraes"
+        }
+      ],
+      "date": "2022-05-24",
+      "description": "Emenda supressiva ao PLO nº 185/2022.",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=emenda%2F1386_emenda.pdf",
+          "filename": "1386_emenda.pdf",
+          "size": "163.9 KB"
+        }
+      ],
+      "id": "1386",
+      "title": "Emenda Supressiva nº 1"
+    },
+    {
+      "authorship": [
+        {
+          "description": "Parlamentar",
+          "title": "Ivan Moraes"
+        }
+      ],
+      "date": "2022-05-24",
+      "description": "Emenda modificativa ao Projeto de Lei Ordinária nº 185/2022.",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=emenda%2F1387_emenda.pdf",
+          "filename": "1387_emenda.pdf",
+          "size": "237.4 KB"
+        }
+      ],
+      "id": "1387",
+      "title": "Emenda Modificativa nº 2"
+    },
+    {
+      "authorship": [
+        {
+          "description": "Parlamentar",
+          "title": "Ivan Moraes"
+        }
+      ],
+      "date": "2022-05-24",
+      "description": "Emenda aditiva ao PLO nº 185/2022.",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=emenda%2F1388_emenda.pdf",
+          "filename": "1388_emenda.pdf",
+          "size": "324.1 KB"
+        }
+      ],
+      "id": "1388",
+      "title": "Emenda Modificativa nº 3"
+    }
+  ],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fred Ferreira"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "C",
+      "conclusionLabel": "Contrário",
+      "date": "2022-06-20",
+      "description": "Relatoria de Samuel Salazar",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F533_parecer.pdf",
+          "filename": "533_parecer.pdf",
+          "size": "697.2 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela rejeição",
+      "title": "Parecer CLJ nº 195/2022"
+    }
+  ],
+  "date": "2022-05-10",
+  "description": "Institui a “Área de Segurança Escolar” no\r\nperímetro das escolas do município do Recife e a\r\ndefine como espaço de prioridade especial do\r\nPoder Público.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F125210_texto_integral.pdf",
+      "filename": "125210_texto_integral.pdf",
+      "size": "649.4 KB"
+    }
+  ],
+  "id": "125210",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:30:53",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506961_tram.pdf",
+          "filename": "506961_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-06-20 13:11:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 195/22-CLJ PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CECTE E CSC.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F231892_tram.pdf",
+          "filename": "231892_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-05-10 08:05:16",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 10/05/2022 às 08h05 - protocolo nº 6200/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F220870_tram.pdf",
+          "filename": "220870_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    },
+    {
+      "date": "2022-05-10 00:00:00",
+      "deadline": "2022-05-24",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 10/05/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 24/05/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F221568_tram.pdf",
+          "filename": "221568_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "6200/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=125210",
+  "signedProposition": {
+    "checksum": "P2821823306/15311",
+    "cod_proposicao": 15311,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F15311_signed.pdf",
+    "filename": "15311_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 185/2022",
+  "voteResult": []
+}

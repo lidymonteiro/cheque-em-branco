@@ -1,0 +1,92 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/109447",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112565",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE LEI\r\nORDINÁRIA Nº 240/2021, QUE TORNA\r\nOBRIGATÓRIA A INCLUSÃO DE DISCIPLINAS\r\nQUE CONTENHAM NOÇÕES DE EDUCAÇÃO\r\nAMBIENTAL E DE CRIMES AMBIENTAIS NOS\r\nCURSOS DE FORMAÇÃO DA GUARDA\r\nMUNICIPAL DO RECIFE. PELA APROVAÇÃO.",
+      "id": "112565",
+      "isVeto": false,
+      "title": "Parecer nº 553/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Andreza Romero"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-06-28",
+  "description": "TORNA OBRIGATÓRIA A INCLUSÃO DE DISCIPLINAS QUE CONTENHAM NOÇÕES DE EDUCAÇÃO AMBIENTAL E DE \r\nCRIMES AMBIENTAIS NOS CURSOS DE FORMAÇÃO DA GUARDA MUNICIPAL DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F109447_texto_integral.pdf",
+      "filename": "109447_texto_integral.pdf",
+      "size": "392.5 KB"
+    }
+  ],
+  "id": "109447",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 07:55:48",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506905_tram.pdf",
+          "filename": "506905_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-08-30 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 553/21-CECTE PELA APROVAÇÃO.\r\nAGUARDANDO CLJ E MEIO AMBIENTE.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 30/06/2021 ATÉ 09/08/2021.\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=109447",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 240/2021",
+  "voteResult": []
+}

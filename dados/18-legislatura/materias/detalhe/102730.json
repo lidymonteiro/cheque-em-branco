@@ -1,0 +1,220 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/102730",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104259",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIO (PLO) Nº 04/2021, QUE: &#8220;DECLARA PATRIMÔNIO CULTURAL IMATERIAL DO MUNICÍPIO DO RECIFE O RITMO MUSICAL FORRÓ&#8221;; PELA APROVAÇÃO ATRAVÉS DO SISTEMA DE DELIBERAÇÃO REMOTA - MEMO Nº 06/2021-CLJ.",
+      "id": "104259",
+      "isVeto": false,
+      "title": "Parecer nº 19/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107505",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES OPINANDO PELA APROVAÇÃO DO PLO 04/2021",
+      "id": "107505",
+      "isVeto": false,
+      "title": "Parecer nº 184/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Almir Fernando"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-24",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F160_parecer.pdf",
+          "filename": "160_parecer.pdf",
+          "size": "338 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 53/2022"
+    }
+  ],
+  "date": "2021-01-15",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 1720,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1720",
+      "num_norma": 18910,
+      "sgl_norma": "LEI",
+      "title": "LEI 18910/2022"
+    }
+  ],
+  "description": "DECLARA PATRIMÔNIO CULTURAL IMATERIAL DO MUNICÍPIO DO RECIFE O RITMO MUSICAL FORRÓ.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F102730_texto_integral.pdf",
+      "filename": "102730_texto_integral.pdf",
+      "size": "165.8 KB"
+    }
+  ],
+  "id": "102730",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-04-18 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.910/2022, SANCIONADA EM 18/04/2022, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 51, DE 19/04/2022.</p>\r\n<p>ARQUIVADO ORIGINAL DA PROPOSI&Ccedil;&Atilde;O NO AUT&Oacute;GRAFOS DO EXERC&Iacute;CIO DE 2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F217521_tram.pdf",
+          "filename": "217521_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2022-03-29 00:00:00",
+      "deadline": "2022-04-20",
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 196/2022-CMR, RECEBIDO EM 29/03/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F214379_tram.pdf",
+          "filename": "214379_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-03-22 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER N&ordm; 53/2022 DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O APROVADO NO PROLONGAMENTO DA ORDEM DO DIA DA REUNI&Atilde;O EXTRAORDIN&Aacute;RIA DO DIA 22/03/2022</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F210167_tram.pdf",
+          "filename": "210167_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2022-03-22 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 22/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F209461_tram.pdf",
+          "filename": "209461_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-03-21 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 21/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208963_tram.pdf",
+          "filename": "208963_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 19/21-CLJ E 184/21-CECTE, AMBOS OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-03-08 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 19/21-CLJ OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO CECTE.",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-02 00:00:00",
+      "deadline": "2021-03-01",
+      "description": "APRESENTADO EM REUNIÃO REMOTA DO DIA 02/02/2021. ENCAMINHADO PARA ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES.(VIDE DESPACHO INICIAL) PRAZO PARA RECEBIMENTO DE EMENDAS DE 16/02 À 1/03/2021.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=102730",
+  "signedProposition": {
+    "checksum": "P1051866476/11571",
+    "cod_proposicao": 11571,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F11571_signed.pdf",
+    "filename": "11571_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 4/2021",
+  "voteResult": []
+}

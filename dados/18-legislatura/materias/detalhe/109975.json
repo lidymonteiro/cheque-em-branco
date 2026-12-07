@@ -1,0 +1,109 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/109975",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/119456",
+      "@type": "Materia",
+      "description": "Da Comissão de Direitos Humanos e Cidadania  sobre o Projeto de Resolução nº 25/2021, opinando pela Aprovação.",
+      "id": "119456",
+      "isVeto": false,
+      "title": "Parecer nº 4/2022"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Osmar Ricardo"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-07-02",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 1021,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1021",
+      "num_norma": 2769,
+      "sgl_norma": "RS",
+      "title": "RS 2769/2022"
+    }
+  ],
+  "description": "INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A &amp;#8220;FRENTE PARLAMENTAR EM DEFESA DA CIDADANIA LGBTQIA+&amp;#8221;.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F109975_texto_integral.pdf",
+      "filename": "109975_texto_integral.pdf",
+      "size": "301.5 KB"
+    }
+  ],
+  "id": "109975",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-05-23 00:00:00",
+      "deadline": null,
+      "description": "<p>RESOLU&Ccedil;&Atilde;O N&ordm; 2769/2022, PROMULGADO EM 23/05/2022, PUBLICADO NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 71, DE 28/05/2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F226080_tram.pdf",
+          "filename": "226080_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2022-05-23 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA EM REUNI&Atilde;O ORDIN&Aacute;RIA DO DIA 23/05/2022.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F224217_tram.pdf",
+          "filename": "224217_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2021-07-13 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO EM REUNIÃO PLENÁRIA REMOTA DO DIA 05/07/2021. ENCAMINHADO ÀS COMISSÕES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 02 A 13/08/21.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=109975",
+  "substitute": [],
+  "title": "Projeto de Resolução nº 25/2021",
+  "voteResult": []
+}

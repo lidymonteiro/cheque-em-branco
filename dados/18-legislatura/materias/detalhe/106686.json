@@ -1,0 +1,110 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/106686",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109062",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E\r\nORÇAMENTO SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) Nº 149/2021, QUE DISPÕE\r\nSOBRE A IMPLANTAÇÃO DE ESTÁTUA OU BUSTO EM\r\nHOMENAGEM AO CANTOR E COMPOSITOR\r\nPERNAMBUCANO AUGUSTO CÉSAR; PELA\r\nREJEIÇÃO. ",
+      "id": "109062",
+      "isVeto": false,
+      "title": "Parecer nº 312/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110459",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) N.º 149/2021, DISPÕE SOBRE A IMPLANTAÇÃO DE ESTÁTUA OU BUSTO EM HOMENAGEM AO CANTOR E COMPOSITOR PERNAMBUCANO AUGUSTO CÉSAR PELA APROVAÇÃO",
+      "id": "110459",
+      "isVeto": false,
+      "title": "Parecer nº 352/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Dilson Batista"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-06",
+  "description": "DISPÕE SOBRE A IMPLANTAÇÃO DE ESTÁTUA OU BUSTO EM HOMENAGEM AO CANTOR E COMPOSITOR PERNAMBUCANO AUGUSTO CÉSAR.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F106686_texto_integral.pdf",
+      "filename": "106686_texto_integral.pdf",
+      "size": "243.7 KB"
+    }
+  ],
+  "id": "106686",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:04:04",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507040_tram.pdf",
+          "filename": "507040_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-07-27 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER N° 312/21-CFO OPINANDO PELA REJEIÇÃO E Nº 352/21-CECTE OPINANDO PELA APROVAÇÃO.\r\n AGUARDANDO CLJ.",
+      "destinationUnit": "Legislação e Justiça-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-21 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER N° 312/21-CFO OPINANDO PELA REJEIÇÃO. AGUARDANDO CECTE E CLJ.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-10 00:00:00",
+      "deadline": "2021-05-24",
+      "description": " APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 10/05/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 11 À 24/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=106686",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 149/2021",
+  "voteResult": []
+}

@@ -1,0 +1,55 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/157392",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=157392&modal=1",
+  "amendment": [],
+  "attached": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/89988",
+      "@type": "Materia",
+      "annexationDate": "2024-12-12",
+      "description": "INSTITUI O NÚCLEO DE ENFRENTAMENTO AO TRÁFICO DE PESSOAS NO MUNICÍPIO DO RECIFE - NETPE/RECIFE. ",
+      "id": "89988",
+      "title": "Projeto de Lei Ordinária nº 220/2019"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": false,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-20",
+  "description": "Veto Total ao PLO 220/2019.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F157392_texto_integral.pdf",
+      "filename": "157392_texto_integral.pdf",
+      "size": "134.4 KB"
+    }
+  ],
+  "id": "157392",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=157392",
+  "substitute": [],
+  "title": "Veto nº 25/2021",
+  "voteResult": []
+}

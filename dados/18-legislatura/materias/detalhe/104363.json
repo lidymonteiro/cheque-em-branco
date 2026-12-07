@@ -1,0 +1,393 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104363",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/106222",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) N.º 62/2021, QUE INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE O “DIA MARIELLE FRANCO DE ENFRENTAMENTO À VIOLÊNCIA POLÍTICA CONTRA MULHERES NEGRAS, LGBTQIA+ E PERIFÉRICAS”, PELA\r\nAPROVAÇÃO.",
+      "id": "106222",
+      "isVeto": false,
+      "title": "Parecer nº 100/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107202",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES SOBRE O PROJETO DE LEI ORDINÁRIA Nº 062/2021, QUE INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE O &#8220;DIA MARIELLE FRANCO DE ENFRENTAMENTO À VIOLÊNCIA POLÍTICA CONTRA MULHERES NEGRAS, LGBTQIA+ E PERIFÉRICAS&#8221;. PELA APROVAÇÃO.",
+      "id": "107202",
+      "isVeto": false,
+      "title": "Parecer nº 172/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/125973",
+      "@type": "Materia",
+      "description": "VETO PARCIAL AO PLO Nº 62/21 - Inclui no Calendário Oficial de Eventos do Município do Recife, o \"Dia Júlia Santiago de Enfrentamento à Violência Política contra as Mulheres\".",
+      "id": "125973",
+      "isVeto": true,
+      "title": "Veto nº 21/2022"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Dani Portela"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-25",
+      "description": "Relatoria de Renato Antunes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F171_parecer.pdf",
+          "filename": "171_parecer.pdf",
+          "size": "429.9 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 78/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-04-18",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F281_parecer.pdf",
+          "filename": "281_parecer.pdf",
+          "size": "298 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 74/2022"
+    }
+  ],
+  "date": "2021-03-11",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 1680,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1680",
+      "num_norma": 18926,
+      "sgl_norma": "LEI",
+      "title": "LEI 18926/2022"
+    }
+  ],
+  "description": "INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE O “DIA MARIELLE FRANCO DE ENFRENTAMENTO À VIOLÊNCIA POLÍTICA CONTRA MULHERES NEGRAS, LGBTQIA+ E PERIFÉRICAS”.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104363_texto_integral.pdf",
+      "filename": "104363_texto_integral.pdf",
+      "size": "139.5 KB"
+    }
+  ],
+  "id": "104363",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-06-21 10:43:00",
+      "deadline": null,
+      "description": "<p>ACEITO O VETO PARCIAL NA REUNI&Atilde;O ORDIN&Aacute;RIA DO DIA 20/06/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F295681_tram.pdf",
+          "filename": "295681_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Aceito veto parcial do Prefeito"
+    },
+    {
+      "date": "2022-05-24 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.926/2021, SANCIONADA EM 13/05/22, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 67, DE 19/05/2022.<br />OF&Iacute;CIO N&ordm; 34/2022-GP-SEGOV DE 13/05/22 DO VETO PARCIAL M&ordm; 21/22, ENVIADA &Agrave; CLJ.</p>",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F224333_tram.pdf",
+          "filename": "224333_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Veto parcial da proposição"
+    },
+    {
+      "date": "2022-05-13 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.926/2021, SANCIONADA EM 13/05/22, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 67, DE 19/05/2022.<br />OF&Iacute;CIO DO VETO PARCIAL N&ordm; 34/2022-GP-SEGOV DE 13/05/22.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado parcialmente"
+    },
+    {
+      "date": "2022-04-27 00:00:00",
+      "deadline": null,
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 257/2022-CMR, RECEBIDO EM 25/04/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 16/05/2022.</p><p>Protocolado na Prefeitura Municipal sob nº  em </p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F218276_tram.pdf",
+          "filename": "218276_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-04-26 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER N&ordm; 74/2022, DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O, EM DISCUSS&Atilde;O &Uacute;NICA NA ORDEM DO DIA 19/04/2022.</p>",
+      "destinationUnit": "Comissão de Redação",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F218111_tram.pdf",
+          "filename": "218111_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2022-04-18 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O O SUBSTITUTIVO N&ordm; 01/22 NA ORDEM DO DIA 18/04/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F217610_tram.pdf",
+          "filename": "217610_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-04-04 00:00:00",
+      "deadline": null,
+      "description": "<p>ADIADA A DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 04/04/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F213803_tram.pdf",
+          "filename": "213803_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2022-03-25 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 78/22-CLJ PELA APROVA&Ccedil;&Atilde;O DO SUBSTITUTIVO N&ordm; 01/22.</p>\r\n<p>AGUARDANDO CECTE.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F210301_tram.pdf",
+          "filename": "210301_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-03-21 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 21/03/2022. RETORNA &Agrave;S COMISS&Otilde;ES EM FACE DA APRESENTA&Ccedil;&Atilde;O DO SUBSTITUTIVO N&ordm; 01.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208950_tram.pdf",
+          "filename": "208950_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-03-15 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 15/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208945_tram.pdf",
+          "filename": "208945_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-03-14 00:00:00",
+      "deadline": null,
+      "description": "<p>PREJUDICADA A VOTA&Ccedil;&Atilde;O POR N&Atilde;O ATINGIR O QUOR&Uacute;M REGIMENTAL EM 14/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F207161_tram.pdf",
+          "filename": "207161_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "em fase de votação "
+    },
+    {
+      "date": "2021-05-14 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 100/21-CLJ E Nº 172/21-CECTE, AMBOS OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-04-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 100/21-CLJ OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO CECTE.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-15 00:00:00",
+      "deadline": "2021-03-29",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 15/03/2021. ENVIADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 16 À 29/03/2021. VER COMISSÕES NO DESPACHO INICIAL.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104363",
+  "signedProposition": {
+    "checksum": "P2395691625/11295",
+    "cod_proposicao": 11295,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F11295_signed.pdf",
+    "filename": "11295_signed.pdf"
+  },
+  "substitute": [
+    {
+      "authorship": [
+        {
+          "description": "Parlamentar",
+          "title": "Michele Collins"
+        }
+      ],
+      "date": "2022-03-21",
+      "description": "Substitutivo ao Projeto de Lei Ordinária nº 62/2021, de autoria da Vereadora Dani Portela.",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=substitutivo%2F2_substitutivo.pdf",
+          "filename": "2_substitutivo.pdf",
+          "size": "942.5 KB"
+        }
+      ],
+      "id": "2",
+      "title": "Substitutivo nº 1"
+    }
+  ],
+  "title": "Projeto de Lei Ordinária nº 62/2021",
+  "voteResult": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@sessoes/424",
+      "cod_ordem": 42352,
+      "cod_sessao_plen": 424,
+      "date": "2022-03-14",
+      "description": "11ª Reunião Ordinária",
+      "fase_nome": "Pauta",
+      "origem": "ordem_dia",
+      "quorum": "Maioria simples",
+      "result": [
+        {
+          "absent": 0,
+          "abstention": 0,
+          "contrary": 0,
+          "favorable": 2
+        }
+      ],
+      "resultModalUrl": "https://e-processo.recife.pe.leg.br/consultas/sessao_plenaria/sessao_plenaria_mostrar_painel_proc?cod_sessao_plen=424&cod_ordem=42352&cod_materia=104363&tipo_materia=ordemdia&modal=1",
+      "tipo_materia": "ordemdia",
+      "title": "Votação Prejudicada",
+      "turn": "1ª Discussão",
+      "votingType": "Simbólica"
+    }
+  ]
+}

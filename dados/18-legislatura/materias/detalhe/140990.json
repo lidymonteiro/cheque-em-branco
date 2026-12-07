@@ -1,0 +1,276 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/140990",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/147136",
+      "@type": "Materia",
+      "description": "Veto Parcial ao PLO 146/2023 que institui a “Semana Municipal de Sensibilização e Conscientização sobre a Saúde Mental” no Calendário Oficial de Eventos do Município do Recife. ",
+      "id": "147136",
+      "isVeto": true,
+      "title": "Veto nº 29/2023"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Aline Mariano"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/31",
+          "@type": "Comissão",
+          "description": "CECTE",
+          "title": "Comissão de Educação, Cultura, Turismo e Esportes",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=31"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-08-23",
+      "description": "Relatoria de Professora Ana Lúcia",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1586_parecer.pdf",
+          "filename": "1586_parecer.pdf",
+          "size": "697.1 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CECTE nº 110/2023"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-11-29",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1926_parecer.pdf",
+          "filename": "1926_parecer.pdf",
+          "size": "683.8 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 121/2023"
+    }
+  ],
+  "date": "2023-06-26",
+  "derivedNorm": [
+    {
+      "ano_norma": 2023,
+      "cod_norma": 1544,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1544",
+      "num_norma": 19136,
+      "sgl_norma": "LEI",
+      "title": "LEI 19136/2023"
+    }
+  ],
+  "description": "Institui a “Semana Municipal de Sensibilização e Conscientização sobre a Saúde Mental” no Calendário Oficial de Eventos do Município do Recife.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F140990_texto_integral.pdf",
+      "filename": "140990_texto_integral.pdf",
+      "size": "213.9 KB"
+    }
+  ],
+  "id": "140990",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2024-12-10 08:55:45",
+      "deadline": null,
+      "description": "<p>ACEITO VETO, EM REUNI&Atilde;O PLEN&Aacute;RIA, NO DIA 09/12/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F392934_tram.pdf",
+          "filename": "392934_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2023-12-04 16:29:26",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.136/2023 SANCIONADA PARCIALMENTE EM 27/11/2023 E PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNICIPIO N&ordm; 155/2023 DE 30/11/2023. CONFORME OF&Iacute;CIO N&ordm; 102/2023- GP/SEGOV, O EXMO. SR. PREFEITO DO RECIFE VETOU PARCIALMENTE O PRESENTE PROJETO.&nbsp;</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F323287_tram.pdf",
+          "filename": "323287_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado parcialmente"
+    },
+    {
+      "date": "2023-11-07 11:35:36",
+      "deadline": "2023-11-28",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 692/2023-CMR, RECEBIDO EM 06/11/2023 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 28/11/2023.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F319284_tram.pdf",
+          "filename": "319284_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2023-10-30 14:31:22",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER N&deg;121/2023 EM DISCUSS&Atilde;O &Uacute;NICA NO PROLONGAMENTO DA ORDEM DO DIA 30/10/2023.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F318020_tram.pdf",
+          "filename": "318020_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2023-10-30 14:30:43",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA EM 30/10/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F318019_tram.pdf",
+          "filename": "318019_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-10-24 13:26:11",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA EM 24/10/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F317370_tram.pdf",
+          "filename": "317370_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-08-23 09:11:22",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 110/2023-CECTE PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ E CS.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F305930_tram.pdf",
+          "filename": "305930_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-06-28 10:26:33",
+      "deadline": "2023-08-03",
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 26/06/2023. AGUARDANDO PRAZO DE EMENDAS. (PRAZO FINAL: 03/08/2023)<br />DEVIDO AO RECESSO PARLAMENTAR DE 06/07 AT&Eacute; 31/07/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F296824_tram.pdf",
+          "filename": "296824_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2023-06-26 08:19:50",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 22/06/2023 10:41:08. Matéria incorporada em 26/06/2023 08:19:50, sob protocolo nº 10797/2023</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F295880_tram.pdf",
+          "filename": "295880_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "10797/2023",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=140990",
+  "signedProposition": {
+    "checksum": "P3545418109/35892",
+    "cod_proposicao": 35892,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F35892_signed.pdf",
+    "filename": "35892_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 146/2023",
+  "voteResult": []
+}

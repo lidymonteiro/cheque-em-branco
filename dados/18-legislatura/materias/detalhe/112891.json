@@ -1,0 +1,99 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/112891",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116162",
+      "@type": "Materia",
+      "description": "Da Comissão de Legislação e Justiça sobre o PLO 312/2021, que \r\nDISPÕE SOBRE A NULIDADE DA NOMEAÇÃO, POSSE OU CONTRATAÇÃO, PARA DETERMINADOS CARGOS E EMPREGOS PÚBLICOS, DE PESSOA CONDENADA POR CRIME SEXUAL CONTRA CRIANÇA OU ADOLESCENTE NO ÂMBITO DO MUNICÍPIO DO RECIFE; Pela REJEIÇÃO.\r\n",
+      "id": "116162",
+      "isVeto": false,
+      "title": "Parecer nº 771/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Wilton Brito"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-09-08",
+  "description": "DISPÕE SOBRE A NULIDADE DA NOMEAÇÃO, POSSE OU CONTRATAÇÃO, PARA DETERMINADOS CARGOS E\r\nEMPREGOS PÚBLICOS, DE PESSOA CONDENADA POR CRIME SEXUAL CONTRA CRIANÇA OU ADOLESCENTE NO\r\nÂMBITO DO MUNICÍPIO DO RECIFE.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F112891_texto_integral.pdf",
+      "filename": "112891_texto_integral.pdf",
+      "size": "199 KB"
+    }
+  ],
+  "id": "112891",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-12 10:34:06",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506830_tram.pdf",
+          "filename": "506830_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-11-24 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 771/21-CLJ PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CFO E CDHC.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F175593_tram.pdf",
+          "filename": "175593_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-13 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 13/09/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 14/09/2021 ATÉ 27/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=112891",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 312/2021",
+  "voteResult": []
+}

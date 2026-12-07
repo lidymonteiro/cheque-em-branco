@@ -1,0 +1,92 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104588",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/106875",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE SOBRE O PROJETO DE LEI ORDINÁRIA Nº 72/2021, QUE &#8220;ADICIONA O ARTIGO 90-A À LEI Nº 16004, DE 20 DE JANEIRO DE 1995, QUE &#8220;CRIA O CÓDIGO MUNICIPAL DE SAÚDE.&#8221; PELA APROVAÇÃO.",
+      "id": "106875",
+      "isVeto": false,
+      "title": "Parecer nº 137/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-22",
+  "description": "ADICIONA O ARTIGO 90-A À LEI Nº 16.004, DE 20 DE JANEIRO DE 1995, QUE \"CRIA O CÓDIGO MUNICIPAL DE SAÚDE&amp;#8221;.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104588_texto_integral.pdf",
+      "filename": "104588_texto_integral.pdf",
+      "size": "394 KB"
+    }
+  ],
+  "id": "104588",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:30:40",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507107_tram.pdf",
+          "filename": "507107_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-05-10 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 137/21-CS OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-22 00:00:00",
+      "deadline": "2021-04-06",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 22/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 23/03 à 06/04/2021.(VER COMISSÕES NO DESPACHO INICIAL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104588",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 72/2021",
+  "voteResult": []
+}

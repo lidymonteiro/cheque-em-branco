@@ -1,0 +1,168 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/112514",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/114785",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE LEGISLAÇÃO E JUSTIÇA\r\nsobre o Projeto de Lei (PLO) n.º 301/2021 que\r\nInstitui no Calendário Oficial de Eventos do\r\nMunicípio do Recife o “Dia Municipal da Favela”.\r\nPela APROVAÇÃO.",
+      "id": "114785",
+      "isVeto": false,
+      "title": "Parecer nº 680/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116077",
+      "@type": "Materia",
+      "description": "PARECER DE REDAÇÃO OPINANDO PELA APROVAÇÃO DO PLO 301/2021",
+      "id": "116077",
+      "isVeto": false,
+      "title": "Parecer nº 757/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Cida Pedrosa"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-08-27",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 865,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=865",
+      "num_norma": 18861,
+      "sgl_norma": "LEI",
+      "title": "LEI 18861/2021"
+    }
+  ],
+  "description": "INSTITUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE O &amp;#8220;DIA MUNICIPAL DA FAVELA&amp;#8221;.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F112514_texto_integral.pdf",
+      "filename": "112514_texto_integral.pdf",
+      "size": "201.6 KB"
+    }
+  ],
+  "id": "112514",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-12-22 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.861/2021, SANCIONADA EM 29/11/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 161, DE 30/11/2021. ARQUIVADO ORIGINAL DA PROPOSI&Ccedil;&Atilde;O NOS DOCUMENTOS DE REDA&Ccedil;&Atilde;O FINAL DO EXERC&Iacute;CIO DE 2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F186302_tram.pdf",
+          "filename": "186302_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado"
+    },
+    {
+      "date": "2021-12-22 00:00:00",
+      "deadline": null,
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 2220/2021-CMR, RECEBIDO EM 11/11/2021 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO, AT&Eacute; 03/12/2021</p><p>Protocolado na Prefeitura do Recife sob nº 006351 em 22-12-2021 14:44:17</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F186301_tram.pdf",
+          "filename": "186301_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-11-09 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 09/11/2021.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F170121_tram.pdf",
+          "filename": "170121_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2021-11-08 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA DA REUNI&Atilde;O ORDIN&Aacute;RIA REMOTA DO DIA 08/11/2021.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F170025_tram.pdf",
+          "filename": "170025_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-10-21 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO N&ordm; 680/21-CLJ PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CECTE.</p>",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F163955_tram.pdf",
+          "filename": "163955_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-30 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 30/08/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 31/08/2021 ATÉ 15/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=112514",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 301/2021",
+  "voteResult": []
+}

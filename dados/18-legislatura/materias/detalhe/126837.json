@@ -1,0 +1,477 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/126837",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=126837&modal=1",
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/157213",
+      "@type": "Materia",
+      "description": " Veto Parcial ao PLO n.º 207/2022, que dispõe sobre as bases para elaboração da Política Municipal de Uso e Distribuição de Remédios Derivados da Cannabis sp. No município do Recife e dá outras providências.",
+      "id": "157213",
+      "isVeto": true,
+      "title": "Veto nº 19/2024"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Cida Pedrosa"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Alcides Cardoso"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Alcides Teixeira Neto"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Aline Mariano"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Almir Fernando"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Chico Kiko"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Dani Portela"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Dilson Batista"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Doduel Varela"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Eriberto Rafael"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Fabiano Ferraz"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Hélio Guabiraba"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Ivan Moraes"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Jairo Britto"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Liana Cirne"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Marco Aurélio Filho"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Marcos di Bria Júnior"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Natália de Menudo"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Osmar Ricardo"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Paulo Muniz"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Prof Mirinho"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Rinaldo Júnior"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Romerinho Jatobá"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Samuel Salazar"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Tadeu Calheiros"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Zé Neto"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/43",
+          "@type": "Comissão",
+          "description": "CS",
+          "title": "Comissão de Saúde",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=43"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-11-03",
+      "description": "Relatoria de Paulo Muniz",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F902_parecer.pdf",
+          "filename": "902_parecer.pdf",
+          "size": "576.7 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CS nº 65/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/43",
+          "@type": "Comissão",
+          "description": "CS",
+          "title": "Comissão de Saúde",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=43"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-11-03",
+      "description": "Relatoria de Paulo Muniz",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F903_parecer.pdf",
+          "filename": "903_parecer.pdf",
+          "size": "576.7 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CS nº 66/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-10-23",
+      "description": "Relatoria de Aderaldo Pinto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2726_parecer.pdf",
+          "filename": "2726_parecer.pdf",
+          "size": "707.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado com Emendas",
+      "title": "Parecer CLJ nº 232/2024"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-12-31",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F3037_parecer.pdf",
+          "filename": "3037_parecer.pdf",
+          "size": "389.7 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 146/2024"
+    }
+  ],
+  "date": "2022-06-08",
+  "derivedNorm": [
+    {
+      "ano_norma": 2024,
+      "cod_norma": 1892,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1892",
+      "num_norma": 19324,
+      "sgl_norma": "LEI",
+      "title": "LEI 19324/2024"
+    }
+  ],
+  "description": "Dispõe sobre as bases para elaboração da \"Política Municipal de uso e distribuição de Remédios Derivados da Cannabis sp.” no município do Recife e dá outras providências.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F126837_texto_integral.pdf",
+      "filename": "126837_texto_integral.pdf",
+      "size": "1.9 MB"
+    }
+  ],
+  "id": "126837",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2025-09-23 13:59:01",
+      "deadline": null,
+      "description": "<p>ACEITO VETO PARCIAL DO PREFEITO EM REUNI&Atilde;O PLEN&Aacute;RIA DO DIA 22/09/2025.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F471472_tram.pdf",
+          "filename": "471472_tram.pdf",
+          "size": "16.7 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aceito veto parcial do Prefeito"
+    },
+    {
+      "date": "2024-12-09 08:09:05",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.324/2024, SANCIONADA PARCIALMENTE EM 28/11/2024, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 164, DE 30/11/2024 COM OF&Iacute;CIO N&ordm; 57/24-SEGOV.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F392600_tram.pdf",
+          "filename": "392600_tram.pdf",
+          "size": "16.8 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Veto parcial da proposição"
+    },
+    {
+      "date": "2024-11-06 10:28:36",
+      "deadline": "2024-11-28",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 431/2024-CMR, RECEBIDO EM 05/11/2024 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 28/11/2024.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F390149_tram.pdf",
+          "filename": "390149_tram.pdf",
+          "size": "16.9 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2024-11-06 10:25:56",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA PARECER N&ordm; 146/2024 EM REUNI&Atilde;O ORDIN&Aacute;RIA NO PROLONGAMENTO DA ORDEM DO DIA 05/11/2024.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F390148_tram.pdf",
+          "filename": "390148_tram.pdf",
+          "size": "16.8 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2024-11-05 10:58:41",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 29/10/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F389958_tram.pdf",
+          "filename": "389958_tram.pdf",
+          "size": "16.8 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2024-11-05 10:57:23",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 29/10/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F389957_tram.pdf",
+          "filename": "389957_tram.pdf",
+          "size": "16.8 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2024-10-23 11:01:35",
+      "deadline": null,
+      "description": "<p>RECEBIDOS PARECERES N&deg; 65/2022 CS PELA APROVA&Ccedil;&Atilde;O E N&deg; 232/2024 CLJ PELA APROVA&Ccedil;&Atilde;O COM EMENDA.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O NA PAUTA.</p>\r\n<p>&nbsp;</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F389238_tram.pdf",
+          "filename": "389238_tram.pdf",
+          "size": "16.8 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2022-06-13 00:00:00",
+      "deadline": "2022-06-29",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 13/06/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 29/06/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F230749_tram.pdf",
+          "filename": "230749_tram.pdf",
+          "size": "16.8 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2022-06-08 16:42:22",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 08/06/2022 às 16h42 - protocolo nº 7800/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F230017_tram.pdf",
+          "filename": "230017_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "7800/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=126837",
+  "signedProposition": {
+    "checksum": "P1339901307/22258",
+    "cod_proposicao": 22258,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F22258_signed.pdf",
+    "filename": "22258_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 207/2022",
+  "voteResult": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@sessoes/1130",
+      "cod_ordem": 75580,
+      "cod_sessao_plen": 1130,
+      "date": "2024-11-04",
+      "description": "66ª Reunião Ordinária",
+      "fase_nome": "Pauta",
+      "origem": "ordem_dia",
+      "quorum": "Maioria simples",
+      "result": [
+        {
+          "absent": 0,
+          "abstention": 0,
+          "contrary": 1,
+          "favorable": 21
+        }
+      ],
+      "resultModalUrl": "https://e-processo.recife.pe.leg.br/consultas/sessao_plenaria/sessao_plenaria_mostrar_painel_proc?cod_sessao_plen=1130&cod_ordem=75580&cod_materia=126837&tipo_materia=ordemdia&modal=1",
+      "tipo_materia": "ordemdia",
+      "title": "Aprovado",
+      "turn": "2ª Discussão",
+      "votingType": "Simbólica"
+    }
+  ]
+}

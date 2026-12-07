@@ -1,0 +1,85 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/106295",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110597",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO,\r\nCULTURA, TURISMO E\r\nESPORTES, SOBRE O PROJETO DE LEI\r\nORDINÁRIA Nº 141/2021 QUE DENOMINA\r\n&#8220;RUA NOVA CANTOR AUGUSTO CÉSAR&#8221; A RUA\r\nQUE LIGA A PRAÇA DA INDEPENDÊNCIA À PONTE\r\nDA BOA VISTA, LOCALIZADA NO BAIRRO DE\r\nSANTO ANTÔNIO, NO MUNICÍPIO DO RECIFE.\r\nPELA APROVAÇÃO.",
+      "id": "110597",
+      "isVeto": false,
+      "title": "Parecer nº 407/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fabiano Ferraz"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-30",
+  "description": "DENOMINA &amp;#8220;RUA NOVA CANTOR AUGUSTO CÉSAR&amp;#8221; A RUA QUE LIGA A PRAÇA DA INDEPENDÊNCIA À PONTE DA BOA VISTA, LOCALIZADA NO BAIRRO DE SANTO ANTÔNIO, NO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F106295_texto_integral.pdf",
+      "filename": "106295_texto_integral.pdf",
+      "size": "587.5 KB"
+    }
+  ],
+  "id": "106295",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-08-04 00:00:00",
+      "deadline": null,
+      "description": "PROPOSIÇÃO ARQUIVADA A PEDIDO DO AUTOR SEGUNDO O MEMORANDO Nº 32/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Retirado pelo autor / arquivado"
+    },
+    {
+      "date": "2021-07-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 407/21-CECTE PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-03 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 03/05/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 04 À 18/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)  ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=106295",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 141/2021",
+  "voteResult": []
+}

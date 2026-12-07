@@ -1,0 +1,102 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/102902",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104909",
+      "@type": "Materia",
+      "description": "COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) N.º 10/2021,QUE&#8220;PROÍBE,NO MUNICÍPIO DO RECIFE,O FORNECIMENTO DE PRODUTOS DE PLÁSTICO DE USO ÚNICO A CLIENTES EM ESTABELECIMENTOS COMERCIAIS E EM EVENTOS QUE ESPECIFICA&#8221;;PELA APROVAÇÃO",
+      "id": "104909",
+      "isVeto": false,
+      "title": "Parecer nº 52/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fred Ferreira"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-01-28",
+  "description": "PROÍBE, NO MUNICÍPIO DO RECIFE, O FORNECIMENTO DE PRODUTOS DE PLÁSTICO DE USO ÚNICO A CLIENTES EM ESTABELECIMENTOS COMERCIAIS E EM EVENTOS QUE ESPECIFICA.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F102902_texto_integral.pdf",
+      "filename": "102902_texto_integral.pdf",
+      "size": "343.1 KB"
+    }
+  ],
+  "id": "102902",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:57:25",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507020_tram.pdf",
+          "filename": "507020_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 52/21-CFO e 180/21-CMA, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO LEGISLAÇÃO E JUSTIÇA.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-05 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 52/21-CFO OPINANDO PELA APROVAÇÃO. AGUARDANDO COMISSÃO DE MEIO AMBIENTE E LEGISLAÇÃO E JUSTIÇA.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-02 00:00:00",
+      "deadline": "2021-03-01",
+      "description": "APRESENTADO EM REUNIÃO REMOTA DO DIA 02/02/2021. ENCAMINHADO PARA ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES.(VIDE DESPACHO INICIAL) PRAZO PARA RECEBIMENTO DE EMENDAS DE 16/02 À 1/03/2021.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=102902",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 10/2021",
+  "voteResult": []
+}

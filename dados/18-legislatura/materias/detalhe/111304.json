@@ -1,0 +1,154 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/111304",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112942",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA\r\nSOBRE O PROJETO DE LEI DO EXECUTIVO (PLE) Nº\r\n26/2021, AUTORIZA O PODER EXECUTIVO A PROCEDER\r\nÀ CESSÃO DE IMÓVEL INTEGRANTE DE SEU PATRIMÔNIO\r\nAO PODER EXECUTIVO DO ESTADO DE PERNAMBUCO.\r\nPELA APROVAÇÃO.",
+      "id": "112942",
+      "isVeto": false,
+      "title": "Parecer nº 569/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112945",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI DO EXECUTIVO\r\n(PLE) Nº 26/2021, QUE &#8220;AUTORIZA O PODER EXECUTIVO A PROCEDER À CESSÃO DE IMÓVEL INTEGRANTE DE SEU PATRIMÔNIO AO PODER EXECUTIVO\r\nDO ESTADO DE PERNAMBUCO.&#8221;; PELA APROVAÇÃO.",
+      "id": "112945",
+      "isVeto": false,
+      "title": "Parecer nº 571/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112947",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE PLANEJAMENTO URBANO\r\nE OBRAS, PELA APROVAÇÃO DO PROJETO\r\nDE LEI DO EXECUTIVO Nº 26/2021, DE\r\nAUTORIA DO CHEFE DO PODER EXECUTIVO\r\nMUNICIPAL, QUE DISPÕE SOBRE A\r\nAUTORIZAÇÃO PARA CESSÃO DE IMÓVEL,\r\nINTEGRANTE DO PATRIMÔNIO DA\r\nPREFEITURA DA CIDADE DO RECIFE, AO\r\nPODER EXECUTIVO DO ESTADO DE\r\nPERNAMBUCO.",
+      "id": "112947",
+      "isVeto": false,
+      "title": "Parecer nº 573/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-08-10",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 850,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=850",
+      "num_norma": 18839,
+      "sgl_norma": "LEI",
+      "title": "LEI 18839/2021"
+    }
+  ],
+  "description": "AUTORIZA O PODER EXECUTIVO A PROCEDER À CESSÃO DE IMÓVEL INTEGRANTE DE SEU PATRIMÔNIO AO PODER EXECUTIVO DO ESTADO DE PERNAMBUCO.",
+  "file": [],
+  "id": "111304",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-09-25 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.839/2021, SANCIONADA EM 24/09/2021, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 132, DE 25/09/2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "REDAÇÃO FINAL ENCAMINHADA PELO OFÍCIO Nº 1941/2021-CMR, RECEBIDO EM 16/09/2021 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS ÚTEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO, DE 17/09 ATÉ 07/10/2021.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-09-14 00:00:00",
+      "deadline": null,
+      "description": "APROVADO O PARECER Nº 598/2021 DA COMISSÃO DE REDAÇÃO EM DISCUSSÃO ÚNICA NO PROLONGAMENTO DA ORDEM DO DIA DA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 14/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-09-14 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA ORDEM DO DIA DA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 14/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-09-14 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA DO DIA 14/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-09-13 00:00:00",
+      "deadline": null,
+      "description": "POR SOLICITAÇÃO DO LÍDER DO GOVERNO, VEREADOR SAMUEL SALAZAR, FOI ADIADA A DISCUSSÃO DO PRESENTE PROJETO DA REUNIÃO ORDINÁRIA REMOTA DO DIA 13/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Adiada Discussão"
+    },
+    {
+      "date": "2021-09-09 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 569/21-CLJ, Nº 571/21-CFO E Nº 573/21-CPUO, TODOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 18/08/2021 ATÉ 31/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=111304",
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 26/2021",
+  "voteResult": []
+}

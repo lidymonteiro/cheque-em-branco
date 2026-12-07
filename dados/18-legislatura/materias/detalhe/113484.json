@@ -1,0 +1,117 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/113484",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115272",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE FINANÇAS E ORÇAMENTO sobre o Projeto de Lei do Ordinária\r\n(PLO) nº 325/2021, que “Dispõe sobre a criação da Campanha “VIDA NO TRÂNSITO:\r\nPEDESTRE IDOSO SEGURO” no município\r\ndo Recife; pela REJEIÇÃO.",
+      "id": "115272",
+      "isVeto": false,
+      "title": "Parecer nº 702/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/118220",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE ACESSIBILIDADE E MOBILIDADE URBANA sobre o Projeto de Lei Ordinária Nº 325/2021, que dispõe sobre a CRIAÇÃO DA CAMPANHA “VIDA NO TRÂNSITO: PEDESTRE IDOSO SEGURO” NO MUNICÍPIO DO RECIFE. Pela APROVAÇÃO. ",
+      "id": "118220",
+      "isVeto": false,
+      "title": "Parecer nº 899/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-09-16",
+  "description": "DISPÕE SOBRE A CRIAÇÃO DA CAMPANHA “VIDA NO TRÂNSITO: PEDESTRE IDOSO SEGURO” NO MUNICÍPIO DO RECIFE. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F113484_texto_integral.pdf",
+      "filename": "113484_texto_integral.pdf",
+      "size": "429.3 KB"
+    }
+  ],
+  "id": "113484",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-12 10:27:49",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506824_tram.pdf",
+          "filename": "506824_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-12-10 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 702/21-CFO PELA REJEI&Ccedil;&Atilde;O</p>\r\n<p>e n&ordm; 899/21-CAMU PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F182442_tram.pdf",
+          "filename": "182442_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-10-25 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 702/21-CFO PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CAMU E CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-20 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 20/09/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 (DEZ) DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 21/09/2021 ATÉ 04/10/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=113484",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 325/2021",
+  "voteResult": []
+}

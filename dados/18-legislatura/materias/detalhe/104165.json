@@ -1,0 +1,110 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104165",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/105073",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI DO ORDINÁRIA (PLO) Nº 53/2021, QUE &#8220;ESTABELECE A OBRIGATORIEDADE DE INSTALAÇÃO DE CORRIMÃO NAS ESCADARIAS E LADEIRAS NAS COMUNIDADES DO RECIFE.&#8221;; PELA REJEIÇÃO.",
+      "id": "105073",
+      "isVeto": false,
+      "title": "Parecer nº 67/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/106251",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE ACESSIBILIDADE E MOBILIDADE URBANA SOBRE O PROJETO DE LEI ORDINÁRIA Nº 53/2021, QUE ESTABELECE A OBRIGATORIEDADE DE INSTALAÇÃO DE CORRIMÃO NAS ESCADARIAS E LADEIRAS NAS COMUNIDADES DO RECIFE.",
+      "id": "106251",
+      "isVeto": false,
+      "title": "Parecer nº 107/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Paulo Muniz"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-04",
+  "description": "ESTABELECE A OBRIGATORIEDADE DE INSTALAÇÃO DE CORRIMÃO NAS ESCADARIAS E LADEIRAS NAS COMUNIDADES DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104165_texto_integral.pdf",
+      "filename": "104165_texto_integral.pdf",
+      "size": "317 KB"
+    }
+  ],
+  "id": "104165",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:22:13",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507079_tram.pdf",
+          "filename": "507079_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-04-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 67/21-CFO OPINANDO PELA REJEIÇÃO E Nº 107/21-CAMU OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-05 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 67/21-CFO OPINANDO PELA REJEIÇÃO. AGUARDANDO CLJ E CAMU.\r\n",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-08 00:00:00",
+      "deadline": "2021-03-22",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 08/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 09 À 22/03/2021.(VER COMISSÕES NO DESPACHO INICIAL)  ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104165",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 53/2021",
+  "voteResult": []
+}

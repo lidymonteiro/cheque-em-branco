@@ -1,0 +1,125 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105704",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Samuel Salazar",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 105704,
+      "date": "2021-04-30 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11349.pdf",
+          "filename": "11349.pdf",
+          "size": "695.3 KB"
+        }
+      ],
+      "id": "11349",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "Emenda Modificativa ao Projeto"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107196",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE SOBRE O PLO 119/21 PELA APROVAÇÃO DO PROJETO DE LEI ORDINÁRIA Nº 119/2021, JUNTAMENTE COM A EMENDA MODIFICATIVA Nº 01, AMBOS DE AUTORIA DO VER. SAMUEL SALAZAR.",
+      "id": "107196",
+      "isVeto": false,
+      "title": "Parecer nº 166/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Samuel Salazar"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-20",
+  "description": "CRIA, NO MUNICÍPIO DO RECIFE, O &amp;#8220;SELO LOJA LEGAL &amp;#8211; ANTICORONAVÍRUS&amp;#8221;. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105704_texto_integral.pdf",
+      "filename": "105704_texto_integral.pdf",
+      "size": "711.8 KB"
+    }
+  ],
+  "id": "105704",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-05-28 00:00:00",
+      "deadline": null,
+      "description": "DE ACORDO COM MEMORANDO Nº 12/2021-GAB/VSS, DE 10/05/2021, O PRESENTE PDL FOI RETIRADO PELO AUTOR, NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 18/05/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Retirado pelo autor / arquivado"
+    },
+    {
+      "date": "2021-05-14 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 166/21-CS OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-30 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO EMENDA MODIFICATIVA Nº 01 DE AUTORIA DO VER. SAMUEL SALAZAR.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-20 00:00:00",
+      "deadline": "2021-05-05",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 20/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 22/04 À 05/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105704",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 119/2021",
+  "voteResult": []
+}

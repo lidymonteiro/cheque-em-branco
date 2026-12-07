@@ -1,0 +1,110 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/108883",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112230",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE ACESSIBILIDADE E\r\nMOBILIDADE URBANA SOBRE O PLO\r\n226/2021, QUE DISPÕE SOBRE A\r\nUTILIZAÇÃO DE FAIXAS E CORREDORES\r\nEXCLUSIVOS DE ÔNIBUS POR VEÍCULOS\r\nDE TRANSPORTE ESCOLAR E\r\nAMBULÂNCIAS NO MUNICÍPIO DO RECIFE,\r\nDE AUTORIA DA VEREADORA\r\nMISSIONÁRIA MICHELE COLLINS.",
+      "id": "112230",
+      "isVeto": false,
+      "title": "Parecer nº 536/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113809",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) Nº 226/2021 &#8220;DISPÕE SOBRE A UTILIZAÇÃO\r\nDE FAIXAS E CORREDORES EXCLUSIVOS DE ÔNIBUS\r\nPOR VEÍCULOS DE TRANSPORTE ESCOLAR E\r\nAMBULÂNCIAS NO MUNICÍPIO DO RECIFE.&#8221; PELA\r\nREJEIÇÃO.",
+      "id": "113809",
+      "isVeto": false,
+      "title": "Parecer nº 644/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-06-16",
+  "description": "DISPÕE SOBRE A UTILIZAÇÃO DE FAIXAS E CORREDORES EXCLUSIVOS DE ÔNIBUS POR VEÍCULOS DE TRANSPORTE ESCOLAR E AMBULÂNCIAS NO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F108883_texto_integral.pdf",
+      "filename": "108883_texto_integral.pdf",
+      "size": "786.8 KB"
+    }
+  ],
+  "id": "108883",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:04:50",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506925_tram.pdf",
+          "filename": "506925_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-09-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 226/21-CAMU PELA APROVAÇÃO\r\nE Nº 644/21-CLJ PELA REJEIÇÃO. \r\nAGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Legislação e Justiça-inativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-08-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 226/21-CAMU PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Legislação e Justiça-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-21 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 21/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 22/06/2021 A 02/08/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=108883",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 226/2021",
+  "voteResult": []
+}

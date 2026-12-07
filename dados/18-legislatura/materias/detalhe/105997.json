@@ -1,0 +1,113 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105997",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108005",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE PDL 10/2021, QUE CONCEDE O TÍTULO DE CIDADÃ DO RECIFE A ALESSANDRA PIRES; PELA APROVAÇÃO.",
+      "id": "108005",
+      "isVeto": false,
+      "title": "Parecer nº 240/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108958",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE\r\nDECRETO LEGISLATIVO (PDL) N.º 10/2021, DISPÕE\r\nSOBRE CONCEDER O TÍTULO DE CIDADÃ DO RECIFE A\r\nALESSANDRA PIRES. PELA APROVAÇÃO.",
+      "id": "108958",
+      "isVeto": false,
+      "title": "Parecer nº 288/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fred Ferreira"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-27",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 578,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=578",
+      "num_norma": 985,
+      "sgl_norma": "DL",
+      "title": "DL 985/2021"
+    }
+  ],
+  "description": "CONCEDE O TÍTULO DE CIDADÃ DO RECIFE A ALESSANDRA PIRES.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105997_texto_integral.pdf",
+      "filename": "105997_texto_integral.pdf",
+      "size": "235 KB"
+    }
+  ],
+  "id": "105997",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-07-13 00:00:00",
+      "deadline": null,
+      "description": "DECRETO LEGISLATIVO Nº 985/21, PROMULGADO EM 29/06/2021 E PUBLICADO NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 95/21, DE 08/07/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NA REUNIÃO ORDINÁRIA REMOTA DO DIA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-05-31 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 240/21-CLJ E Nº 288/21, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-04-27 00:00:00",
+      "deadline": "2021-05-11",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 27/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E  EMISSÃO DOS PARECERES, APÓS CUMPRIDO PRAZO PARA RECEBIMENTO DE EMENDAS DE 28/04 À 11/05/2021.\r\n",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105997",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 10/2021",
+  "voteResult": []
+}

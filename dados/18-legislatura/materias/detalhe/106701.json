@@ -1,0 +1,117 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/106701",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110481",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 153/2021, QUE DISPÕE SOBRE A REGULAMENTAÇÃO DA ATIVIDADE PROFISSIONAL DE DESPACHANTE DOCUMENTALISTA NO MUNICÍPIO, PELA APROVAÇÃO. ",
+      "id": "110481",
+      "isVeto": false,
+      "title": "Parecer nº 363/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/122907",
+      "@type": "Materia",
+      "description": "Da Comissão de Legislação e Justiça sobre o PLO 153/2021, que DISPÕE SOBRE A REGULAMENTAÇÃO DA ATIVIDADE PROFISSIONAL DE DESPACHANTE DOCUMENTALISTA NO MUNICÍPIO; pela REJEIÇÃO.",
+      "id": "122907",
+      "isVeto": false,
+      "title": "Aditamento a Parecer nº 3/2022"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Rinaldo Júnior"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-06",
+  "description": "DISPÕE SOBRE A REGULAMENTAÇÃO DA ATIVIDADE PROFISSIONAL DE DESPACHANTE DOCUMENTALISTA NO MUNICÍPIO.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F106701_texto_integral.pdf",
+      "filename": "106701_texto_integral.pdf",
+      "size": "313.9 KB"
+    }
+  ],
+  "id": "106701",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-06 07:46:13",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506429_tram.pdf",
+          "filename": "506429_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-03-25 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 363/21-CLJ COM ADITAMENTO N&ordm; 3/22 PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F210327_tram.pdf",
+          "filename": "210327_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-07-27 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 363/21-CLJ OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-05-10 00:00:00",
+      "deadline": "2021-05-24",
+      "description": " APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 10/05/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 11 À 24/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=106701",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 153/2021",
+  "voteResult": []
+}

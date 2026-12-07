@@ -1,0 +1,100 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107906",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109560",
+      "@type": "Materia",
+      "description": "PARECER DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA AO PLO Nº190/2021 OPINANDO PELA REJEIÇÃO.",
+      "id": "109560",
+      "isVeto": false,
+      "title": "Parecer nº 335/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110569",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE\r\nLEI ORDINÁRIA (PLO) N.º 190/2021, QUE CRIA O\r\n&#8220;PROGRAMA PERMANENTE DE REFORÇO ESCOLAR&#8221;\r\nPARA OS ALUNOS MATRICULADOS NAS UNIDADES\r\nMUNICIPAIS DE ENSINO DO RECIFE. PELA\r\nAPROVAÇÃO. ",
+      "id": "110569",
+      "isVeto": false,
+      "title": "Parecer nº 402/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-31",
+  "description": "CRIA O &amp;#8220;PROGRAMA PERMANENTE DE REFORÇO ESCOLAR&amp;#8221; PARA OS ALUNOS MATRICULADOS NAS UNIDADES MUNICIPAIS DE ENSINO DO RECIFE.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F107906_texto_integral.pdf",
+      "filename": "107906_texto_integral.pdf",
+      "size": "964.2 KB"
+    }
+  ],
+  "id": "107906",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:39:48",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506977_tram.pdf",
+          "filename": "506977_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 335/2021-CLJ OPINANDO PELA REJEIÇÃO E Nº 402/21-CECTE. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-05-31 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 31/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 01/06/2021 À 15/06/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107906",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 190/2021",
+  "voteResult": []
+}

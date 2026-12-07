@@ -1,0 +1,183 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107425",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110604",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO,\r\nCULTURA, TURISMO E\r\nESPORTES, SOBRE O PROJETO DE LEI\r\nORDINÁRIA Nº 174/2021 QUE OBRIGA OS\r\nESTABELECIMENTOS PARTICULARES DE ENSINO\r\nDO MUNICÍPIO DO RECIFE A DIVULGAR NA LISTA\r\nDE MATERIAL ESCOLAR MENSAGEM QUE PROÍBE\r\nAS INSTITUIÇÕES DE ENSINO DE EXIGIR\r\nPAGAMENTO ADICIONAL OU O FORNECIMENTO\r\nDE QUALQUER MATERIAL DE USO COLETIVO, TAL\r\nCOMO DISPÕE A LEI FEDERAL Nº 12.886, DE\r\n26 DE NOVEMBRO DE 2013. PELA\r\nAPROVAÇÃO.",
+      "id": "110604",
+      "isVeto": false,
+      "title": "Parecer nº 408/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-06-06",
+      "description": "Relatoria de Michele Collins",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1467_parecer.pdf",
+          "filename": "1467_parecer.pdf",
+          "size": "976.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 134/2023"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/31",
+          "@type": "Comissão",
+          "description": "CECTE",
+          "title": "Comissão de Educação, Cultura, Turismo e Esportes",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=31"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-09-06",
+      "description": "Relatoria de Hélio Guabiraba",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1652_parecer.pdf",
+          "filename": "1652_parecer.pdf",
+          "size": "516.9 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CECTE nº 129/2023"
+    }
+  ],
+  "date": "2021-05-20",
+  "description": "OBRIGA OS ESTABELECIMENTOS PARTICULARES DE ENSINO DO MUNICÍPIO DO RECIFE A DIVULGAR NA  LISTA DE MATERIAL ESCOLAR MENSAGEM QUE PROÍBE AS INSTITUIÇÕES DE ENSINO DE EXIGIR PAGAMENTO ADICIONAL OU O FORNECIMENTO DE QUALQUER MATERIAL DE USO COLETIVO, TAL COMO  DISPÕE A LEI FEDERAL Nº 12.886, DE 26 DE NOVEMBRO DE 2013.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F107425_texto_integral.pdf",
+      "filename": "107425_texto_integral.pdf",
+      "size": "421.8 KB"
+    }
+  ],
+  "id": "107425",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-06 07:44:36",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506426_tram.pdf",
+          "filename": "506426_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2023-09-06 13:37:24",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 134/2023-CLJ e n&ordm; 129/23-CECTE, AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F309023_tram.pdf",
+          "filename": "309023_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-06-06 12:36:40",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 134/2023-CLJ PELA APROVA&Ccedil;&Atilde;O.<br /><br />AGUARDANDO CECTE E CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F291425_tram.pdf",
+          "filename": "291425_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-07-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 408/21-CECTE PELA APROVAÇÃO. AGUARDANDO CFO E CLJ.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 24/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 25 À 08/06/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107425",
+  "signedProposition": {
+    "checksum": "P4130667735/32629",
+    "cod_proposicao": 32629,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F32629_signed.pdf",
+    "filename": "32629_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 174/2021",
+  "voteResult": []
+}

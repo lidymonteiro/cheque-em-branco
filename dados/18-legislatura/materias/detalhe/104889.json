@@ -1,0 +1,194 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104889",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "PREFEITO DO RECIFE",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 104889,
+      "date": "2021-09-09 00:00:00",
+      "description": "Veto ao Projeto de Lei do Legislativo",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "11815",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "VETO PARCIAL DO EXECUTIVO"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107532",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES SOBRE O PLO Nº 89/2021, PELA APROVAÇÃO.",
+      "id": "107532",
+      "isVeto": false,
+      "title": "Parecer nº 196/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108001",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) N.º 89/2021, QUE INCLUI A &#8220;SEMANA DE CONSCIENTIZAÇÃO E COMBATE AO RELACIONAMENTO ABUSIVO&#8221; NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE; PELA APROVAÇÃO, COM EMENDA MODIFICATIVA DA RELATORIA.",
+      "id": "108001",
+      "isVeto": false,
+      "title": "Parecer nº 239/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108366",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE DIREITOS HUMANOS E CIDADANIA SOBRE O PROJETO DE LEI ORDINÁRIA Nº 89/2021, QUE INCLUI A &#8220;SEMANA DE CONSCIENTIZAÇÃO E COMBATE AO RELACIONAMENTO ABUSIVO&#8221; NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE. PELA APROVAÇÃO.",
+      "id": "108366",
+      "isVeto": false,
+      "title": "Parecer nº 261/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Cida Pedrosa"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-29",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 733,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=733",
+      "num_norma": 18825,
+      "sgl_norma": "LEI",
+      "title": "LEI 18825/2021"
+    }
+  ],
+  "description": "INCLUI A &amp;#8220;SEMANA DE CONSCIENTIZAÇÃO E COMBATE AO RELACIONAMENTO ABUSIVO&amp;#8221; NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104889_texto_integral.pdf",
+      "filename": "104889_texto_integral.pdf",
+      "size": "243.3 KB"
+    }
+  ],
+  "id": "104889",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-09-04 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.825/2021, SANCIONADA PARCIALMENTE EM 03/09/2021, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 122, DE 04/09/2021. OFÍCIO DO VETO PARCIAL Nº 59/2021-GP-SEGOV",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Veto parcial da proposição"
+    },
+    {
+      "date": "2021-08-31 00:00:00",
+      "deadline": null,
+      "description": "REDAÇÃO FINAL ENCAMINHADA PELO OFÍCIO Nº 1576/2021-CMR, RECEBIDO EM 16/08/2021 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS ÚTEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO, DE 17/08 ATÉ 08/09/2021",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-08-10 00:00:00",
+      "deadline": null,
+      "description": "APROVADO PARECER Nº 450/2021 DA COMISSÃO DE REDAÇÃO NO PROLONGAMENTO DA ORDEM DO DIA DE 10/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-08-10 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA 10/08/2021 COM A EMENDA MODIFICATIVA DA RELATORIA DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA COM A EMENDA MODIFICATIVA DA RELATORIA DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-06-07 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 196/21-CECTE PELA APROVAÇÃO, PARECER Nº 239/21-CLJ OPINANDO PELA APROVAÇÃO COM EMENDA MODIFICATIVA DA RELATORIA E PARECER Nº 261/21-CDHC. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Direitos Humanos e Cidadania",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-05-31 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 196/21-CECTE PELA APROVAÇÃO E PARECER Nº 239/21-CLJ OPINANDO PELA APROVAÇÃO COM EMENDA MODIFICATIVA DA RELATORIA. AGUARDANDO CDHC.",
+      "destinationUnit": "Comissão de Direitos Humanos e Cidadania",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando emendas (prazo regimental)"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 196/21-CECTE PELA APROVAÇÃO. AGUARDANDO CLJ E CDHC.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-30 00:00:00",
+      "deadline": "2021-04-14",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 30/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 31/03 à 14/04/2021.(VER COMISSÕES NO DESPACHO INICIAL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104889",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 89/2021",
+  "voteResult": []
+}

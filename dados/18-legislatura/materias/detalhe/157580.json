@@ -1,0 +1,55 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/157580",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=157580&modal=1",
+  "amendment": [],
+  "attached": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/105696",
+      "@type": "Materia",
+      "annexationDate": "2024-12-16",
+      "description": "DISPÕE SOBRE O DEVER DE INSERÇÃO DE SINALIZAÇÃO INDICATIVA COM O SÍMBOLO MUNDIAL DA CONSCIENTIZAÇÃO COM TRANSTORNO DO ESPECTRO AUTISTA &#8211; TEA, EM TODOS OS ESTACIONAMENTOS PÚBLICOS E PRIVADOS NO MUNICÍPIO DO RECIFE E ADOTA OUTRAS PROVIDÊNCIAS.",
+      "id": "105696",
+      "title": "Projeto de Lei Ordinária nº 115/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": false,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-07-23",
+  "description": "Veto Total ao PLO 115/2021.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F157580_texto_integral.pdf",
+      "filename": "157580_texto_integral.pdf",
+      "size": "155.9 KB"
+    }
+  ],
+  "id": "157580",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=157580",
+  "substitute": [],
+  "title": "Veto nº 28/2021",
+  "voteResult": []
+}

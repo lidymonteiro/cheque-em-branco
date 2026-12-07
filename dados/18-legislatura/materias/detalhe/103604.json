@@ -1,0 +1,125 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/103604",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107192",
+      "@type": "Materia",
+      "description": "PARECER DA CECTE SOBRE O PLO Nº 32/2021 OPINANDO PELA APROVAÇÃO.",
+      "id": "107192",
+      "isVeto": false,
+      "title": "Parecer nº 163/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/114620",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA sobre o Projeto de Lei Ordinária\r\n(PLO) nº 32/2021, que estabelece diretrizes para\r\na implementação de ações de prevenção e\r\ncontrole do diabetes e da hipertensão arterial em\r\ncrianças e adolescentes matriculados na Rede\r\nMunicipal de Ensino do Recife; pela REJEIÇÃO.",
+      "id": "114620",
+      "isVeto": false,
+      "title": "Parecer nº 658/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115243",
+      "@type": "Materia",
+      "description": "PARECER DE REDAÇÃO OPINANDO PELA APROVAÇÃO DO PLO 32/21",
+      "id": "115243",
+      "isVeto": false,
+      "title": "Parecer nº 693/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-02-18",
+  "description": "ESTABELECE DIRETRIZES PARA A IMPLEMENTAÇÃO DE AÇÕES DE PREVENÇÃO E CONTROLE DO DIABETES E DA HIPERTENSÃO ARTERIAL EM CRIANÇAS E ADOLESCENTES MATRICULADOS NA REDE MUNICIPAL DE ENSINO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F103604_texto_integral.pdf",
+      "filename": "103604_texto_integral.pdf",
+      "size": "251 KB"
+    }
+  ],
+  "id": "103604",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:10:36",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507060_tram.pdf",
+          "filename": "507060_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-10-07 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 163/21-CECTE OPINANDO PELA APROVA&Ccedil;&Atilde;O E 658/21-CLJ PELA REJEI&Ccedil;&Atilde;O . AGUARDANDO CS.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F162997_tram.pdf",
+          "filename": "162997_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-14 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 163/21-CECTE OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ E CS.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-22 00:00:00",
+      "deadline": "2021-03-08",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 22/02/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 23/02 À 08/03/2021.(VER COMISSÕES NO DESPACHO INICIAL)  ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=103604",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 32/2021",
+  "voteResult": []
+}

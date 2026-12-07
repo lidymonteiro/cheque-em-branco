@@ -1,0 +1,124 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/113499",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115277",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE LEGISLAÇÃO E JUSTIÇA sobre o\r\nProjeto de Decreto Legislativo (PDL) nº\r\n20/2021, “CONCEDE O TÍTULO DE CIDADÃ DO\r\nRECIFE A CHOPELLY GLAUDYSTTON PEREIRA DOS\r\nSANTOS.”. pela Aprovação.\r\n\r\n",
+      "id": "115277",
+      "isVeto": false,
+      "title": "Parecer nº 707/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Cida Pedrosa"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Hélio Guabiraba"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-09-16",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 603,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=603",
+      "num_norma": 998,
+      "sgl_norma": "DL",
+      "title": "DL 998/2021"
+    }
+  ],
+  "description": "CONCEDE O TÍTULO DE CIDADÃ DO RECIFE A CHOPELLY GLAUDYSTTON PEREIRA DOS SANTOS.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F113499_texto_integral.pdf",
+      "filename": "113499_texto_integral.pdf",
+      "size": "410 KB"
+    }
+  ],
+  "id": "113499",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>DECRETO LEGISLATIVO N&ordm; 998/2021, SANCIONADO EM 22/11/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 160, DE 27/11/2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176910_tram.pdf",
+          "filename": "176910_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-11-23 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA O PARECER N&ordm; 707/2021 DA CLJ, OPINANDO PELA APROVA&Ccedil;&Atilde;O DO PROJETO DE DECRETO 20/2021.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F174995_tram.pdf",
+          "filename": "174995_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2021-10-25 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 707/21 PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CECTE.</p>",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-20 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 20/09/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 (DEZ) DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 21/09/2021 ATÉ 04/10/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=113499",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 20/2021",
+  "voteResult": []
+}

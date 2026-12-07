@@ -1,0 +1,73 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/115655",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/98603",
+      "@type": "Materia",
+      "description": "INSTITUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE O “SETEMBRO AMARELO”, MÊS DE PREVENÇÃO AO SUICÍDIO.",
+      "id": "98603",
+      "isVeto": false,
+      "title": "Projeto de Lei Ordinária nº 145/2020"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-11-04",
+  "description": "Veto Parcial ao PLO nº 145/2020 Institui no Calendário Oficial de Eventos do Município do Recife o \"Setembro Amarelo\", mês de prevenção ao suicídio.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F115655_texto_integral.pdf",
+      "filename": "115655_texto_integral.pdf",
+      "size": "791 KB"
+    }
+  ],
+  "id": "115655",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-11-04 08:47:36",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 04/11/2021 às 08h47 - protocolo nº 1221/2021 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F168817_tram.pdf",
+          "filename": "168817_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "1221/2021",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=115655",
+  "substitute": [],
+  "title": "Veto nº 7/2021",
+  "voteResult": []
+}

@@ -1,0 +1,276 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/142820",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/161106",
+      "@type": "Materia",
+      "description": "Veto parcial ao PLO n.º 188/2023, que \"Institui mecanismos de punição administrativa para combate à violência contra a mulher no âmbito do Município do Recife\".",
+      "id": "161106",
+      "isVeto": true,
+      "title": "Veto nº 9/2025"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Liana Cirne"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/46",
+          "@type": "Comissão",
+          "description": "CDHC",
+          "title": "Comissão de Direitos Humanos e Cidadania",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=46"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-09-01",
+      "description": "Relatoria de Marco Aurélio Filho",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1633_parecer.pdf",
+          "filename": "1633_parecer.pdf",
+          "size": "381.2 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CDHC nº 9/2023"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2025-05-05",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F3192_parecer.pdf",
+          "filename": "3192_parecer.pdf",
+          "size": "296.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 10/2025"
+    }
+  ],
+  "date": "2023-08-16",
+  "derivedNorm": [
+    {
+      "ano_norma": 2025,
+      "cod_norma": 1953,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1953",
+      "num_norma": 19366,
+      "sgl_norma": "LEI",
+      "title": "LEI 19366/2025"
+    }
+  ],
+  "description": "Institui mecanismos de punição administrativa para combate à violência contra a mulher no âmbito do Município do Recife.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F142820_texto_integral.pdf",
+      "filename": "142820_texto_integral.pdf",
+      "size": "243.7 KB"
+    }
+  ],
+  "id": "142820",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2025-09-23 14:27:19",
+      "deadline": null,
+      "description": "<p>ACEITO VETO PARCIAL DO PREFEITO EM REUNI&Atilde;O PLEN&Aacute;RIA DO DIA 22/09/2025.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F471480_tram.pdf",
+          "filename": "471480_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aceito veto parcial do Prefeito"
+    },
+    {
+      "date": "2025-04-10 09:40:12",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.366/2025, SANCIONADA PARCIALMENTE EM 03/04/2025, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 46, DE 10/04/2025 COM OF&Iacute;CIO N&ordm; 12/25 GP/SEAPS.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F437630_tram.pdf",
+          "filename": "437630_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Veto parcial da proposição"
+    },
+    {
+      "date": "2025-03-14 08:52:26",
+      "deadline": "2025-04-03",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 103/2025-CMR, RECEBIDO EM 13/03/2025 PELO EXECUTIVO MUNICIPAL.<br />PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 03/04/2025.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F402668_tram.pdf",
+          "filename": "402668_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2025-03-13 11:54:36",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER DE REDA&Ccedil;&Atilde;O N&deg;10/2025 NO PROLONGAMENTO DA ORDEM DO DIA NA REUNI&Atilde;O ORDIN&Aacute;RIA DO DIA 11/03/2025.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F402623_tram.pdf",
+          "filename": "402623_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2025-03-13 11:53:24",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordm; DISCUSS&Atilde;O NA REUNI&Atilde;O PLEN&Aacute;RIA DO DIA 11/03/2025.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F402622_tram.pdf",
+          "filename": "402622_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2025-03-11 09:50:58",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordm; DISCUSS&Atilde;O NA ORDEM DO DIA DA REUNI&Atilde;O PLEN&Aacute;RIA EM 10/03/2025.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F402185_tram.pdf",
+          "filename": "402185_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-09-01 11:17:12",
+      "deadline": null,
+      "description": "<p>PARECER N&ordm; 09/2023-CDHC PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ, CDDM, CSC E CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F307950_tram.pdf",
+          "filename": "307950_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-08-21 13:52:02",
+      "deadline": null,
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 21/08/2023. DISPENSADO PRAZO DE EMENDAS.&nbsp;</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F304958_tram.pdf",
+          "filename": "304958_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2023-08-16 11:54:27",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 16/08/2023 11:51:38. Matéria incorporada em 16/08/2023 11:54:27, sob protocolo nº 13493/2023</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F304596_tram.pdf",
+          "filename": "304596_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "13493/2023",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=142820",
+  "signedProposition": {
+    "checksum": "P4172207494/36371",
+    "cod_proposicao": 36371,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F36371_signed.pdf",
+    "filename": "36371_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 188/2023",
+  "voteResult": []
+}

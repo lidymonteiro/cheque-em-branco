@@ -1,0 +1,153 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/102716",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104255",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA Nº 01/ 2021 QUE &#8220;DECLARA PATRIMÔNIO CULTURAL IMATERIAL DO MUNICÍPIO DO RECIFE O &#8220;MOVIMENTO BREGA&#8221;; PELA APROVAÇÃO ATRAVÉS DO SISTEMA DE DELIBERAÇÃO REMOTA - MEMO Nº 06/2021-CLJ.",
+      "id": "104255",
+      "isVeto": false,
+      "title": "Parecer nº 17/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104939",
+      "@type": "Materia",
+      "description": "COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES, SOBRE O PROJETO DE LEI  ORDINÁRIA 01/2021 QUE DECLARA PATRIMÔNIO CULTURAL IMATERIAL DO MUNICÍPIO DO RECIFE O &#8220;MOVIMENTO BREGA&#8221;,PELA APROVAÇÃO",
+      "id": "104939",
+      "isVeto": false,
+      "title": "Parecer nº 59/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Marco Aurélio Filho"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-01-07",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 630,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=630",
+      "num_norma": 18807,
+      "sgl_norma": "LEI",
+      "title": "LEI 18807/2021"
+    }
+  ],
+  "description": "DECLARA PATRIMÔNIO CULTURAL IMATERIAL DO MUNICÍPIO DO RECIFE O &amp;#8220;MOVIMENTO BREGA&amp;#8221;.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F102716_texto_integral.pdf",
+      "filename": "102716_texto_integral.pdf",
+      "size": "264.9 KB"
+    }
+  ],
+  "id": "102716",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-07-12 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.807/21, SANCIONADA EM 29/06/2021, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 92, DE 03/07/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado / arquivado"
+    },
+    {
+      "date": "2021-07-12 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO REDAÇÃO FINAL DO PRESENTE PROJETO, PELO OFÍCIO Nº 985/2021-CMR, DE 08/06/2021 AO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR OU VETAR E PUBLICAR A LEI. PRAZO DE 09/06 a 30/06/2021.  ",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-06-07 00:00:00",
+      "deadline": null,
+      "description": "APROVADO O PARECER Nº 244/2021, DA COMISSÃO DE REDAÇÃO, OPINANDO PELA APROVAÇÃO DO PROJETO DE LEI 01/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-06-01 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA 01/06/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-05-31 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA 31/05/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-04-05 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 17/21-CLJ E Nº 59/21-CLJ, AMBOS OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-03-08 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 17/21-CLJ OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO COMISSÃO DE Educação, Cultura, Turismo e Esportes.",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-02 00:00:00",
+      "deadline": "2021-03-01",
+      "description": "APRESENTADO EM REUNIÃO REMOTA DO DIA 02/02/2021. ENCAMINHADO PARA ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES.(VIDE DESPACHO INICIAL) PRAZO PARA RECEBIMENTO DE EMENDAS DE 16/02 À 1/03/2021.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=102716",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 1/2021",
+  "voteResult": []
+}

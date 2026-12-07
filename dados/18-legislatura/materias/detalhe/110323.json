@@ -1,0 +1,295 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/110323",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Fabiano Ferraz",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 110323,
+      "date": "2021-08-16 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11790.pdf",
+          "filename": "11790.pdf",
+          "size": "265 KB"
+        }
+      ],
+      "id": "11790",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "EMENDA ADITIVA 01 AO PLO258/21"
+    },
+    {
+      "acessoRestrito": false,
+      "authorship": "Fabiano Ferraz",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 110323,
+      "date": "2021-08-16 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11791.pdf",
+          "filename": "11791.pdf",
+          "size": "243.8 KB"
+        }
+      ],
+      "id": "11791",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "EMENDA SUPRESSIVA 02 AO PLO258"
+    },
+    {
+      "acessoRestrito": false,
+      "authorship": "Dani Portela e Ivan Moraes",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 110323,
+      "date": "2021-08-16 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11792.pdf",
+          "filename": "11792.pdf",
+          "size": "706.4 KB"
+        }
+      ],
+      "id": "11792",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "EMENDA SUPRESSIVA 03 AO PLO258"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115465",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE. PROJETO DE LEI ORDINÁRIA Nº 258/2021,  pela APROVAÇÃO do\r\nProjeto de Lei Ordinária nº. 258/2021, de autoria do Vereador Júnior Tércio,\r\ncom a Emenda Aditiva nº 01 e a Emenda Supressiva nº 02, de autoria do\r\nVereador Fabiano Ferraz, e pela REJEIÇÃO da Emenda Supressiva nº 03, de\r\nautoria dos vereadores Ivan Moraes e Dani Portela.",
+      "id": "115465",
+      "isVeto": false,
+      "title": "Parecer nº 715/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Pastor Júnior Tércio"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/45",
+          "@type": "Comissão",
+          "description": "CAMU",
+          "title": "Comissão de Acessibilidade e Mobilidade Urbana",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=45"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-02-09",
+      "description": "Relatoria de Fabiano Ferraz",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1_parecer.pdf",
+          "filename": "1_parecer.pdf",
+          "size": "919.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CAMU nº 13/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "C",
+      "conclusionLabel": "Contrário",
+      "date": "2022-03-17",
+      "description": "Relatoria de Samuel Salazar",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F112_parecer.pdf",
+          "filename": "112_parecer.pdf",
+          "size": "800.6 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela rejeição",
+      "title": "Parecer CLJ nº 65/2022"
+    }
+  ],
+  "date": "2021-07-20",
+  "description": "PROÍBE O USO OU CONSUMO DE SUBSTÂNCIAS PSICOATIVAS OU DROGAS LÍCITAS NO INTERIOR DOS VEÍCULOS DE TRANSPORTE COLETIVO DO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F110323_texto_integral.pdf",
+      "filename": "110323_texto_integral.pdf",
+      "size": "529.2 KB"
+    }
+  ],
+  "id": "110323",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-05 11:51:10",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506314_tram.pdf",
+          "filename": "506314_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-03-22 00:00:00",
+      "deadline": null,
+      "description": "<p>ADIADA A DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA EM 22/03/2022.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F209472_tram.pdf",
+          "filename": "209472_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Adiada Discussão"
+    },
+    {
+      "date": "2022-03-17 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 715/21-CS pela APROVA&Ccedil;&Atilde;O do PLO, com a Emenda Aditiva n&ordm; 01 e a Emenda Supressiva n&ordm; 02, de autoria do Vereador Fabiano Ferraz, e pela REJEI&Ccedil;&Atilde;O da Emenda Supressiva n&ordm; 03, de autoria dos vereadores Ivan Moraes e Dani Portela.</p>\r\n<p>PARECER N&ordm; 13/22-CAMU, pela APROVA&Ccedil;&Atilde;O do PLO, com a Emenda Aditiva n&ordm; 01 e a Emenda Supressiva n&ordm; 02, de autoria do Vereador Fabiano Ferraz, e pela APROVA&Ccedil;&Atilde;O da Emenda Supressiva n&ordm; 03.</p>\r\n<p>PARECER N&ordm; 65/22-CLJ PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208490_tram.pdf",
+          "filename": "208490_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2022-02-09 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 715/21-CS pela APROVA&Ccedil;&Atilde;O do PLO, com a Emenda Aditiva n&ordm; 01 e a Emenda Supressiva n&ordm; 02, de autoria do Vereador Fabiano Ferraz, e pela REJEI&Ccedil;&Atilde;O da Emenda Supressiva n&ordm; 03, de autoria dos vereadores Ivan Moraes e Dani Portela.</p>\r\n<p>E PARECER N&ordm; 13/22-CAMU, pela APROVA&Ccedil;&Atilde;O do PLO, com a Emenda Aditiva n&ordm; 01 e a Emenda Supressiva n&ordm; 02, de autoria do Vereador Fabiano Ferraz, e pela APROVA&Ccedil;&Atilde;O da Emenda Supressiva n&ordm; 03.</p>\r\n<p>AGUARDANDO CLJ E CFO.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F198120_tram.pdf",
+          "filename": "198120_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-10-28 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 715/21-CS pela APROVA&Ccedil;&Atilde;O do PLO, com a Emenda Aditiva n&ordm; 01 e a Emenda Supressiva n&ordm; 02, de autoria do Vereador Fabiano Ferraz, e pela REJEI&Ccedil;&Atilde;O da Emenda Supressiva n&ordm; 03, de autoria dos vereadores Ivan Moraes e Dani Portela.</p>\r\n<p>AGUARDANDO CLJ,&nbsp; CFO E CAMU.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F167684_tram.pdf",
+          "filename": "167684_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-02 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 03/08/2021 ATÉ 16/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=110323",
+  "signedProposition": {
+    "checksum": "P1994240938/7822",
+    "cod_proposicao": 7822,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F7822_signed.pdf",
+    "filename": "7822_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 258/2021",
+  "voteResult": []
+}

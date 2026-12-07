@@ -1,0 +1,110 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104101",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/106915",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE SOBRE O PLO Nº 46/21 QUE DISPÕE SOBRE A IMPLANTAÇÃO DE CAIXAS COLETORAS DE MÁSCARAS USADAS NA PREVENÇÃO AO CONTÁGIO DO NOVO CORONAVÍRUS. PELA APROVAÇÃO.",
+      "id": "106915",
+      "isVeto": false,
+      "title": "Parecer nº 144/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107503",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 46/2021, QUE DISPÕE SOBRE A IMPLANTAÇÃO DE CAIXAS COLETORAS DE MÁSCARAS USADAS NA PREVENÇÃO AO CONTÁGIO DO NOVO CORONAVÍRUS (COVID-19), PELA APROVAÇÃO.",
+      "id": "107503",
+      "isVeto": false,
+      "title": "Parecer nº 182/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-02",
+  "description": "DISPÕE SOBRE A IMPLANTAÇÃO DE CAIXAS COLETORAS DE MÁSCARAS USADAS NA PREVENÇÃO AO CONTÁGIO DO NOVO CORONAVÍRUS (COVID-19).\r\n\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104101_texto_integral.pdf",
+      "filename": "104101_texto_integral.pdf",
+      "size": "242.7 KB"
+    }
+  ],
+  "id": "104101",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:20:10",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507071_tram.pdf",
+          "filename": "507071_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 144/21-CS e 182/21-CLJ, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-05-10 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 144/21-CS OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-08 00:00:00",
+      "deadline": "2021-03-22",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 08/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 09 À 22/03/2021.(VER COMISSÕES NO DESPACHO INICIAL)  ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104101",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 46/2021",
+  "voteResult": []
+}

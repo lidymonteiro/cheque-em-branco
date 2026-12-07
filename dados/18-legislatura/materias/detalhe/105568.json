@@ -1,0 +1,359 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105568",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": true,
+      "authorship": "Cida Pedrosa e Andreza Romero",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 105568,
+      "date": "2023-03-28 15:05:07",
+      "description": "Autógrafo",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "11873",
+      "ind_publico": 0,
+      "lgpdNotice": "(protegido pela LGPD)",
+      "odtDownload": null,
+      "protegidoLgpd": true,
+      "title": "Apoiamento ao substitutivo nº 1"
+    }
+  ],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=105568&modal=1",
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113083",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE DEFESA DOS\r\nDIREITOS DA MULHER SOBRE O\r\nPROJETO DE LEI ORDINÁRIA Nº\r\n106/2021, QUE OBRIGA BARES,\r\nRESTAURANTES, CASAS\r\nNOTURNAS, CASAS DE EVENTOS E\r\nAFINS, LOCALIZADOS NO\r\nMUNICÍPIO DO RECIFE, A ADOTAR\r\nMEDIDAS DE AUXÍLIO À MULHER\r\nEM SITUAÇÃO DE RISCO. PELA APROVAÇÃO.\r\n",
+      "id": "113083",
+      "isVeto": false,
+      "title": "Parecer nº 583/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116891",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE DESENVOLVIMENTO\r\nECONÔMICO sobre o Projeto de Lei n.º 106/2021. A medida, apresentada pela\r\nExcelentíssima Vereadora ANDREZA ROMERO,\r\n“obriga bares, restaurantes, casas noturnas, casas de\r\neventos e afins, localizados no Município do Recife, a\r\nadotar[em] medidas de auxílio à mulher em situação\r\nde risco”. PELA APROVAÇÃO. ",
+      "id": "116891",
+      "isVeto": false,
+      "title": "Parecer nº 829/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/137952",
+      "@type": "Materia",
+      "description": "Aditamento ao Parecer nº 583/2021 - Comissão de Defesa dos Direitos da Mulher - DA COMISSÃO DE DEFESA DOS DIREITOS DA MULHER SOBRE O PROJETO DE LEI ORDINÁRIA Nº 106/2021, QUE OBRIGA BARES, RESTAURANTES, CASAS NOTURNAS, CASAS DE EVENTOS E AFINS, LOCALIZADOS NO MUNICÍPIO DO RECIFE, A ADOTAR MEDIDAS DE AUXÍLIO À MULHER EM SITUAÇÃO DE RISCO. PELA APROVAÇÃO.\r\n",
+      "id": "137952",
+      "isVeto": false,
+      "title": "Aditamento a Parecer nº 5/2023"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/140038",
+      "@type": "Materia",
+      "description": "Veto parcial do executivo ao substitutivo 01/2023 do PLO 106/2023 que OBRIGA BARES, RESTAURANTES, CASAS NOTURNAS, CASAS DE EVENTOS E AFINS, LOCALIZADOS NO MUNICÍPIO DO RECIFE, A ADOTAR MEDIDAS DE AUXÍLIO À MULHER EM SITUAÇÃO DE RISCO.",
+      "id": "140038",
+      "isVeto": true,
+      "title": "Veto nº 9/2023"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Andreza Romero"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-05-05",
+      "description": "Relatoria de Zé Neto",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1252_parecer.pdf",
+          "filename": "1252_parecer.pdf",
+          "size": "1.2 MB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 70/2023"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-06-04",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1446_parecer.pdf",
+          "filename": "1446_parecer.pdf",
+          "size": "372 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 45/2023"
+    }
+  ],
+  "date": "2021-04-19",
+  "derivedNorm": [
+    {
+      "ano_norma": 2023,
+      "cod_norma": 1667,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1667",
+      "num_norma": 19061,
+      "sgl_norma": "LEI",
+      "title": "LEI 19061/2023"
+    }
+  ],
+  "description": "OBRIGA BARES, RESTAURANTES, CASAS NOTURNAS, CASAS DE EVENTOS E AFINS, LOCALIZADOS NO MUNICÍPIO DO RECIFE, A ADOTAR MEDIDAS DE AUXÍLIO À MULHER EM SITUAÇÃO DE RISCO.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105568_texto_integral.pdf",
+      "filename": "105568_texto_integral.pdf",
+      "size": "663.6 KB"
+    }
+  ],
+  "id": "105568",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2024-12-10 09:07:35",
+      "deadline": null,
+      "description": "<p>ACEITO VETO, EM REUNI&Atilde;O PLEN&Aacute;RIA, NO DIA 09/12/2024.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F392944_tram.pdf",
+          "filename": "392944_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aceito veto parcial do Prefeito"
+    },
+    {
+      "date": "2023-05-18 08:36:30",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19061/2023, SANCIONADA PARCIALMENTE EM 17/05/2023, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 61, DE 18/05/2023.</p>\r\n<p>OF&Iacute;CIO DO VETO PARCIAL N&ordm; 32/2023-GP-SEGOV.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F284093_tram.pdf",
+          "filename": "284093_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Veto parcial da proposição"
+    },
+    {
+      "date": "2023-05-16 09:03:17",
+      "deadline": "2023-06-05",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 320/2023-CMR, RECEBIDO EM 15/05/2023 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 05/06/2022.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F283601_tram.pdf",
+          "filename": "283601_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2023-05-09 09:49:00",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER DE REDA&Ccedil;&Atilde;O N&ordm; 45/2023 AO SUBSTITUTIVO N&ordm; 01/2023 NO PROLONGAMENTO DA EXTRAORDIN&Aacute;RIA DO DIA 09/05/2023.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F282555_tram.pdf",
+          "filename": "282555_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2023-05-09 09:48:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 09/05/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F282554_tram.pdf",
+          "filename": "282554_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-05-08 09:47:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 08/05/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F282553_tram.pdf",
+          "filename": "282553_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-04-28 08:50:49",
+      "deadline": null,
+      "description": "<p>RECEBIDO ADITAMENTO N&ordm; 05/23 AO PARECER DA CDDM, APROVANDO O SUBSTITUTIVO N&ordm; 01/23 DO PROJETO.</p>\r\n<p>AGUARDANDO CDE E CLJ.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F279884_tram.pdf",
+          "filename": "279884_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2023-03-30 15:01:04",
+      "deadline": null,
+      "description": "<p>RETORNOU &Agrave;S COMISS&Otilde;ES EM FACE DA APRESENTA&Ccedil;&Atilde;O DO SUBSTITUTIVO DE AUTORIA DAS VEREADORAS: ANDREZA ROMERO E CIDA PEDROSA.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F270649_tram.pdf",
+          "filename": "270649_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECERES N&ordm; 583/21-CDDM E N&ordm; 829/21-CDE, AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ.</p>",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176751_tram.pdf",
+          "filename": "176751_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-10 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 583/21-CDDM PELA APROVAÇÃO. AGUARDANDO DESENVOLVIMENTO ECONOMICO E CLJ.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-19 00:00:00",
+      "deadline": "2021-05-04",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 1/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES APÓS CUMPRIDO PRAZO PARA RECEBIMENTO DE EMENDAS DE 20/04 À 04/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105568",
+  "substitute": [
+    {
+      "authorship": [
+        {
+          "description": "Parlamentar",
+          "title": "Cida Pedrosa"
+        }
+      ],
+      "date": "2023-03-28",
+      "description": "Substitutivo ao Projeto de Lei Ordinária nº 106/2021 - Andreza Romero - OBRIGA BARES, RESTAURANTES, CASAS NOTURNAS, CASAS DE EVENTOS E AFINS, LOCALIZADOS NO MUNICÍPIO DO RECIFE, A ADOTAR MEDIDAS DE AUXÍLIO À MULHER EM SITUAÇÃO DE RISCO.",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=substitutivo%2F8_substitutivo.pdf",
+          "filename": "8_substitutivo.pdf",
+          "size": "604.9 KB"
+        }
+      ],
+      "id": "8",
+      "title": "Substitutivo nº 1"
+    }
+  ],
+  "title": "Projeto de Lei Ordinária nº 106/2021",
+  "voteResult": []
+}

@@ -1,0 +1,125 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104445",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111935",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA\r\nSOBRE O PROJETO DE LEI DO EXECUTIVO (PLE)\r\nNº 06/2021, DECLARA ENTIDADE DE\r\nUTILIDADE PÚBLICA A COOPERATIVA DE\r\nTRABALHO DE CATADORAS DE MATERIAL\r\nRECICLÁVEL ECOVIDA PALHA DE ARROZ. PELA\r\nAPROVAÇÃO.",
+      "id": "111935",
+      "isVeto": false,
+      "title": "Parecer nº 500/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-15",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 748,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=748",
+      "num_norma": 18834,
+      "sgl_norma": "LEI",
+      "title": "LEI 18834/2021"
+    }
+  ],
+  "description": "DECLARA ENTIDADE DE UTILIDADE PÚBLICA A COOPERATIVA DE TRABALHO DE CATADORAS DE MATERIAL RECICLÁVEL ECOVIDA PALHA DE ARROZ.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104445_texto_integral.pdf",
+      "filename": "104445_texto_integral.pdf",
+      "size": "288.7 KB"
+    }
+  ],
+  "id": "104445",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.834/2021, SANCIONADA EM 13/09/2021, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 128, DE 16/09/2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-08-24 00:00:00",
+      "deadline": null,
+      "description": "REDAÇÃO FINAL ENCAMINHADA PELO OFÍCIO Nº 1680/2021-CMR, RECEBIDO EM 24/08/2021 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS ÚTEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO, DE 25/08 ATÉ 16/09/2021.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-08-24 00:00:00",
+      "deadline": null,
+      "description": "APROVADO O PARECER Nº 529/2021 DA COMISSÃO DE REDAÇÃO EM DISCUSSÃO ÚNICA NO PROLONGAMENTO DA REUNIÃO ORDINÁRIA REMOTA DO DIA 24/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-08-24 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA DO DIA 24/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-23 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA DO DIA 23/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-19 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 500/21-CLJ PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104445",
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 6/2021",
+  "voteResult": []
+}

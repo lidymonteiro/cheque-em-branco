@@ -1,0 +1,138 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104166",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/105065",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE RESOLUÇÃO (PRES) Nº 11/2021, QUE INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A &#8220;FRENTE PARLAMENTAR PELA PRIMEIRA INFÂNCIA&#8221;; PELA APROVAÇÃO.",
+      "id": "105065",
+      "isVeto": false,
+      "title": "Parecer nº 64/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107559",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES SOBRE O PRES Nº 11/2021; PELA APROVAÇÃO",
+      "id": "107559",
+      "isVeto": false,
+      "title": "Parecer nº 205/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Ivan Moraes"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-04",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 1015,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1015",
+      "num_norma": 2743,
+      "sgl_norma": "RS",
+      "title": "RS 2743/2021"
+    }
+  ],
+  "description": "INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A &amp;#8220;FRENTE PARLAMENTAR PELA PRIMEIRA INFÂNCIA&amp;#8221;.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104166_texto_integral.pdf",
+      "filename": "104166_texto_integral.pdf",
+      "size": "490.9 KB"
+    }
+  ],
+  "id": "104166",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-07-13 00:00:00",
+      "deadline": null,
+      "description": "RESOLUÇÃO Nº 2743/21, PROMULGADA EM 01/06/2021 E PUBLICADO NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 79/21, DE 08/06/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Redação-inativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-07-13 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NA REUNIÃO ORDINÁRIA REMOTA DO DIA 01/06/2021. ENCAMINHADO PARA A COMISSÃO DE REDAÇÃO PARA ELABORAÇÃO DE REDAÇÃO FINAL.",
+      "destinationUnit": "Redação-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-06-01 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NA REUNIÃO ORDINÁRIA REMOTA DO DIA 01/06/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 64/21-CFO  E 205/21-CECTE, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-05 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 64/21-CFO OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ E CECTE.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-08 00:00:00",
+      "deadline": "2021-03-22",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 08/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 09 À 22/03/2021.(VER COMISSÕES NO DESPACHO INICIAL)  ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104166",
+  "substitute": [],
+  "title": "Projeto de Resolução nº 11/2021",
+  "voteResult": []
+}

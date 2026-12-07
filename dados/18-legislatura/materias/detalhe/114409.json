@@ -1,0 +1,190 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/114409",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116173",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE FINANÇAS E\r\nORÇAMENTO sobre o Projeto de Lei\r\nOrdinária (PLO) nº 354/2021, que dispõe\r\nsobre a comunicação, pelos condomínios\r\nresidenciais do município do Recife, aos\r\nÓrgãos de Segurança Pública, sobre a\r\nocorrência ou indícios de violência\r\ndoméstica e familiar contra os grupos que\r\nespecifica; pela APROVAÇÃO.\r\n",
+      "id": "116173",
+      "isVeto": false,
+      "title": "Parecer nº 777/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fabiano Ferraz"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/57",
+          "@type": "Comissão",
+          "description": "CDDM",
+          "title": "Comissão de Defesa dos Direitos da Mulher",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=57"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-02-23",
+      "description": "Relatoria de Professora Ana Lúcia",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F38_parecer.pdf",
+          "filename": "38_parecer.pdf",
+          "size": "617.2 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CDDM nº 1/2022"
+    }
+  ],
+  "date": "2021-10-04",
+  "description": "DISPÕE SOBRE A COMUNICAÇÃO, PELOS CONDOMÍNIOS RESIDENCIAIS DO\r\nMUNICÍPIO DO RECIFE, AOS ÓRGÃOS DE SEGURANÇA PÚBLICA, SOBRE A OCORRÊNCIA OU\r\nINDÍCIOS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR CONTRA OS GRUPOS QUE ESPECIFICA.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F114409_texto_integral.pdf",
+      "filename": "114409_texto_integral.pdf",
+      "size": "357.7 KB"
+    }
+  ],
+  "id": "114409",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-05 11:13:19",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506217_tram.pdf",
+          "filename": "506217_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-02-23 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER 777/21-CFO e n&ordm; 01/22-CDDM, AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ.</p>",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F200697_tram.pdf",
+          "filename": "200697_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-11-25 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER 777/21-CFO PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CDDM E CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176409_tram.pdf",
+          "filename": "176409_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-10-05 00:00:00",
+      "deadline": "2021-10-21",
+      "description": "<p>ENCAMINHADO &Agrave;S COMISS&Otilde;ES COMPETENTES PARA AN&Aacute;LISE E EMISS&Atilde;O DOS PARECERES, AP&Oacute;S PRAZO PARA RECEBIMENTO DE EMENDAS DE 06 &Agrave; 21/10/2021.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F162891_tram.pdf",
+          "filename": "162891_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando emendas (prazo regimental)"
+    },
+    {
+      "date": "2021-10-05 00:00:00",
+      "deadline": null,
+      "description": "",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F162890_tram.pdf",
+          "filename": "162890_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2021-10-04 15:43:58",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 04/10/2021 às 15h43 - protocolo nº 20/2021 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F162697_tram.pdf",
+          "filename": "162697_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "20/2021",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=114409",
+  "signedProposition": {
+    "checksum": "P2275715315/9291",
+    "cod_proposicao": 9291,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F9291_signed.pdf",
+    "filename": "9291_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 354/2021",
+  "voteResult": []
+}

@@ -1,0 +1,92 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107677",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113184",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E\r\nORÇAMENTO SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) N.º 183/2021, QUE &#8220;DISPÕE\r\nSOBRE A AFIXAÇÃO DE LISTAGEM DE\r\nMEDICAMENTOS PROIBIDOS, INTERDITADOS E\r\nSUSPENSOS NAS FARMÁCIAS E DROGARIAS\r\nLOCALIZADAS NO MUNICÍPIO DO RECIFE.&#8221; PELA\r\nAPROVAÇÃO.",
+      "id": "113184",
+      "isVeto": false,
+      "title": "Parecer nº 589/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-26",
+  "description": "DISPÕE SOBRE A AFIXAÇÃO DE LISTAGEM DE MEDICAMENTOS PROIBIDOS, INTERDITADOS E SUSPENSOS NAS FARMÁCIAS E DROGARIAS LOCALIZADAS NO MUNICÍPIO DO RECIFE. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F107677_texto_integral.pdf",
+      "filename": "107677_texto_integral.pdf",
+      "size": "540.6 KB"
+    }
+  ],
+  "id": "107677",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-11-09 00:00:00",
+      "deadline": null,
+      "description": "<p>RETIRADO PELO AUTOR EM 09/11/2021. (MEMORANDO N&ordm; 34/2021)</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F170132_tram.pdf",
+          "filename": "170132_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Retirado pelo autor / arquivado"
+    },
+    {
+      "date": "2021-09-13 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 589/21-CFO PELA APROVAÇÃO.\r\nAGUARDANDO DIREITOS HUMANOS E CLJ.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-31 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 31/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 01/06/2021 À 15/06/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107677",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 183/2021",
+  "voteResult": []
+}

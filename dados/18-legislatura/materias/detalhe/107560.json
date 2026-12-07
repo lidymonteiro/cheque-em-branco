@@ -1,0 +1,120 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107560",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110555",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE SOBRE O PROJETO DE LEI ORDINÁRIA\r\nNº 178/2021, QUE &#8220;PROÍBE A VENDA DE SERINGAS E AGULHAS DESCARTÁVEIS A MENORES DE 18 (DEZOITO) ANOS DE IDADE NO MUNICÍPIO DO\r\nRECIFE&#8221;, PELA APROVAÇÃO.",
+      "id": "110555",
+      "isVeto": false,
+      "title": "Parecer nº 391/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112144",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) Nº 178/2021 &#8220;PROÍBE A VENDA DE SERINGAS E\r\nAGULHAS DESCARTÁVEIS A MENORES DE 18 (DEZOITO)\r\nANOS DE IDADE NO MUNICÍPIO DO RECIFE.&#8221;. PELA\r\nREJEIÇÃO.",
+      "id": "112144",
+      "isVeto": false,
+      "title": "Parecer nº 519/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-24",
+  "description": "PROÍBE A VENDA DE SERINGAS E AGULHAS DESCARTÁVEIS A MENORES DE 18 (DEZOITO) ANOS DE IDADE NO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F107560_texto_integral.pdf",
+      "filename": "107560_texto_integral.pdf",
+      "size": "423.4 KB"
+    }
+  ],
+  "id": "107560",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:46:27",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506995_tram.pdf",
+          "filename": "506995_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-08-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 391/21-CS PELA APROVAÇÃO \r\nE Nº 519/21-CLJ PELA REJEIÇÃO. \r\nAGUARDANDO CFO.",
+      "destinationUnit": "Comissão de Finanças e Orçamento",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 391/21-CS PELA APROVAÇÃO \r\nE Nº 519/21-CLJ PELA REJEIÇÃO. \r\nAGUARDANDO CFO.",
+      "destinationUnit": "Comissão de Finanças e Orçamento",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-07-28 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 391/21-CS PELA APROVAÇÃO. AGUARDANDO CLJ E CFO.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-25 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 25/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 26 À 09/06/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107560",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 178/2021",
+  "voteResult": []
+}

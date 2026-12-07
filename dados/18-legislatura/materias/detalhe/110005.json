@@ -1,0 +1,119 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/110005",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113433",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE\r\nDECRETO LEGISLATIVO (PDL) N.º 15/2021, DISPÕE\r\nSOBRE CONCEDER A MEDALHA DE MÉRITO OLEGÁRIA\r\nMARIANO À SRA. LEDA ALVES. PELA APROVAÇÃO.",
+      "id": "113433",
+      "isVeto": false,
+      "title": "Parecer nº 608/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Cida Pedrosa"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-07-02",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 598,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=598",
+      "num_norma": 1008,
+      "sgl_norma": "DL",
+      "title": "DL 1008/2022"
+    }
+  ],
+  "description": "CONCEDE A MEDALHA DE MÉRITO OLEGÁRIA MARIANO À SRA. LEDA ALVES.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F110005_texto_integral.pdf",
+      "filename": "110005_texto_integral.pdf",
+      "size": "1 MB"
+    }
+  ],
+  "id": "110005",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-02-17 00:00:00",
+      "deadline": null,
+      "description": "<p>DECRETO LEGISLATIVO N&ordm; 1008/2022, PROMULGADO EM 14/02/2022, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 23, DE 17/02/2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F203579_tram.pdf",
+          "filename": "203579_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "DAD - Protocolo Geral",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2022-02-14 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 14/02/2022. AGUARDANDO PUBLICA&Ccedil;&Atilde;O NO DI&Aacute;RIO OFICIAL.</p>",
+      "destinationUnit": "DAD - Protocolo Geral",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F198929_tram.pdf",
+          "filename": "198929_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 608/21-CECTE PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Legislação e Justiça-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-07-13 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO EM REUNIÃO PLENÁRIA REMOTA DO DIA 05/07/2021. ENCAMINHADO ÀS COMISSÕES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 02 A 13/08/21.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=110005",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 15/2021",
+  "voteResult": []
+}

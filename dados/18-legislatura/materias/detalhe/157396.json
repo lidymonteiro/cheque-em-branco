@@ -1,0 +1,55 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/157396",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=157396&modal=1",
+  "amendment": [],
+  "attached": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115679",
+      "@type": "Materia",
+      "annexationDate": "2024-12-12",
+      "description": "Institui, no município do Recife, a Campanha “Outubro Rosa” de conscientização para a prevenção do câncer de mama.",
+      "id": "115679",
+      "title": "Projeto de Lei Ordinária nº 367/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": false,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2022-05-20",
+  "description": "Veto total ao PLO 367/2021.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F157396_texto_integral.pdf",
+      "filename": "157396_texto_integral.pdf",
+      "size": "317.4 KB"
+    }
+  ],
+  "id": "157396",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=157396",
+  "substitute": [],
+  "title": "Veto nº 35/2022",
+  "voteResult": []
+}

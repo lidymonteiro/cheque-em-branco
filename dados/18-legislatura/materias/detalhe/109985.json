@@ -1,0 +1,275 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/109985",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Cida Pedrosa",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 109985,
+      "date": "2021-08-13 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11788.pdf",
+          "filename": "11788.pdf",
+          "size": "197.5 KB"
+        }
+      ],
+      "id": "11788",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "EMENDA MODIFICATIVA nº 01"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113450",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) Nº 250/2021, INSTITUI, NO\r\nCALENDÁRIO OFICIAL DE EVENTOS DO\r\nMUNICÍPIO DO RECIFE, A &#8220;SEMANA DA\r\nPOESIA POPULAR&#8221;; PELA APROVAÇÃO COM\r\nEMENDA SUPRESSIVA DA RELATORIA.",
+      "id": "113450",
+      "isVeto": false,
+      "title": "Parecer nº 615/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113765",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE LEI\r\nORDINÁRIA Nº 250/2021, QUE INSTITUI NO\r\nCALENDÁRIO OFICIAL DE EVENTOS DO\r\nMUNICÍPIO DO RECIFE, A &#8220;SEMANA DE POESIA\r\nPOPULAR&#8221;. PELA APROVAÇÃO, COM EMENDA.\r\n",
+      "id": "113765",
+      "isVeto": false,
+      "title": "Parecer nº 630/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/114588",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE LEGISLAÇÃO E JUSTIÇA\r\nsobre a reanálise do Projeto de Lei (PLO) n.º\r\n250/2021, que institui, no Calendário Oficial de\r\nEventos do Município do Recife, a “Semana da\r\nPoesia Popular”. pela\r\nAPROVAÇÃO, com a redação dada pela Emenda Modificativa 01/2021 e Emenda\r\nSupressiva da Relatoria 02/2021, do Projeto de Lei Ordinária nº 250/2021, de autoria\r\nda vereadora Andreza Romero.\r\n",
+      "id": "114588",
+      "isVeto": false,
+      "title": "Aditamento a Parecer nº 6/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Andreza Romero"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-09",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F81_parecer.pdf",
+          "filename": "81_parecer.pdf",
+          "size": "339.1 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 41/2022"
+    }
+  ],
+  "date": "2021-07-02",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 1724,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1724",
+      "num_norma": 18906,
+      "sgl_norma": "LEI",
+      "title": "LEI 18906/2022"
+    }
+  ],
+  "description": "INSTITUI, NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE, A &amp;#8220;SEMANA DA POESIA POPULAR&amp;#8221;.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F109985_texto_integral.pdf",
+      "filename": "109985_texto_integral.pdf",
+      "size": "341.5 KB"
+    }
+  ],
+  "id": "109985",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-04-01 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.906/2022, SANCIONADA EM 01/04/2022, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 46, DE 05/04/2022.</p>\r\n<p>ARQUIVADO ORIGINAL DA PROPOSI&Ccedil;&Atilde;O NO AUT&Oacute;GRAFOS DO EXERC&Iacute;CIO DE 2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F214376_tram.pdf",
+          "filename": "214376_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2022-03-11 00:00:00",
+      "deadline": "2022-04-01",
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 138/2022-CMR, RECEBIDO EM 11/03/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI.</p>\r\n<p>PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO - AT&Eacute; 01/04/2022.</p><p>Protocolado na Prefeitura Municipal sob nº  em </p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208453_tram.pdf",
+          "filename": "208453_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-03-08 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER N&ordm; 41/2022 DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O APROVADO NO PROLONGAMENTO DA ORDEM DO DIA DA REUNI&Atilde;O EXTRAORDIN&Aacute;RIA DO DIA 08/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F208452_tram.pdf",
+          "filename": "208452_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2022-03-07 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 07/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F204531_tram.pdf",
+          "filename": "204531_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-02-22 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA DO DIA 22/02/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F200564_tram.pdf",
+          "filename": "200564_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-09-22 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 615/21-CLJ PELA APROVA&Ccedil;&Atilde;O COM EMENDA SUPRESSIVA DA RELATORIA e ADITAMENTO 01/21 AO PARECER 615/21-CLJ pela APROVA&Ccedil;&Atilde;O, com a reda&ccedil;&atilde;o dada pela Emenda Modificativa 01/2021 e Emenda Supressiva da Relatoria 02/2021.</p>\r\n<p>E N&ordm; 630/21-CECTE PELA APROVA&Ccedil;&Atilde;O DO PROJETO E DA EMENDA MODIFICATIVA DE AUTORIA DA VER. CIDA PEDROA. AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F161606_tram.pdf",
+          "filename": "161606_tram.pdf",
+          "size": "16.7 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-22 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 615/21-CLJ PELA APROVAÇÃO COM EMENDA SUPRESSIVA DA RELATORIA\r\nE Nº 630/21-CECTE PELA APROVAÇÃO DO PROJETO E DA EMENDA MODIFICATIVA DE AUTORIA DA VER. CIDA PEDROA.\r\n\r\n AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 615/21-CLJ PELA APROVAÇÃO COM EMENDA SUPRESSIVA DA RELATORIA. AGUARDANDO CECTE.",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-07-13 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO EM REUNIÃO PLENÁRIA REMOTA DO DIA 05/07/2021. ENCAMINHADO ÀS COMISSÕES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 02 A 13/08/21.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=109985",
+  "signedProposition": {
+    "checksum": "P3231461273/10251",
+    "cod_proposicao": 10251,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F10251_signed.pdf",
+    "filename": "10251_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 250/2021",
+  "voteResult": []
+}

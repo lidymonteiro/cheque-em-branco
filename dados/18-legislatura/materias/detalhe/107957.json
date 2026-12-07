@@ -1,0 +1,103 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107957",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110453",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES SOBRE O PROJETO DE LEI ORDINÁRIA Nº 198/2021, QUE &#8220;DENOMINA &#8220;ALCIDES NETO&#8221; A CICLOVIA A SER INAUGURADA NA AV. CAXANGÁ, NO MUNICÍPIO DO RECIFE &#8221;. PELA APROVAÇÃO.\r\n",
+      "id": "110453",
+      "isVeto": false,
+      "title": "Parecer nº 346/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112106",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIO\r\n(PLO) Nº 198/2021 &#8220;DENOMINA &#8220;ALCIDES NETO&#8221; A\r\nCICLOVIA A SER INAUGURADA NA AV. CAXANGÁ, NO\r\nMUNICÍPIO DO RECIFE&#8221;. PELA REJEIÇÃO.",
+      "id": "112106",
+      "isVeto": false,
+      "title": "Parecer nº 507/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Luiz Eustáquio"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-31",
+  "description": "DENOMINA &amp;#8220;ALCIDES NETO&amp;#8221; A CICLOVIA A SER INAUGURADA NA AV. CAXANGÁ, NO MUNICÍPIO DO RECIFE.",
+  "file": [],
+  "id": "107957",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:35:40",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506970_tram.pdf",
+          "filename": "506970_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-08-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 346/21-CECTE OPINANDO PELA APROVAÇÃO\r\nE Nº 507/21-CLJ OPINANDO PELA REJEIÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Legislação e Justiça-inativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-07-27 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 346/21-CECTE OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Legislação e Justiça-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-01 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 01/06/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 02/06/2021 À 16/06/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107957",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 198/2021",
+  "voteResult": []
+}

@@ -1,0 +1,171 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105087",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/105364",
+      "@type": "Materia",
+      "description": "PARECER Nº81/2021, DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA,OPINANDO PELA APROVAÇÃO DO PROJETO DE LEI Nº 10/2021, DE AUTORIA DO EXECUTIVO.",
+      "id": "105364",
+      "isVeto": false,
+      "title": "Parecer nº 81/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/105365",
+      "@type": "Materia",
+      "description": "PARECER Nº82/2021, DA COMISSÃO DE FINANÇAS E ORÇAMENTO,OPINANDO PELA APROVAÇÃO DO PROJETO DE LEI Nº 10/2021, DE AUTORIA DO EXECUTIVO.",
+      "id": "105365",
+      "isVeto": false,
+      "title": "Parecer nº 82/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112437",
+      "@type": "Materia",
+      "description": "PARECER FINAL DA COMISSÃO DE REDAÇÃO OPINANDO PELA APROVAÇÃO DO PLE 10/2021",
+      "id": "112437",
+      "isVeto": false,
+      "title": "Parecer nº 83/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-05",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 566,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=566",
+      "num_norma": 18793,
+      "sgl_norma": "LEI",
+      "title": "LEI 18793/2021"
+    }
+  ],
+  "description": "INSTITUI O PROGRAMA EMERGENCIAL DE PAGAMENTO DO IPTU E DA TRSD REFERENTES AO EXERCÍCIO DE 2021.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105087_texto_integral.pdf",
+      "filename": "105087_texto_integral.pdf",
+      "size": "403.4 KB"
+    }
+  ],
+  "id": "105087",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-04-19 00:00:00",
+      "deadline": "2021-04-19",
+      "description": "LEI Nº 18.793, SANCIONADA EM 13/04/2021 E PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 54, DE 15/04/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2021-04-19 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO PELO OFÍCIO Nº 491-CMR, DE 19/04/2021, AO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. ",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-04-13 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO A COMISSÃO DE REDAÇÃO PARA ELABORAÇÃO DA REDAÇÃO FINAL E PROVIDÊNCIAS PARA ENCAMINHAMENTO AO EXECUTIVO MUNICIPAL.",
+      "destinationUnit": "Redação-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2021-04-13 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NO PROLONGAMENTO DA ORDEM DO DIA, DA REUNIÃO REMOTA DO DIA 13/04/2021, PARECER FINAL Nº 83/2021, DA COMISSÃO DE REDAÇÃO OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-04-13 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO - MAIORIA ABSOLUTA - NA REUNIÃO ORDINÁRIA REMOTA DO DIA 1304/2021.",
+      "destinationUnit": "Redação-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-04-13 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO - MAIORIA ABSOLUTA - NA REUNIÃO ORDINÁRIA REMOTA DO DIA 1304/2021.",
+      "destinationUnit": "Redação-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-04-12 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO- MAIORIA ABSOLUTA- NA REUNIÃO ORDINÁRIA REMOTA DO DIA 12/04/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-04-12 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDOS PARECERES NºS 81/21-CLJ E 82/21-CFO, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-05 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 05/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. DISPENSADO PRAZO DE EMENDAS. VER COMISSÕES NO DESPACHO INICIAL.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105087",
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 10/2021",
+  "voteResult": []
+}

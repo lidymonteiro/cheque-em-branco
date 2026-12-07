@@ -1,0 +1,200 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104580",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/106224",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) N.º 70/2021, QUE SUBSTITUI O ART. 261 DA LEI MUNICIPAL Nº 16.292, DE 29 DE JANEIRO DE 1997, QUE REGULA AS ATIVIDADES DE EDIFICAÇÕES E INSTALAÇÕES, NO MUNICÍPIO DO RECIFE; PELA APROVAÇÃO.\r\n",
+      "id": "106224",
+      "isVeto": false,
+      "title": "Parecer nº 101/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/125422",
+      "@type": "Materia",
+      "description": "Veto Total ao PLO 70/2021 de autoria do Ver. Renato Antunes que Substitui o art. 261 da Lei Municipal nº 16.292, de 29 de janeiro de 1997, que regula as atividades de edificações e instalações, município do Recife.",
+      "id": "125422",
+      "isVeto": true,
+      "title": "Veto nº 18/2022"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Renato Antunes"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-04-07",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F234_parecer.pdf",
+          "filename": "234_parecer.pdf",
+          "size": "337.6 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 67/2022"
+    }
+  ],
+  "date": "2021-03-22",
+  "description": "SUBSTITUI O ART. 261 DA LEI MUNICIPAL Nº 16.292, DE 29 DE JANEIRO DE 1997, QUE REGULA AS ATIVIDADES DE EDIFICAÇÕES E INSTALAÇÕES, NO MUNICÍPIO DO RECIFE. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104580_texto_integral.pdf",
+      "filename": "104580_texto_integral.pdf",
+      "size": "308.4 KB"
+    }
+  ],
+  "id": "104580",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-06-21 10:28:26",
+      "deadline": null,
+      "description": "<p>ACEITO O VETO TOTAL NA REUNI&Atilde;O ORDIN&Aacute;RIA DO DIA 20/06/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F295674_tram.pdf",
+          "filename": "295674_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Aceito veto total do Prefeito"
+    },
+    {
+      "date": "2022-05-02 00:00:00",
+      "deadline": null,
+      "description": "<p>VETO TOTAL DA PROPOSI&Ccedil;&Atilde;O SEGUNDO OF&Iacute;CIO N&ordm; 029/2022-GP-SEGOV PUBLICADO NO DI&Aacute;RIO OFICIAL N&ordm; 57 DE 03/05/2022.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F219643_tram.pdf",
+          "filename": "219643_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Veto total da proposição"
+    },
+    {
+      "date": "2022-04-11 00:00:00",
+      "deadline": "2022-05-06",
+      "description": "<p>REDA&Ccedil;&Atilde;O FINAL ENCAMINHADA PELO OF&Iacute;CIO N&ordm; 238/2022-CMR, RECEBIDO EM 11/04/2022 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI.</p>\r\n<p>PRAZO PARA VETO DE 15 (QUINZE) DIAS &Uacute;TEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO - AT&Eacute; 06/05/2022.</p><p>Protocolado na Prefeitura Municipal sob nº  em </p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F216015_tram.pdf",
+          "filename": "216015_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-04-05 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER N&ordm; 66/2022 DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O APROVADO NO PROLONGAMENTO DA ORDEM DO DIA DA REUNI&Atilde;O EXTRAORDIN&Aacute;RIA DO DIA 05/04/2022</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F216011_tram.pdf",
+          "filename": "216011_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2022-04-05 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA; E EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O EXTRAORDIN&Aacute;RIA, DE MAIORIA ABSOLUTA DO PARECER 101/2021, EM 05/04/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F213976_tram.pdf",
+          "filename": "213976_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-04-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 101/21-CLJ OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO CFO.",
+      "destinationUnit": "Comissão de Finanças e Orçamento",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-22 00:00:00",
+      "deadline": "2021-04-06",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 22/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 23/03 à 06/04/2021.(VER COMISSÕES NO DESPACHO INICIAL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104580",
+  "signedProposition": {
+    "checksum": "P127649311/12664",
+    "cod_proposicao": 12664,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F12664_signed.pdf",
+    "filename": "12664_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 70/2021",
+  "voteResult": []
+}

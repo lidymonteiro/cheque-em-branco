@@ -1,0 +1,110 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/102837",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104263",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI (PLO) N.º 6/2021, QUE DISPÕE SOBRE A PUBLICAÇÃO DE LISTA DE ESPERA DOS PACIENTES QUE AGUARDAM POR CONSULTAS, EXAMES, INTERVENÇÕES CIRÚRGICAS E OUTROS PROCEDIMENTOS NOS ESTABELECIMENTOS DA REDE PÚBLICA MUNICIPAL DE SAÚDE DO RECIFE. PELA APROVAÇÃO ATRAVÉS DO SISTEMA DE DELIBERAÇÃO REMOTA - MEMO Nº 06/2021-CLJ.",
+      "id": "104263",
+      "isVeto": false,
+      "title": "Parecer nº 21/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104367",
+      "@type": "Materia",
+      "description": "PARECER AO PROJETO DE LEI Nº 06/2021 QUE DISPÕE SOBRE A PUBLICAÇÃO DE LISTA DE ESPERA DOS PACIENTES QUE AGUARDAM POR CONSULTAS, EXAMES, INTERVENÇÕES CIRÚRGICAS E OUTROS PROCEDIMENTOS NOS ESTABELECIMENTOS DA REDE PÚBLICA MUNICIPAL DE SAÚDE DO RECIFE. PELA APROVAÇÃO.\r\n",
+      "id": "104367",
+      "isVeto": false,
+      "title": "Parecer nº 29/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Samuel Salazar"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-01-25",
+  "description": "DISPÕE SOBRE A PUBLICAÇÃO DE LISTA DE ESPERA DOS PACIENTES QUE AGUARDAM POR CONSULTAS, EXAMES, INTERVENÇÕES CIRÚRGICAS E OUTROS PROCEDIMENTOS NOS ESTABELECIMENTOS DA REDE PÚBLICA MUNICIPAL DE SAÚDE DO RECIFE. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F102837_texto_integral.pdf",
+      "filename": "102837_texto_integral.pdf",
+      "size": "503.2 KB"
+    }
+  ],
+  "id": "102837",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:55:34",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507015_tram.pdf",
+          "filename": "507015_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-03-11 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO O PARECER Nº 29/2021 DA COMISSÃO DE SAÚDE OPIANANDO PELA APROVAÇÃO DO PROJETO DE LEI Nº 6/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-03-08 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 21/21-CLJ OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO COMISSÃO DE SAÚDE.",
+      "destinationUnit": "Comissão de Saúde",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-02 00:00:00",
+      "deadline": "2021-03-01",
+      "description": "APRESENTADO EM REUNIÃO REMOTA DO DIA 02/02/2021. ENCAMINHADO PARA ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES.(VIDE DESPACHO INICIAL) PRAZO PARA RECEBIMENTO DE EMENDAS DE 16/02 À 1/03/2021.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=102837",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 6/2021",
+  "voteResult": []
+}

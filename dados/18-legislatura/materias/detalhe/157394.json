@@ -1,0 +1,55 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/157394",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=157394&modal=1",
+  "amendment": [],
+  "attached": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/96070",
+      "@type": "Materia",
+      "annexationDate": "2024-12-12",
+      "description": "ESTABELECE A PRIORIDADE DOS PROFISSIONAIS DE SAÚDE E DA EDUCAÇÃO NAS AÇÕES PREVENTIVAS DISPONIBILIZADAS PELO PODER PÚBLICO NOS CASOS DE RECONHECIMENTO DE SITUAÇÃO DE EMERGÊNCIA OU DECRETAÇÃO DE ESTADO DE CALAMIDADE PÚBLICA EM SAÚDE. ",
+      "id": "96070",
+      "title": "Projeto de Lei Ordinária nº 85/2020"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": false,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-20",
+  "description": "Veto Total ao PLO 85/2020.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F157394_texto_integral.pdf",
+      "filename": "157394_texto_integral.pdf",
+      "size": "290.1 KB"
+    }
+  ],
+  "id": "157394",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=157394",
+  "substitute": [],
+  "title": "Veto nº 26/2021",
+  "voteResult": []
+}

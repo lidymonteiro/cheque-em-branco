@@ -1,0 +1,259 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105576",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112076",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE\r\nO PROJETO DE LEI ORDINÁRIA (PLO) Nº 112/2021\r\n&#8220; INSTITUI NO CALENDÁRIO OFICIAL DE EVENTOS DO\r\nMUNICÍPIO DO RECIFE A &#8220;SEMANA MUNICIPAL DE\r\nORIENTAÇÃO, CONSCIENTIZAÇÃO, PREVENÇÃO E\r\nCOMBATE À NOMOFOBIA&#8221;. PELA APROVAÇÃO.",
+      "id": "112076",
+      "isVeto": false,
+      "title": "Parecer nº 504/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Doduel Varela"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-05-30",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F449_parecer.pdf",
+          "filename": "449_parecer.pdf",
+          "size": "338.8 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 100/2022"
+    }
+  ],
+  "date": "2021-04-19",
+  "description": "INSTITUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE A “SEMANA MUNICIPAL DE ORIENTAÇÃO, CONSCIENTIZAÇÃO, PREVENÇÃO E COMBATE À NOMOFOBIA”.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105576_texto_integral.pdf",
+      "filename": "105576_texto_integral.pdf",
+      "size": "390.1 KB"
+    }
+  ],
+  "id": "105576",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-11-09 13:21:03",
+      "deadline": null,
+      "description": "<p>PROJETO VOTADO EM DUPLICIDADE. OF&Iacute;CIO DEVOLVIDO PELA PREFEITURA.</p>\r\n<p>VETO TOTAL DA PROPOSI&Ccedil;&Atilde;O SEGUNDO OF&Iacute;CIO N&ordm; 65/2021-GP-SEGOV PUBLICADO NO DI&Aacute;RIO OFICIAL N&ordm; 125 DE 14/09/2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F251965_tram.pdf",
+          "filename": "251965_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Veto total da proposição"
+    },
+    {
+      "date": "2022-06-06 00:00:00",
+      "deadline": "2022-06-27",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 351/2022-CMR, RECEBIDO EM 06/06/2022 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 27/06/2022.</p>\r\n<p>Protocolado na Prefeitura Municipal sob n&ordm; em</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F229232_tram.pdf",
+          "filename": "229232_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-05-31 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER PELA APROVA&Ccedil;&Atilde;O N&ordm; 100/2022 DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O EM DISCUSS&Atilde;O &Uacute;NICA NA REUNI&Atilde;O ORDIN&Aacute;RIA DIA 31/05/2022.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F227350_tram.pdf",
+          "filename": "227350_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2022-05-30 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 30/05/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F226327_tram.pdf",
+          "filename": "226327_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-05-24 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 24/05/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F224826_tram.pdf",
+          "filename": "224826_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-03-15 00:00:00",
+      "deadline": "2022-03-29",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA REALIZADA EM 15/03/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 29/03/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F207762_tram.pdf",
+          "filename": "207762_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-09-14 00:00:00",
+      "deadline": null,
+      "description": "VETO TOTAL DA PROPOSIÇÃO SEGUNDO OFÍCIO Nº 65/2021-GP-SEGOV PUBLICADO NO DIÁRIO OFICIAL Nº 125 DE 14/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Veto total da proposição"
+    },
+    {
+      "date": "2021-08-24 00:00:00",
+      "deadline": null,
+      "description": "REDAÇÃO FINAL ENCAMINHADA PELO OFÍCIO Nº 1679/2021-CMR, RECEBIDO EM 24/08/2021 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS ÚTEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO, DE 25/08 ATÉ 16/09/2021.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-08-24 00:00:00",
+      "deadline": null,
+      "description": "APROVADO O PARECER Nº 532/2021 DA COMISSÃO DE REDAÇÃO EM DISCUSSÃO ÚNICA NO PROLONGAMENTO DA REUNIÃO ORDINÁRIA REMOTA DO DIA 24/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-08-24 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA DO DIA 24/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-23 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA DO DIA 23/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 504/21-CLJ PELA APROVAÇÃO. AGUARDANDO CECTE.",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-19 00:00:00",
+      "deadline": "2021-05-04",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 1/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES APÓS CUMPRIDO PRAZO PARA RECEBIMENTO DE EMENDAS DE 20/04 À 04/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Urgência",
+  "processingRegime_id": "2",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105576",
+  "signedProposition": {
+    "checksum": "P2939920141/15838",
+    "cod_proposicao": 15838,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F15838_signed.pdf",
+    "filename": "15838_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 112/2021",
+  "voteResult": []
+}

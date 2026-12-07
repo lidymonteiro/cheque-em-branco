@@ -1,0 +1,150 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107206",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109558",
+      "@type": "Materia",
+      "description": "PARECER DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA AO PRES Nº20/2021 OPINANDO PELA APROVAÇÃO.",
+      "id": "109558",
+      "isVeto": false,
+      "title": "Parecer nº 333/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113412",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE DESENVOLVIMENTO ECONÔMICO\r\nSOBRE PROJETO DE RESOLUÇÃO Nº 20/2021, QUE &#8220;DISPÕE\r\nSOBRE A CRIAÇÃO, NO ÂMBITO DA CÂMARA MUNICIPAL DO\r\nRECIFE, DA &#8220;FRENTE PARLAMENTAR DE INOVAÇÃO\r\nTECNOLÓGICA, TECNOLOGIA DA INFORMAÇÃO E DAS\r\nECONOMIAS CRIATIVA, COMPARTILHADA E COLABORATIVA&#8221;.\r\nPELA APROVAÇÃO.",
+      "id": "113412",
+      "isVeto": false,
+      "title": "Parecer nº 603/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Zé Neto"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-14",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 1018,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1018",
+      "num_norma": 2748,
+      "sgl_norma": "RS",
+      "title": "RS 2748/2021"
+    }
+  ],
+  "description": "DISPÕE SOBRE A CRIAÇÃO, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, DA &amp;#8220;FRENTE PARLAMENTAR DE INOVAÇÃO TECNOLÓGICA, TECNOLOGIA DA INFORMAÇÃO E DAS ECONOMIAS CRIATIVA, COMPARTILHADA E COLABORATIVA&amp;#8221;.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F107206_texto_integral.pdf",
+      "filename": "107206_texto_integral.pdf",
+      "size": "142.7 KB"
+    }
+  ],
+  "id": "107206",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-09-30 00:00:00",
+      "deadline": null,
+      "description": "<p>RESOLU&Ccedil;&Atilde;O N&ordm; 2748 PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 135, DE 30/09/2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F162559_tram.pdf",
+          "filename": "162559_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-09-27 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA DO DIA 27/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 333/21-CLJ E Nº 603/21-CDE, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 333/21-CLJ E Nº 603¹21-CDE, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 333/21-CLJ E Nº 603¹21-CDE, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº333/21-CLJ OPINANDO PELA APROVAÇÃO E AGUARDANDO PARECER DA CDE.",
+      "destinationUnit": "",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2021-05-17 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 17/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 18 À 31/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107206",
+  "substitute": [],
+  "title": "Projeto de Resolução nº 20/2021",
+  "voteResult": []
+}

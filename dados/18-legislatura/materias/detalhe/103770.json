@@ -1,0 +1,113 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/103770",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104197",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE PDL 05/2021, QUE CONCEDE A MEDALHA DE MÉRITO OLEGÁRIA MARIANO À SRA. VERA REGINA PAULA BARONI; PELA APROVAÇÃO ATRAVÉS DO SISTEMA DE DELIBERAÇÃO REMOTA - MEMO Nº 06/2021-CLJ.",
+      "id": "104197",
+      "isVeto": false,
+      "title": "Parecer nº 15/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107182",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES SOBRE O PROJETO DE DECRETO LEGISLATIVO Nº 005/2021, QUE &#8220;CONCEDE A MEDALHA DE MÉRITO OLEGÁRIA MARIANO À SRA. VERA REGINA PAULA BARONI&#8221;. PELA APROVAÇÃO.",
+      "id": "107182",
+      "isVeto": false,
+      "title": "Parecer nº 154/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Liana Cirne"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-02-23",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 572,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=572",
+      "num_norma": 979,
+      "sgl_norma": "DL",
+      "title": "DL 979/2021"
+    }
+  ],
+  "description": "CONCEDE A MEDALHA DE MÉRITO OLEGÁRIO MARIANO À SRA. VERA REGINA PAULA BARONI.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F103770_texto_integral.pdf",
+      "filename": "103770_texto_integral.pdf",
+      "size": "412.5 KB"
+    }
+  ],
+  "id": "103770",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-06-01 00:00:00",
+      "deadline": null,
+      "description": "DECRETO LEGISLATIVO Nº 979, PROMULGADO EM 17/05/2021 E PUBLICADO NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 74, DE 27/05/2021. ",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-05-14 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 15/21-CLJ E 154/21-CECTE, AMBOS OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-03-08 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 15/21-CLJ OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO CECTE.",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-23 00:00:00",
+      "deadline": "2021-03-09",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 23/02/2021. ENVIADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 24/02 À 09/03/2021. VER COMISSÕES NO DESPACHO INICIAL. ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=103770",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 5/2021",
+  "voteResult": []
+}

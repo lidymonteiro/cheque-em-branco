@@ -1,0 +1,341 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/157649",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": true,
+      "authorship": "Consultoria Legislativa",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 157649,
+      "date": "2024-12-17 08:52:35",
+      "description": "Ficha de Revisão das Proposições",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "31926",
+      "ind_publico": 0,
+      "lgpdNotice": "(protegido pela LGPD)",
+      "odtDownload": null,
+      "protegidoLgpd": true,
+      "title": "Ficha de admissibilidade"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/174003",
+      "@type": "Materia",
+      "description": "Veto Parcial ao PLO 216/2024 , que Dispõe sobre a proibição do uso e do porte de armas de gel no âmbito das instituições de ensino públicas e privadas do município do Recife e dá outras providências.\r\n",
+      "id": "174003",
+      "isVeto": true,
+      "title": "Veto nº 4/2026"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Liana Cirne"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2025-03-28",
+      "description": "Relatoria de Gilberto Alves",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F3108_parecer.pdf",
+          "filename": "3108_parecer.pdf",
+          "size": "351.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 21/2025"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/31",
+          "@type": "Comissão",
+          "description": "CECTE",
+          "title": "Comissão de Educação, Cultura, Turismo e Esportes",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=31"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2025-04-24",
+      "description": "Relatoria de Professora Ana Lúcia",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F3163_parecer.pdf",
+          "filename": "3163_parecer.pdf",
+          "size": "378.3 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela aprovação  com emenda",
+      "title": "Parecer CECTE nº 24/2025"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2025-12-29",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F4154_parecer.pdf",
+          "filename": "4154_parecer.pdf",
+          "size": "407.5 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela aprovação  com emenda",
+      "title": "Parecer CR nº 138/2025"
+    }
+  ],
+  "date": "2024-12-17",
+  "derivedNorm": [
+    {
+      "ano_norma": 2026,
+      "cod_norma": 2087,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=2087",
+      "num_norma": 19488,
+      "sgl_norma": "LEI",
+      "title": "LEI 19488/2026"
+    }
+  ],
+  "description": "Dispõe sobre a proibição do uso e do porte de armas de gel no âmbito das instituições de ensino públicas e privadas do município do Recife e dá outras providências.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F157649_texto_integral.pdf",
+      "filename": "157649_texto_integral.pdf",
+      "size": "86.3 KB"
+    }
+  ],
+  "id": "157649",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-22 09:22:56",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.488/2026, SANCIONADA PARCIALMENTE EM 14/01/2026, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 008, DE 22/01/2026. COM OF&Iacute;CIO N&ordm; 04/2026 - GP/SEAPS.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507537_tram.pdf",
+          "filename": "507537_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado parcialmente"
+    },
+    {
+      "date": "2025-12-22 08:49:43",
+      "deadline": "2026-01-19",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 525/2025-CMR, RECEBIDO EM 18/12/2025 PELO EXECUTIVO MUNICIPAL. PRAZO PARA DELIBERAR E PUBLICAR A LEI AT&Eacute; 19/01/2026.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F505607_tram.pdf",
+          "filename": "505607_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2025-12-16 15:27:20",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER DE REDA&Ccedil;&Atilde;O N&ordm; 138/2025, NO PROLONGAMENTO DA ORDEM DO DIA DA REUNI&Atilde;O PLEN&Aacute;RIA DO DIA 16/12/2025.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F497899_tram.pdf",
+          "filename": "497899_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2025-12-16 14:52:15",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O, EM REUNI&Atilde;O PLEN&Aacute;RIA DO DIA 16/12/2025.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F497883_tram.pdf",
+          "filename": "497883_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2025-12-15 15:19:30",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O, EM REUNI&Atilde;O PLEN&Aacute;RIA DO DIA 15/12/2025.&nbsp;</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F496328_tram.pdf",
+          "filename": "496328_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2025-04-24 13:43:02",
+      "deadline": null,
+      "description": "<p>RECEBIDOS PARECERES, CLJ N&ordm; 21/2025, PELA APROVA&Ccedil;&Atilde;O E CECTE N&ordm; 24/2025, PELA APROVA&Ccedil;&Atilde;O COM EMENDA DA RELATORIA.<br />AGUARDANDO CSC.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F440102_tram.pdf",
+          "filename": "440102_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2025-04-24 13:41:32",
+      "deadline": null,
+      "description": "<p>Parecer CECTE 24/2025 incorporado em 24/04/2025 as 13:41</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F440101_tram.pdf",
+          "filename": "440101_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2025-03-28 11:24:06",
+      "deadline": null,
+      "description": "<p>PARECER RECEBIDO CLJ N&ordm; 21/2025. PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CECTE E CSC.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F418231_tram.pdf",
+          "filename": "418231_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2024-12-19 10:47:23",
+      "deadline": "2025-02-26",
+      "description": "<p>LIDO NO EXPEDIENTE DO DIA 17/12/2024 EM REUNI&Atilde;O PLEN&Aacute;RIA.DE ACORDO COM O ARTIGO 241 DO REGIMENTO INTERNO, O PRAZO DE EMENDAS SER&Aacute; DE 13/02/2025 A 26/02/2025 (PRAZO FINAL: 26/02/2025).</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F395496_tram.pdf",
+          "filename": "395496_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando emendas"
+    },
+    {
+      "date": "2024-12-17 08:51:55",
+      "deadline": null,
+      "description": "<p>Proposição eletrônica enviada em 16/12/2024 16:36:49. Matéria incorporada em 17/12/2024 08:51:55 sob protocolo nº 34708/2024</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F394115_tram.pdf",
+          "filename": "394115_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "34708/2024",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=157649",
+  "signedProposition": {
+    "checksum": "P1084756687/57120",
+    "cod_proposicao": 57120,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F57120_signed.pdf",
+    "filename": "57120_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 216/2024",
+  "voteResult": []
+}

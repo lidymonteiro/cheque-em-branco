@@ -1,0 +1,128 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104362",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/105792",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) N.º 61/2021, QUE INSTITUI NO MUNICÍPIO DO RECIFE O &#8220;PROJETO SABER DIREITO\"; PELA REJEIÇÃO. ",
+      "id": "105792",
+      "isVeto": false,
+      "title": "Parecer nº 93/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/106424",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 61/2021, QUE INSTITUI NO MUNICÍPIO DO RECIFE O &#8220;PROJETO SABER DIREITO\"; PELA APROVAÇÃO.",
+      "id": "106424",
+      "isVeto": false,
+      "title": "Parecer nº 127/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107189",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES SOBRE O PLO Nº 61/2021 PELA APROVAÇÃO.",
+      "id": "107189",
+      "isVeto": false,
+      "title": "Parecer nº 160/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-11",
+  "description": "INSTITUI NO MUNICÍPIO DO RECIFE O &amp;#8220;PROJETO SABER DIREITO\".",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104362_texto_integral.pdf",
+      "filename": "104362_texto_integral.pdf",
+      "size": "323.8 KB"
+    }
+  ],
+  "id": "104362",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:24:50",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507088_tram.pdf",
+          "filename": "507088_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-05-14 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 93/21-CLJ OPINANDO PELA REJEIÇÃO E NºS 127/21-CFO E 160/21-CECTE, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-05-03 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 93/21-CLJ OPINANDO PELA REJEIÇÃO E Nº 127/21-CFO OPINANDO PELA APROVAÇÃO. AGUARDANDO EDUCAÇÃO CULTURA TURISMO E ESPORTES.",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-20 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 93/21-CLJ OPINANDO PELA REJEIÇÃO. AGUARDANDO FINANÇAS E ORÇAMENTO E EDUCAÇÃO CULTURA TURISMO E ESPORTES.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-15 00:00:00",
+      "deadline": "2021-03-29",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 15/03/2021. ENVIADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 16 À 29/03/2021. VER COMISSÕES NO DESPACHO INICIAL.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104362",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 61/2021",
+  "voteResult": []
+}

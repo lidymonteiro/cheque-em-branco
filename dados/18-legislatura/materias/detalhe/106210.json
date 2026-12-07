@@ -1,0 +1,193 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/106210",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "PREFEITO DO RECIFE",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 106210,
+      "date": "2021-08-31 00:00:00",
+      "description": "Veto ao Projeto de Lei do Executivo",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [],
+      "id": "11795",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "Veto Parcial do Executivo"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108974",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO,\r\nCULTURA, TURISMO E\r\nESPORTES, SOBRE O PROJETO DE LEI\r\nORDINÁRIA Nº 138/2021 QUE INSTITUI, NO\r\nCALENDÁRIO OFICIAL DE EVENTOS DO\r\nMUNICÍPIO DO RECIFE, A CAMPANHA\r\n&#8220;CUIDA BEM DE MIM&#8221;, DESTINADA A\r\nCOMBATER A VIOLÊNCIA E OS MAUS-TRATOS\r\nCONTRA CRIANÇAS E ADOLESCENTES. PELA\r\nAPROVAÇÃO.",
+      "id": "108974",
+      "isVeto": false,
+      "title": "Parecer nº 296/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109069",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA\r\nSOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 138/2021,\r\nQUE INSTITUI NO CALENDÁRIO OFICIAL DE EVENTOS DO\r\nMUNICÍPIO DO RECIFE, A CAMPANHA &#8220;CUIDA BEM DE\r\nMIM&#8221;, COM O INTUITO DE COMBATER A VIOLÊNCIA E OS\r\nMAUS-TRATOS PRATICADOS CONTRA CRIANÇAS E\r\nADOLESCENTES; PELA APROVAÇÃO",
+      "id": "109069",
+      "isVeto": false,
+      "title": "Parecer nº 319/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-29",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 1055,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1055",
+      "num_norma": 18822,
+      "sgl_norma": "LEI",
+      "title": "LEI 18822/2021"
+    }
+  ],
+  "description": "INSTITUI, NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE, A CAMPANHA “CUIDA BEM  DE MIM”, DESTINADA A COMBATER A VIOLÊNCIA E OS MAUS-TRATOS CONTRA CRIANÇAS E ADOLESCENTES.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F106210_texto_integral.pdf",
+      "filename": "106210_texto_integral.pdf",
+      "size": "764.1 KB"
+    }
+  ],
+  "id": "106210",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-06-21 11:06:03",
+      "deadline": null,
+      "description": "<p>ACEITO O VETO PARCIAL NA REUNI&Atilde;O ORDIN&Aacute;RIA DO DIA 20/06/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F295698_tram.pdf",
+          "filename": "295698_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Aceito veto parcial do Prefeito"
+    },
+    {
+      "date": "2021-08-31 00:00:00",
+      "deadline": null,
+      "description": "OFÍCIO Nº 57/2021-SEGOV ENCAMINHANDO VETO PARCIAL DO EXECUTIVO APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA DO DIA 31/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Veto parcial da proposição"
+    },
+    {
+      "date": "2021-08-30 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.822/2021, SANCIONADA PARCIALMENTE EM 27/08/2021, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 119, DE 28/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Veto parcial da proposição"
+    },
+    {
+      "date": "2021-08-30 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO REDAÇÃO FINAL DO PRESENTE PROJETO PELO OÍCIO Nº 1547/2021-CMR EM 10/08/2021 AO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO DE 11/08 ATÉ 31/08/2021.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-08-03 00:00:00",
+      "deadline": null,
+      "description": "APROVADO O PARECER Nº 416/2021, DA COMISSÃO DE REDAÇÃO, NO PROLONGAMENTO DA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-08-03 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-02 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-06-17 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 296/21-CECTE E N° 319/21 AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-03 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 03/05/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 04 À 18/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)  ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=106210",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 138/2021",
+  "voteResult": []
+}

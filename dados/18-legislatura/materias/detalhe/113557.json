@@ -1,0 +1,117 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/113557",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116469",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO,\r\nCULTURA, TURISMO E ESPORTES sobre\r\no Projeto de Decreto Legislativo nº\r\n22/2021, que “Concede o título de cidadã\r\ndo Recife à Excelentíssima\r\nDesembargadora do Tribunal de Justiça de\r\nPernambuco, Dra. Daisy Maria de Andrade\r\nCosta Pereira”. Pela Aprovação.",
+      "id": "116469",
+      "isVeto": false,
+      "title": "Parecer nº 793/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116472",
+      "@type": "Materia",
+      "description": "Da Comissão e Legislação e Justiça sobre o PDL 22/2021, que CONCEDE O TÍTULO DE CIDADÃ DO RECIFE À EXCELENTÍSSIMA DESEMBARGADORA DO TRIBUNAL DE JUSTIÇA DE PERNAMBUCO, DRA. DAISY MARIA DE ANDRADE COSTA PEREIRA; pela APROVAÇÃO.",
+      "id": "116472",
+      "isVeto": false,
+      "title": "Parecer nº 796/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-09-17",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 605,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=605",
+      "num_norma": 1000,
+      "sgl_norma": "DL",
+      "title": "DL 1000/2021"
+    }
+  ],
+  "description": "CONCEDE O TÍTULO DE CIDADÃ DO RECIFE À EXCELENTÍSSIMA DESEMBARGADORA DO TRIBUNAL DE JUSTIÇA DE PERNAMBUCO, DRA. DAISY MARIA DE ANDRADE COSTA PEREIRA. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F113557_texto_integral.pdf",
+      "filename": "113557_texto_integral.pdf",
+      "size": "717.5 KB"
+    }
+  ],
+  "id": "113557",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>DECRETO LEGISLATIVO N&ordm; 1.000/2021, SANCIONADO EM 22/11/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 160, DE 27/11/2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176912_tram.pdf",
+          "filename": "176912_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-11-23 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA O PARECER N&ordm; 796/2021 DA CLJ E N&ordm;793/2021 DE ECTE, OPINANDO PELA APROVA&Ccedil;&Atilde;O DO PROJETO DE DECRETO 22/2021.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F175006_tram.pdf",
+          "filename": "175006_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2021-09-20 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 20/09/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 (DEZ) DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 21/09/2021 ATÉ 04/10/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=113557",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 22/2021",
+  "voteResult": []
+}

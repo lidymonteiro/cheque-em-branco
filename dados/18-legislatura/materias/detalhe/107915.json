@@ -1,0 +1,208 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107915",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112100",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) Nº 193/2021 &#8220;ESTABELECE A DISTRIBUIÇÃO DO\r\n&#8220;BOTÃO DO PÂNICO&#8221;, DISPOSITIVO DE SEGURANÇA\r\nUTILIZADO PARA EMITIR O CHAMADO DE MULHERES\r\nVÍTIMAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR NO\r\nMUNICÍPIO DO RECIFE.&#8221;. PELA REJEIÇÃO.",
+      "id": "112100",
+      "isVeto": false,
+      "title": "Parecer nº 506/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116268",
+      "@type": "Materia",
+      "description": "Parecer do Projeto de Lei Nº 193/2021 de autoria da Vereadora Michele Collins PELA APROVAÇÃO",
+      "id": "116268",
+      "isVeto": false,
+      "title": "Parecer nº 789/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/43",
+          "@type": "Comissão",
+          "description": "CS",
+          "title": "Comissão de Saúde",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=43"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-03-24",
+      "description": "Relatoria de Tadeu Calheiros",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F165_parecer.pdf",
+          "filename": "165_parecer.pdf",
+          "size": "501.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CS nº 11/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/47",
+          "@type": "Comissão",
+          "description": "CSC",
+          "title": "Comissão de Segurança Cidadã",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=47"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-08-31",
+      "description": "Relatoria de Almir Fernando",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1626_parecer.pdf",
+          "filename": "1626_parecer.pdf",
+          "size": "980.2 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CSC nº 2/2023"
+    }
+  ],
+  "date": "2021-05-31",
+  "description": "ESTABELECE A DISTRIBUIÇÃO DO &amp;#8220;BOTÃO DO PÂNICO&amp;#8221;, DISPOSITIVO DE SEGURANÇA UTILIZADO PARA EMITIR O CHAMADO DE MULHERES VÍTIMAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR NO MUNICÍPIO DO RECIFE. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F107915_texto_integral.pdf",
+      "filename": "107915_texto_integral.pdf",
+      "size": "876.3 KB"
+    }
+  ],
+  "id": "107915",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-06 07:43:28",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506424_tram.pdf",
+          "filename": "506424_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2023-08-31 10:08:52",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 506/21-CLJ PELA REJEI&Ccedil;&Atilde;O E PARECERES N&ordm; 789/21-CDDM, N&ordm; 11/22-SA&Uacute;DE E N&ordm; 02/2023-CSC TODOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F307807_tram.pdf",
+          "filename": "307807_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2022-03-24 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 506/21-CLJ PELA REJEI&Ccedil;&Atilde;O E PARECERES N&ordm; 789/21-CDDM E N&ordm; 11/22-SA&Uacute;DE, AMBOS PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CSC.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F210213_tram.pdf",
+          "filename": "210213_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 506/21-CLJ PELA REJEI&Ccedil;&Atilde;O,</p>\r\n<p>E PARECER N&ordm; 789/21-CDDM.</p>\r\n<p>AGUARDANDO SA&Uacute;DE.</p>",
+      "destinationUnit": "Comissão de Saúde",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176721_tram.pdf",
+          "filename": "176721_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 506/21-CLJ PELA REJEIÇÃO.\r\nAGUARDANDO SAÚDE E CDDM.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-31 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 31/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 01/06/2021 À 15/06/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107915",
+  "signedProposition": {
+    "checksum": "P2753141254/11515",
+    "cod_proposicao": 11515,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F11515_signed.pdf",
+    "filename": "11515_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 193/2021",
+  "voteResult": []
+}

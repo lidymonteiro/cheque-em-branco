@@ -1,0 +1,110 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/106288",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108362",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI DO ORDINÁRIA (PLO) Nº 139/2021, QUE INSTITUI O PROGRAMA DE QUALIFICAÇÃO DO MICROEMPREENDEDOR INDIVIDUAL, DENOMINADO &#8220;EMPREENDE RECIFE&#8221;; PELA REJEIÇÃO.",
+      "id": "108362",
+      "isVeto": false,
+      "title": "Parecer nº 258/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111424",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) Nº 139/2021 &#8220;INSTITUI O PROGRAMA DE\r\nQUALIFICAÇÃO DO MICROEMPREENDEDOR INDIVIDUAL,\r\nDENOMINADO &#8220;EMPREENDE RECIFE&#8221;. PELA\r\nREJEIÇÃO.",
+      "id": "111424",
+      "isVeto": false,
+      "title": "Parecer nº 462/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-30",
+  "description": "INSTITUI O PROGRAMA DE QUALIFICAÇÃO DO MICROEMPREENDEDOR INDIVIDUAL, DENOMINADO &amp;#8220;EMPREENDE RECIFE&amp;#8221;.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F106288_texto_integral.pdf",
+      "filename": "106288_texto_integral.pdf",
+      "size": "681.1 KB"
+    }
+  ],
+  "id": "106288",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:06:19",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507048_tram.pdf",
+          "filename": "507048_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-08-12 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 258/21-CFO E Nº 462/21-CLJ, AMBOS OPINANDO PELA REJEIÇÃO. AGUARDANDO COMISSÃO DE DESENVOLVIMENTO ECONOMICO.",
+      "destinationUnit": "Comissão de Desenvolvimento Econômico",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-07 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 258/21-CFO OPINANDO PELA REJEIÇÃO. AGUARDANDO COMISSÃO DE LEGISLAÇÃO E JUSTIÇA E DESENVOLVIMENTO ECONOMICO.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-03 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 03/05/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 04 À 18/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)  ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=106288",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 139/2021",
+  "voteResult": []
+}

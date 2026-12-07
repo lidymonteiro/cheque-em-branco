@@ -1,0 +1,161 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/103683",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104360",
+      "@type": "Materia",
+      "description": "PARECER DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI DO EXECUTIVO (PLE) Nº 3/2021, QUE &#8220;ALTERA OS ARTS. 1º, 4º E 11, DA LEI MUNICIPAL Nº 18.276, DE 2 DEDEZEMBRO DE 2016.&#8221;; PELA APROVAÇÃO.\r\n",
+      "id": "104360",
+      "isVeto": false,
+      "title": "Parecer nº 26/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104410",
+      "@type": "Materia",
+      "description": "PARECER Nº 32/2021, DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA, OPINANDO PELA APROVAÇÃO DO PROJETO DE LEI Nº 03/2021, DE AUTORIA DO CHEFE DO PODER EXECUTIVO.",
+      "id": "104410",
+      "isVeto": false,
+      "title": "Parecer nº 32/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112419",
+      "@type": "Materia",
+      "description": "PARECER FINAL DA COMISSÃO DE REDAÇÃO OPINANDO PELA APROVAÇÃO DO PLE 03/2021",
+      "id": "112419",
+      "isVeto": false,
+      "title": "Parecer nº 33/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-02-22",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 289,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=289",
+      "num_norma": 18787,
+      "sgl_norma": "LEI",
+      "title": "LEI 18787/2021"
+    }
+  ],
+  "description": "ALTERA OS ARTS. 1º,  4º E 11, DA LEI MUNICIPAL Nº 18.276, DE 2 DEDEZEMBRO DE 2016.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F103683_texto_integral.pdf",
+      "filename": "103683_texto_integral.pdf",
+      "size": "330.3 KB"
+    }
+  ],
+  "id": "103683",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-03-18 00:00:00",
+      "deadline": "2021-03-18",
+      "description": "LEI Nº 18.787, SANCIONADA EM 17/03/2020, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 39, DE 18/03/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2021-03-15 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO AO EXECUTIVO MUNICIPAL PELO OFÍCIO Nº420, DE 15/03/2021 PARA SANCIONAR E PUBLICAR A LEI.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-03-15 00:00:00",
+      "deadline": null,
+      "description": "ENVIADO A COMISSÃO DE REDAÇÃO PARA ELABORAÇÃO DA REDAÇÃO FINAL E PROVIDENCIAR OFÍCIO ENCAMINHANDO AO EXECUTIVO MUNICIPAL.",
+      "destinationUnit": "Comissão de Redação",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2021-03-15 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NO PROLONGAMENTO DA ORDEM DO DIA DA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 15/03/2021, PARECER FINAL Nº 33/2021 DA COMISSÃO DE REDAÇÃO OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. ",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-03-15 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO - MAIORIA ABSOLUTA - EM REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 15/03/2021. EMITIDO PARECER FINAL Nº 33/2021 DA COMISSÃO DE REDAÇÃO.",
+      "destinationUnit": "Comissão de Redação",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Reunião Extraordinária"
+    },
+    {
+      "date": "2021-03-15 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO - MAIORIA ABSOLUTA-  EM REUNIÃO ORDINÁRIA REMOTA O IA 15/03/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-03-11 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 26/21 DA COMISSÃO DE FINANÇAS E ORÇAMENTO OPINANDO PELA APROVAÇÃO.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-23 00:00:00",
+      "deadline": "2021-03-09",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 23/02/2021. ENCAMINHADO ÀS COMISSÕES DE LEGISLAÇÃO E JUSTIÇA; E, DE FINANÇAS E ORÇAMENTO PARA ANÁLISE E EMISSÃO DOS PARECERES.PRAZO PARA RECEBIMENTO DE EMENDAS DE 24/02 À 09/03/2021.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=103683",
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 3/2021",
+  "voteResult": []
+}

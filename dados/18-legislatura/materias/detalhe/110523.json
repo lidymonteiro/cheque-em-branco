@@ -1,0 +1,113 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/110523",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113432",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE\r\nDECRETO LEGISLATIVO (PDL) N.º 17/2021, QUE\r\nCONCEDE A MEDALHA DE MÉRITO JOSÉ MARIANO AO\r\nDR. CRISTIANO HECKSHER. PELA APROVAÇÃO.",
+      "id": "113432",
+      "isVeto": false,
+      "title": "Parecer nº 607/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113435",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA,\r\nSOBRE O PROJETO DE DECRETO LEGISLATIVO (PDL) N.º\r\n17/2021, QUE DISPÕE SOBRE A CONCESSÃO DA\r\nMEDALHA DE MÉRITO JOSÉ MARIANO AO DR. CRISTIANO\r\nHECKSHER. PELA APROVAÇÃO.",
+      "id": "113435",
+      "isVeto": false,
+      "title": "Parecer nº 610/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Tadeu Calheiros"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-07-28",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 600,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=600",
+      "num_norma": 993,
+      "sgl_norma": "DL",
+      "title": "DL 993/2021"
+    }
+  ],
+  "description": "CONCEDE A MEDALHA DE MÉRITO JOSÉ \r\nMARIANO AO DR. CRISTIANO HECKSHER. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F110523_texto_integral.pdf",
+      "filename": "110523_texto_integral.pdf",
+      "size": "244.3 KB"
+    }
+  ],
+  "id": "110523",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-09-23 00:00:00",
+      "deadline": null,
+      "description": "DECRETO LEGISLATIVO Nº 993/2021, SANCIONADO EM 16/09/2021, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 131, DE 23/09/2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-09-20 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA (3/5) NA ORDEM DO DIA DA REUNIÃO REMOTA DO DIA 20/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 607/21-CECTE E Nº 610/21-CLJ, AMBOS PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-08-02 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=110523",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 17/2021",
+  "voteResult": []
+}

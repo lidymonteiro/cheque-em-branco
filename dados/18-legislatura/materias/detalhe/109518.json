@@ -1,0 +1,246 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/109518",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Ivan Moraes e Dani Portela",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 109518,
+      "date": "2021-08-09 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11786.pdf",
+          "filename": "11786.pdf",
+          "size": "261.7 KB"
+        }
+      ],
+      "id": "11786",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "EMENDA SUPRESSIVA. PL 244.2021"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113453",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) N.º 244/2021, INSTITUI O\r\nPROGRAMA \"TEMPO DE DESPERTAR\"; PELA\r\nREJEIÇÃO.",
+      "id": "113453",
+      "isVeto": false,
+      "title": "Parecer nº 616/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115772",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE SEGURANÇA CIDADÃ, sobre o Projeto\r\nde Lei Ordinária (PLO) n.º 244/2021, que Institui o\r\n“Programa Tempo de Despertar”. Pela APROVAÇÃO.",
+      "id": "115772",
+      "isVeto": false,
+      "title": "Parecer nº 746/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116892",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE SEGURANÇA CIDADÃ, sobre o Projeto\r\nde Lei Ordinária (PLO) n.º 244/2021, que Institui o\r\n“Programa Tempo de Despertar”. Pela APROVAÇÃO bem como da\r\nEmenda Supressiva de autoria dos Vereadores Ivan Moraes e Dani Portela.",
+      "id": "116892",
+      "isVeto": false,
+      "title": "Parecer nº 830/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/119455",
+      "@type": "Materia",
+      "description": "Da Comissão de Direitos Humanos e Cidadania opinando pela aprovação do PLO 244/2021 bem como da emenda supressiva apresentada.",
+      "id": "119455",
+      "isVeto": false,
+      "title": "Parecer nº 3/2022"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Doduel Varela"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/57",
+          "@type": "Comissão",
+          "description": "CDDM",
+          "title": "Comissão de Defesa dos Direitos da Mulher",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=57"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-02-23",
+      "description": "Relatoria de Cida Pedrosa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F41_parecer.pdf",
+          "filename": "41_parecer.pdf",
+          "size": "339.7 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CDDM nº 4/2022"
+    }
+  ],
+  "date": "2021-06-29",
+  "description": "INSTITUI O PROGRAMA \"TEMPO DE DESPERTAR\". ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F109518_texto_integral.pdf",
+      "filename": "109518_texto_integral.pdf",
+      "size": "667.1 KB"
+    }
+  ],
+  "id": "109518",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-06-20 17:05:00",
+      "deadline": null,
+      "description": "<p>RETIRADO PELO AUTOR ATRAV&Eacute;S DO MEMORANDO N&ordm; 106/2022 EM 20/06/2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F234371_tram.pdf",
+          "filename": "234371_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Retirado pelo autor / arquivado"
+    },
+    {
+      "date": "2022-02-23 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 616/21-CLJ PELA REJEI&Ccedil;&Atilde;O</p>\r\n<p>e PARECER N&ordm; 746/21-CSC PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>E PARECER N&ordm; 830/21-CSC, N&ordm; 03/22-CDHC&nbsp; E N&ordm; 04/22-CDDM, TODOS PELA APROVA&Ccedil;&Atilde;O DO PROJETO E DA EMENDA SUPRESSIVA.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F200701_tram.pdf",
+          "filename": "200701_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2022-02-10 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 616/21-CLJ PELA REJEI&Ccedil;&Atilde;O</p>\r\n<p>e PARECER N&ordm; 746/21-CSC PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>E PARECER N&ordm; 830/21-CSC PELA APROVA&Ccedil;&Atilde;O DO PROJETO E DAS EMENDAS SUPRESSIVAS.</p>\r\n<p>PARECER N&ordm; 03/22-CDHC PELA APROVA&Ccedil;&Atilde;O DO PROJETO E DAS EMENDAS SUPRESSIVAS.</p>\r\n<p>AGUARDANDO CDDM.</p>",
+      "destinationUnit": "Comissão de Defesa dos Direitos da Mulher",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F198166_tram.pdf",
+          "filename": "198166_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 616/21-CLJ PELA REJEI&Ccedil;&Atilde;O</p>\r\n<p>e PARECER N&ordm; 746/21-CSC PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>E PARECER N&ordm; 830/21-CDHC PELA APROVA&Ccedil;&Atilde;O DO PROJETO E DAS EMENDAS SUPRESSIVAS.</p>\r\n<p>&nbsp;</p>\r\n<p>AGUARDANDO CDDM.</p>",
+      "destinationUnit": "Comissão de Defesa dos Direitos da Mulher",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176758_tram.pdf",
+          "filename": "176758_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-11-05 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 616/21-CLJ PELA REJEI&Ccedil;&Atilde;O</p>\r\n<p>e PARECER N&ordm; 746/21-CSC PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CDDM E DIREITOS HUMANOS.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F169895_tram.pdf",
+          "filename": "169895_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 616/21-CLJ PELA REJEIÇÃO. AGUARDANDO CDDM, SEGURANÇA CIDADÃ E DIREITOS HUMANOS.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 30/06/2021 ATÉ 09/08/2021.\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=109518",
+  "signedProposition": {
+    "checksum": "P1398974129/9301",
+    "cod_proposicao": 9301,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F9301_signed.pdf",
+    "filename": "9301_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 244/2021",
+  "voteResult": []
+}

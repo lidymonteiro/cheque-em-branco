@@ -1,0 +1,100 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/102911",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104913",
+      "@type": "Materia",
+      "description": "COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 12/2021, CRIA O &#8220;PROGRAMA MUNICIPAL DE PREVENÇÃO AO SUICÍDIO E DE PROMOÇÃO DO DIREITO AO ACESSO À SAÚDE MENTAL ENTRE JOVENS E ADOLESCENTES&#8221;;PELA REJEIÇÃO.",
+      "id": "104913",
+      "isVeto": false,
+      "title": "Parecer nº 54/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/105066",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) N.º 12/2021, QUE\r\n&#8220;CRIA O &#8220;PROGRAMA MUNICIPAL DE PREVENÇÃO AO SUICÍDO E DE PROMOÇÃO DO DIREITO AO ACESSO À SAÙDE MENTAL ENTRE JOVENS E ADOLESCENTES E DÀ OUTRAS PROVIDÊNCIAIS.&#8221; PELA REJEIÇÃO.",
+      "id": "105066",
+      "isVeto": false,
+      "title": "Parecer nº 65/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fred Ferreira"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-01-29",
+  "description": "CRIA O &amp;#8220;PROGRAMA MUNICIPAL DE PREVENÇÃO AO SUICÍDIO E DE PROMOÇÃO DO DIREITO AO ACESSO À SAÚDE MENTAL ENTRE JOVENS E ADOLESCENTES&amp;#8221; E DÁ OUTRAS PROVIDÊNCIAS.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F102911_texto_integral.pdf",
+      "filename": "102911_texto_integral.pdf",
+      "size": "273.5 KB"
+    }
+  ],
+  "id": "102911",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:58:46",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507022_tram.pdf",
+          "filename": "507022_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-04-05 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES NºS 54/21-CLJ E 65/21-CFO, AMBOS OPINANDO PELA REJEIÇÃO. AGUARDANDO COMISSÃO DE SAÚDE.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-02 00:00:00",
+      "deadline": "2021-03-01",
+      "description": "APRESENTADO EM REUNIÃO REMOTA DO DIA 02/02/2021. ENCAMINHADO PARA ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES.(VIDE DESPACHO INICIAL) PRAZO PARA RECEBIMENTO DE EMENDAS DE 16/02 À 1/03/2021.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=102911",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 12/2021",
+  "voteResult": []
+}

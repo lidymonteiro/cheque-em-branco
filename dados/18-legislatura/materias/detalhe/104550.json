@@ -1,0 +1,292 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104550",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107195",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE ACESSIBILIDADE E MOBILIDADE URBANA SOBRE PROJETO DE LEI ORDINÁRIA (PLO) Nº 69/2021, COM A SEGUINTE EMENTA: &#8220;DISPÕE SOBRE A OBRIGATORIEDADE DE DIVULGAÇÃO DOS DADOS DOS MEDIDORES DE VELOCIDADE UTILIZADOS NA FISCALIZAÇÃO DE TRÂNSITO SOB ADMINISTRAÇÃO DO MUNICÍPIO DO RECIFE.&#8221; PELA APROVAÇÃO.\r\n",
+      "id": "107195",
+      "isVeto": false,
+      "title": "Parecer nº 165/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/114778",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA sobre o Projeto de Lei Ordinária\r\n(PLO) nº 69/2021 “Dispõe sobre a\r\nobrigatoriedade de divulgação dos dados dos\r\nmedidores de velocidade utilizados na\r\nfiscalização de trânsito sob administração do\r\nmunicípio do Recife.” pela Aprovação.",
+      "id": "114778",
+      "isVeto": false,
+      "title": "Parecer nº 673/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/128426",
+      "@type": "Materia",
+      "description": "Veto total ao PLO 69/2021 que \"Dispõe sobre a obrigatoriedade de divulgação dos dados dos medidores de velocidade utilizados na fiscalização de trânsito sob administração do município do Recife\".",
+      "id": "128426",
+      "isVeto": true,
+      "title": "Veto nº 22/2022"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fabiano Ferraz"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-05-10",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F364_parecer.pdf",
+          "filename": "364_parecer.pdf",
+          "size": "338.1 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 88/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/45",
+          "@type": "Comissão",
+          "description": "CAMU",
+          "title": "Comissão de Acessibilidade e Mobilidade Urbana",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=45"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2021-05-14",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F741_parecer.pdf",
+          "filename": "741_parecer.pdf",
+          "size": "1 MB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CAMU nº 914/2021"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/51",
+          "@type": "Comissão",
+          "description": "CLJ",
+          "title": "Comissão de Legislação e Justiça",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=51"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2021-10-14",
+      "description": "Relatoria de Felipe Francismar",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F742_parecer.pdf",
+          "filename": "742_parecer.pdf",
+          "size": "805.6 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CLJ nº 1/2021"
+    }
+  ],
+  "date": "2021-03-22",
+  "description": "DISPÕE SOBRE A OBRIGATORIEDADE DE DIVULGAÇÃO DOS DADOS DOS MEDIDORES DE VELOCIDADE UTILIZADOS NA FISCALIZAÇÃO DE TRÂNSITO SOB ADMINISTRAÇÃO DO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104550_texto_integral.pdf",
+      "filename": "104550_texto_integral.pdf",
+      "size": "484.7 KB"
+    }
+  ],
+  "id": "104550",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-06-21 10:27:54",
+      "deadline": null,
+      "description": "<p>ACEITO O VETO TOTAL NA REUNI&Atilde;O ORDIN&Aacute;RIA DO DIA 20/06/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F295673_tram.pdf",
+          "filename": "295673_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Aceito veto total do Prefeito"
+    },
+    {
+      "date": "2022-06-09 00:00:00",
+      "deadline": null,
+      "description": "<p>VETO TOTAL DA PROPOSI&Ccedil;&Atilde;O SEGUNDO OF&Iacute;CIO N&ordm; 044/2022-GP-SEGOV PUBLICADO NO DI&Aacute;RIO OFICIAL N&ordm; 77 DE 08/06/2022</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F230167_tram.pdf",
+          "filename": "230167_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Veto total da proposição"
+    },
+    {
+      "date": "2022-05-20 00:00:00",
+      "deadline": null,
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 319/2022-CMR, RECEBIDO EM 20/05/2022 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 01/06/2022</p><p>Protocolado na Prefeitura Municipal sob nº  em </p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F224094_tram.pdf",
+          "filename": "224094_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-05-16 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER N&ordm; 88/2022, DA COMISS&Atilde;O DE REDA&Ccedil;&Atilde;O na reuni&atilde;o plen&aacute;ria em 16/05/2022, OPINANDO PELA APROVA&Ccedil;&Atilde;O DO PROJETO DE LEI 69/2021.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F223038_tram.pdf",
+          "filename": "223038_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2022-05-09 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 09/05/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F220794_tram.pdf",
+          "filename": "220794_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-05-03 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA DO DIA 03/05/2022.&nbsp;</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F220299_tram.pdf",
+          "filename": "220299_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-10-21 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECERES N&ordm; 165/21-CAMU E N&ordm; 673/21-CLJ, AMBOS OPINANDO PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F163854_tram.pdf",
+          "filename": "163854_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-05-14 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 69/21-CECTE OPINANDO PELA APROVAÇÃO. AGUARDANDO LEGISLAÇÃO E JUSTIÇA.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-22 00:00:00",
+      "deadline": "2021-04-06",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 22/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 23/03 à 06/04/2021.(VER COMISSÕES NO DESPACHO INICIAL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104550",
+  "signedProposition": {
+    "checksum": "P3898575385/14168",
+    "cod_proposicao": 14168,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F14168_signed.pdf",
+    "filename": "14168_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 69/2021",
+  "voteResult": []
+}

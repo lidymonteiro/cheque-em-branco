@@ -1,0 +1,107 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/120271",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Comissão Executiva",
+      "firstAuthor": true,
+      "title": "Comissão Executiva"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2022-02-10",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 361,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=361",
+      "num_norma": 1011,
+      "sgl_norma": "DL",
+      "title": "DL 1011/2022"
+    }
+  ],
+  "description": "Regulamenta a aplicação, no âmbito da Câmara Municipal do Recife, da Lei Federal nº 12.527/11 e dá outras providências.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F120271_texto_integral.pdf",
+      "filename": "120271_texto_integral.pdf",
+      "size": "1.1 MB"
+    }
+  ],
+  "id": "120271",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-02-17 00:00:00",
+      "deadline": null,
+      "description": "<p>DECRETO LEGISLATIVO N&ordm; 1011/2022, PROMULGADO EM 15/02/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 23, DE 17/02/2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F203582_tram.pdf",
+          "filename": "203582_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "DAD - Protocolo Geral",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2022-02-15 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA DIA 15/02/2022.</p>",
+      "destinationUnit": "DAD - Protocolo Geral",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F199568_tram.pdf",
+          "filename": "199568_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Proposição aprovada"
+    },
+    {
+      "date": "2022-02-10 09:58:09",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 10/02/2022 às 09h58 - protocolo nº 961/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F198173_tram.pdf",
+          "filename": "198173_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "961/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=120271",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 2/2022",
+  "voteResult": []
+}

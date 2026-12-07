@@ -1,0 +1,188 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/109442",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Cida Pedrosa",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 109442,
+      "date": "2021-08-09 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11785.pdf",
+          "filename": "11785.pdf",
+          "size": "211.2 KB"
+        }
+      ],
+      "id": "11785",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "Emenda Modificativa ao PLO 235"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112767",
+      "@type": "Materia",
+      "description": "PARECER DA CECTE AO PLO Nº 235/2021 PELA APROVAÇÃO.",
+      "id": "112767",
+      "isVeto": false,
+      "title": "Parecer nº 564/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113091",
+      "@type": "Materia",
+      "description": "COMISSÃO DE DEFESA DOS DIREITOS DA MULHER SOBRE O PROJETO DE LEI Nº 235/2021 PELA APROVAÇÃO DO PROJETO E DA EMENDA MODIFICATIVA DE AUTORIA DA VEREADORA CIDA PEDROSA.",
+      "id": "113091",
+      "isVeto": false,
+      "title": "Parecer nº 584/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113792",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) Nº 235/2021 &#8220;INSTITUI A OBRIGATORIEDADE\r\nDE CONTRATAÇÃO PARITÁRIA DE GÊNERO PARA ARTISTAS\r\nINDIVIDUAIS NOS CICLOS FESTIVOS DO RECIFE.&#8221;\r\nPELA REJEIÇÃO.",
+      "id": "113792",
+      "isVeto": false,
+      "title": "Parecer nº 641/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Cida Pedrosa"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-06-28",
+  "description": "INSTITUI A OBRIGATORIEDADE DE CONTRATAÇÃO PARITÁRIA DEGÊNERO PARA ARTISTAS INDIVIDUAIS NOS CICLOS FESTIVOS DO RECIFE.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F109442_texto_integral.pdf",
+      "filename": "109442_texto_integral.pdf",
+      "size": "218.8 KB"
+    }
+  ],
+  "id": "109442",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 07:59:45",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506912_tram.pdf",
+          "filename": "506912_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-09-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 564/21-CECTE PELA APROVAÇÃO;\r\nNº 584/21-CDDM PELA APROVAÇÃO DO PROJETO E DA EMENDA MODIFICATIVA;\r\nE Nº 641/21-CLJ PELA REJEIÇÃO DO PROJETO E SUA EMENDA MODIFICATIVA. \r\nAGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 564/21-CECTE PELA APROVAÇÃO;\r\nNº 584/21-CDDM PELA APROVAÇÃO DO PROJETO E DA EMENDA MODIFICATIVA;\r\nE Nº 641/21-CLJ PELA REJEIÇÃO DO PROJETO E SUA EMENDA MODIFICATIVA. \r\nAGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-23 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 564/21-CECTE PELA APROVAÇÃO;\r\nNº 584/21-CDDM PELA APROVAÇÃO DO PROJETO E DA EMENDA MODIFICATIVA;\r\nE Nº 641/21-CLJ PELA REJEIÇÃO DO PROJETO E SUA EMENDA MODIFICATIVA. \r\nAGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-10 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 564/21-CECTE PELA APROVAÇÃO E Nº 584/21-CDDM PELA APROVAÇÃO DO PROJETO E DA EMENDA MODIFICATIVA. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-02 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 564/21-CECTE PELA APROVAÇÃO. AGUARDANDO CLJ E CDDM.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-09-02 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 564/21-CECTE PELA APROVAÇÃO. AGUARDANDO CLJ E CDDM.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 30/06/2021 ATÉ 09/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=109442",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 235/2021",
+  "voteResult": []
+}

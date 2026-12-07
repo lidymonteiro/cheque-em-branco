@@ -1,0 +1,100 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/112901",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115267",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE FINANÇAS E ORÇAMENTO sobre o Projeto de Lei do Ordinária\r\n(PLO) nº 314/2021, que “Dispõe sobre a inserção de uma funcionalidade na página eletrônica da Prefeitura do Recife para que o cidadão possa enviar imagens informando sobre\r\nproblemas existentes no município.”; pela\r\nREJEIÇÃO.",
+      "id": "115267",
+      "isVeto": false,
+      "title": "Parecer nº 697/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115276",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA sobre o Projeto de Lei Ordinária\r\n(PLO) nº 314/2021, que dispõe sobre a inserção\r\nde uma funcionalidade na página eletrônica da\r\nPrefeitura do Recife para que o cidadão possa\r\nenviar imagens informando sobre problemas\r\nexistentes no município; pela REJEIÇÃO.",
+      "id": "115276",
+      "isVeto": false,
+      "title": "Parecer nº 706/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-09-08",
+  "description": "DISPÕE SOBRE A INSERÇÃO DE UMA FUNCIONALIDADE NA PÁGINA ELETRÔNICA DA PREFEITURA DO RECIFE PARA QUE O CIDADÃO POSSA ENVIAR IMAGENS INFORMANDO SOBRE PROBLEMAS EXISTENTES NO MUNICÍPIO.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F112901_texto_integral.pdf",
+      "filename": "112901_texto_integral.pdf",
+      "size": "834.4 KB"
+    }
+  ],
+  "id": "112901",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-12 10:33:06",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506829_tram.pdf",
+          "filename": "506829_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-10-25 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 697/21-CFO e 706/21-CLJ, ambos PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-13 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 13/09/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 14/09/2021 ATÉ 27/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=112901",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 314/2021",
+  "voteResult": []
+}

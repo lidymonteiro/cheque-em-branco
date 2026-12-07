@@ -1,0 +1,92 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/109987",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113419",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E\r\nORÇAMENTO SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) Nº 251/2021, QUE ASSEGURA A\r\nREABILITAÇÃO DE PESSOAS COM SEQUELAS\r\nDECORRENTES DA COVID-19, NO ÂMBITO DO\r\nSISTEMA MUNICIPAL DE SAÚDE DO RECIFE; PELA\r\nREJEIÇÃO.",
+      "id": "113419",
+      "isVeto": false,
+      "title": "Parecer nº 604/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Andreza Romero"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-07-02",
+  "description": "ASSEGURA A REABILITAÇÃO DE PESSOAS COM SEQUELAS DECORRENTES DA COVID-19 NO ÂMBITO DO SISTEMA MUNICIPAL DE SAÚDE DO RECIFE.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F109987_texto_integral.pdf",
+      "filename": "109987_texto_integral.pdf",
+      "size": "364.3 KB"
+    }
+  ],
+  "id": "109987",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 07:49:47",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506897_tram.pdf",
+          "filename": "506897_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 604/21-CFO PELA REJEIÇÃO. AGUARDANDO CLJ E SAÚDE.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-07-13 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO EM REUNIÃO PLENÁRIA REMOTA DO DIA 05/07/2021. ENCAMINHADO ÀS COMISSÕES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 02 A 13/08/21.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=109987",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 251/2021",
+  "voteResult": []
+}

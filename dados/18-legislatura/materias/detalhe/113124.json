@@ -1,0 +1,145 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/113124",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113436",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA\r\nSOBRE O PROJETO DE LEI DO EXECUTIVO (PLE) Nº\r\n29/2021, INSTITUI O PROGRAMA DE\r\nPARCELAMENTO INCENTIVADO (PPI), NO\r\nMUNICÍPIO DO RECIFE. PELA APROVAÇÃO.",
+      "id": "113436",
+      "isVeto": false,
+      "title": "Parecer nº 611/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-09-13",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 750,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=750",
+      "num_norma": 18836,
+      "sgl_norma": "LEI",
+      "title": "LEI 18836/2021"
+    }
+  ],
+  "description": "INSTITUI O PROGRAMA DE PARCELAMENTO INCENTIVADO (PPI), NO MUNICÍPIO DO RECIFE.",
+  "file": [],
+  "id": "113124",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-09-21 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.836/2021, SANCIONADA EM 20/09/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 130, DE 21/09/2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F161118_tram.pdf",
+          "filename": "161118_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado / arquivado"
+    },
+    {
+      "date": "2021-09-20 00:00:00",
+      "deadline": null,
+      "description": "REDAÇÃO FINAL ENCAMINHADA PELO OFÍCIO Nº 1982/2021-CMR, RECEBIDO EM 20/09/2021 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS ÚTEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO, DE 21/09 ATÉ 11/10/2021.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-09-20 00:00:00",
+      "deadline": null,
+      "description": "APROVADO O PARECER Nº 620/2021, DA COMISSÃO DE REDAÇÃO, EM DISCUSSÃO ÚNICA NA ORDEM DO DIA DA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 20/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia/Reunião Extraordinária (Discussão)"
+    },
+    {
+      "date": "2021-09-20 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA ORDEM DO DIA DA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 20/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia/Reunião Extraordinária (Discussão)"
+    },
+    {
+      "date": "2021-09-20 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA DO DIA 20/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 601/21-CFO E Nº 611/21-CLJ, AMBOS PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-09-14 00:00:00",
+      "deadline": null,
+      "description": "POR SOLICITAÇÃO DO LÍDER DO GOVERNO, SAMUEL SALAZAR, FOI DISPENSADO O PRAZO DE APRESENTAÇÃO DE EMENDAS NA REUNIÃO ORDINARIA REMOTA DO DIA 14/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2021-09-13 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 13/09/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 5 (CINCO) DIAS ÚTEIS (REGIME DE URGÊNCIA) CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 14/09/2021 ATÉ 20/09/2021. ",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Urgência",
+  "processingRegime_id": "2",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=113124",
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 29/2021",
+  "voteResult": []
+}

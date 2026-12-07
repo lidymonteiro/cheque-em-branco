@@ -1,0 +1,97 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105493",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109550",
+      "@type": "Materia",
+      "description": "PARECER DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA AO PLO Nº102/2021 OPINANDO PELA REJEIÇÃO.",
+      "id": "109550",
+      "isVeto": false,
+      "title": "Parecer nº 330/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Dani Portela"
+    },
+    {
+      "description": "Parlamentar",
+      "firstAuthor": false,
+      "title": "Ivan Moraes"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-15",
+  "description": "INCLUI PESSOAS GESTANTES OU PUÉRPERAS COMO GRUPO PRIORITÁRIO NA FASE 1 (UM)DO PLANO RECIFE VACINA, PROGRAMA EMERGENCIAL DE VACINAÇÃO PARA O COMBATE E A ERRADICAÇÃO DO VÍRUS DA COVID-19 NO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105493_texto_integral.pdf",
+      "filename": "105493_texto_integral.pdf",
+      "size": "1.1 MB"
+    }
+  ],
+  "id": "105493",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:29:50",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507103_tram.pdf",
+          "filename": "507103_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº330/21-CLJ OPINANDO PELA REJEIÇÃO E AGUARDANDO PARECER DA CS.",
+      "destinationUnit": "",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-19 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 19/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. DISPENSADO PRAZO DE EMENDAS.  (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105493",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 102/2021",
+  "voteResult": []
+}

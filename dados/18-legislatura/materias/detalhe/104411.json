@@ -1,0 +1,88 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104411",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112432",
+      "@type": "Materia",
+      "description": "PARECER FINAL DA COMISSÃO DE REDAÇÃO OPINANDO PELA APROVAÇÃO DO PLO 65/2021",
+      "id": "112432",
+      "isVeto": false,
+      "title": "Parecer nº 36/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Comissão Executiva",
+      "firstAuthor": true,
+      "title": "Comissão Executiva"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-12",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 562,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=562",
+      "num_norma": 18789,
+      "sgl_norma": "LEI",
+      "title": "LEI 18789/2021"
+    }
+  ],
+  "description": "DISCIPLINA A COMISSÃO PERMANENTE DE LICITAÇÃO NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE E DÁ OUTRAS PROVIDÊNCIAS.",
+  "file": [],
+  "id": "104411",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-03-22 00:00:00",
+      "deadline": "2021-03-22",
+      "description": "LEI Nº 18.789, SANCIONADA EM 19/03/2021 E PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 41, DE 20/03/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.    ",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado"
+    },
+    {
+      "date": "2021-03-16 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO AO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI, ATRAVÉS DO OFÍCIO Nº 423/2021-CMR, DE 16/03/2021. ",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-03-15 00:00:00",
+      "deadline": "2021-03-29",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 15/03/2021. ENVIADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 16 À 29/03/2021. VER COMISSÕES NO DESPACHO INICIAL.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104411",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 65/2021",
+  "voteResult": []
+}

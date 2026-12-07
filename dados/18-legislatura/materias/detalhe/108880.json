@@ -1,0 +1,117 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/108880",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111715",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) Nº 225/2021, QUE INSTITUI, NO MUNICÍPIO DO\r\nRECIFE, O &#8220;PROGRAMA DE FOMENTO ÀS AÇÕES\r\nSUSTENTÁVEIS&#8221;, ESTABELECE SUAS DIRETRIZES E DÁ\r\nOUTRAS PROVIDÊNCIAS; PELA REJEIÇÃO.",
+      "id": "111715",
+      "isVeto": false,
+      "title": "Parecer nº 476/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/117566",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE MEIO AMBIENTE sobre o Projeto de Lei Ordinária (PLO) nº 225/2021, que Institui, no município do Recife, o “Programa de Fomento às Ações Sustentáveis”, estabelece suas diretrizes e dá outras providências, pela APROVAÇÃO.",
+      "id": "117566",
+      "isVeto": false,
+      "title": "Parecer nº 852/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Michele Collins"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-06-16",
+  "description": "INSTITUI, NO MUNICÍPIO DO RECIFE, O &amp;#8220;PROGRAMA DE FOMENTO ÀS AÇÕES SUSTENTÁVEIS&amp;#8221;, ESTABELECE SUAS DIRETRIZES E DÁ OUTRAS PROVIDÊNCIAS.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F108880_texto_integral.pdf",
+      "filename": "108880_texto_integral.pdf",
+      "size": "921.9 KB"
+    }
+  ],
+  "id": "108880",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:05:11",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506928_tram.pdf",
+          "filename": "506928_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-12-01 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 225/21-CLJ OPINANDO PELA REJEI&Ccedil;&Atilde;O</p>\r\n<p>E N&ordm; 852/21-CMA PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F178967_tram.pdf",
+          "filename": "178967_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 225/21-CLJ OPINANDO PELA REJEIÇÃO. AGUARDANDO MEIO AMBIENTE.",
+      "destinationUnit": "Comissão de Meio Ambiente",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-21 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 21/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 22/06/2021 A 02/08/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=108880",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 225/2021",
+  "voteResult": []
+}

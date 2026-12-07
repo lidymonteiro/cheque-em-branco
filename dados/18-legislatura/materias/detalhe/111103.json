@@ -1,0 +1,130 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/111103",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111744",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE\r\nDECRETO LEGISLATIVO (PDL) N.º 18/2021, DISPÕE\r\nSOBRE CONCEDER A MEDALHA DE MÉRITO JOSÉ\r\nMARIANO AO JORNALISTA SENHOR TIAGO MEDEIROS.\r\nPELA APROVAÇÃO",
+      "id": "111744",
+      "isVeto": false,
+      "title": "Parecer nº 482/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111748",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA\r\nSOBRE O PROJETO DE DECRETO LEGISLATIVO (PDL) Nº\r\n18/2021, &#8220;CONCEDE A MEDALHA DE MÉRITO JOSÉ\r\nMARIANO AO JORNALISTA SENHOR TIAGO MEDEIROS.&#8221;.\r\nPELA APROVAÇÃO.",
+      "id": "111748",
+      "isVeto": false,
+      "title": "Parecer nº 485/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Romerinho Jatobá"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-08-09",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 601,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=601",
+      "num_norma": 990,
+      "sgl_norma": "DL",
+      "title": "DL 990/2021"
+    }
+  ],
+  "description": "CONCEDE A MEDALHA DE MÉRITO JOSÉ MARIANO AO JORNALISTA SENHOR TIAGO MEDEIROS.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F111103_texto_integral.pdf",
+      "filename": "111103_texto_integral.pdf",
+      "size": "285.7 KB"
+    }
+  ],
+  "id": "111103",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-11-30 00:00:00",
+      "deadline": null,
+      "description": "<p>DECRETO LEGISLATIVO N&ordm; 990/2021, SANCIONADO EM 30/08/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 120, DE 31/08/2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F170534_tram.pdf",
+          "filename": "170534_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-08-30 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA DO DIA 30/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 482/21-CECTE E Nº 485/21-CLJ, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA. ",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "POR SOLICITAÇÃO DO AUTOR FOI DISPENSADO O PRAZO DE APRESENTAÇÃO DE EMENDAS NA REUNIÃO ORDINARIA REMOTA DO DIA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 10/08/2021 ATÉ 23/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=111103",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 18/2021",
+  "voteResult": []
+}

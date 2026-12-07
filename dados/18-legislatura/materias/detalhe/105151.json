@@ -1,0 +1,113 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105151",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/106214",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PDL 7/2021, QUE CONCEDE A MEDALHA DE MÉRITO JOSÉ MARIANO À SENHORA INALDETE PINHEIRO DE ANDRADE; PELA APROVAÇÃO.",
+      "id": "106214",
+      "isVeto": false,
+      "title": "Parecer nº 97/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107891",
+      "@type": "Materia",
+      "description": "PARECER Nº 230/2021, DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES, OPINANDO PELA APROVAÇÃO DO PROJETO DE DECRETO LEGISLATIVO Nº 07/2021, DE AUTORIA DA VEREADORA CIDA PEDROSA.  ",
+      "id": "107891",
+      "isVeto": false,
+      "title": "Parecer nº 230/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Cida Pedrosa"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-06",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 575,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=575",
+      "num_norma": 981,
+      "sgl_norma": "DL",
+      "title": "DL 981/2021"
+    }
+  ],
+  "description": "CONCEDE A MEDALHA DE MÉRITO JOSÉ MARIANO À SENHORA INALDETE PINHEIRO DE ANDRADE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105151_texto_integral.pdf",
+      "filename": "105151_texto_integral.pdf",
+      "size": "320.4 KB"
+    }
+  ],
+  "id": "105151",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-07-13 00:00:00",
+      "deadline": null,
+      "description": "DECRETO LEGISLATIVO Nº 981, PROMULGADO EM 05/07/2021 E PUBLICADO NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 79/21, DE 08/06/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-05-31 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NA REUNIÃO ORDINÁRIA REMOTA DO DIA 31/05/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-04-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 97/21-CLJ OPINANDO PELA APROVAÇÃO. AGUARDANDO CECTE.",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-06 00:00:00",
+      "deadline": "2021-04-20",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 06/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 07 à 20/04/2021.(VER COMISSÕES NO DESPACHO INICIAL)  ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105151",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 7/2021",
+  "voteResult": []
+}

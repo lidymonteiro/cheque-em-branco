@@ -1,0 +1,97 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/124880",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Chico Kiko"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2022-05-04",
+  "description": "Concede o Título de Cidadão do Recife ao Empresário Josberto Raimundo da Silva. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F124880_texto_integral.pdf",
+      "filename": "124880_texto_integral.pdf",
+      "size": "100.9 KB"
+    }
+  ],
+  "id": "124880",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-05-17 00:00:00",
+      "deadline": null,
+      "description": "<p>RETIRADO PELO AUTOR NO EXPEDIENTE DO DIA 17/05/2022. MEMORANDO N&ordm; 21/2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F223786_tram.pdf",
+          "filename": "223786_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Retirado pelo autor / arquivado"
+    },
+    {
+      "date": "2022-05-09 00:00:00",
+      "deadline": "2022-05-23",
+      "description": "<p>LIDO EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA REALIZADA EM 09/05/2022. PRAZO PARA RECEBIMENTO DE EMENDAS AT&Eacute; 23/05/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F220861_tram.pdf",
+          "filename": "220861_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2022-05-04 10:31:06",
+      "deadline": null,
+      "description": "<p>Matéria incorporada em 04/05/2022 às 10h31 - protocolo nº 5874/2022 (enviada por meio eletrônico)</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F220170_tram.pdf",
+          "filename": "220170_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "protocol": "5874/2022",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=124880",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 17/2022",
+  "voteResult": []
+}

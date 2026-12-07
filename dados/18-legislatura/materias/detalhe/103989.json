@@ -1,0 +1,85 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/103989",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107557",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES, PELA APROVAÇÃO DO PLO Nº 43/2021.",
+      "id": "107557",
+      "isVeto": false,
+      "title": "Parecer nº 203/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Cida Pedrosa"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-02-25",
+  "description": "ALTERA O NOME DA RUA SETE DE SETEMBRO, NO BAIRRO DA BOA VISTA, PARA &amp;#8220;RUA LIVREIRO TARCÍSIO PEREIRA&amp;#8221;",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F103989_texto_integral.pdf",
+      "filename": "103989_texto_integral.pdf",
+      "size": "549.2 KB"
+    }
+  ],
+  "id": "103989",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-06-16 00:00:00",
+      "deadline": null,
+      "description": "A AUTORA DO PROJETO SOLICITOU ARQUIVAMENTO NO MEMORANDO Nº 45/2021-GAB.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 203/21-CECTE PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-01 00:00:00",
+      "deadline": "2021-03-15",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 01/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 02 À 15/03/2021.(VER COMISSÕES NO DESPACHO INICIAL)   ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=103989",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 43/2021",
+  "voteResult": []
+}

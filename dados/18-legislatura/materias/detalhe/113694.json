@@ -1,0 +1,117 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/113694",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116473",
+      "@type": "Materia",
+      "description": "Da Comissão de Legislação e Justiça sobre o PDL 23/2021, que CONCEDE O TÍTULO DE CIDADÃO DO RECIFE AO SENHOR PAULO DO REGO BARROS JÚNIOR, O “PAULO COCO”; pela APROVAÇÃO.\r\n",
+      "id": "116473",
+      "isVeto": false,
+      "title": "Parecer nº 797/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116505",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES, sobre o Projeto de\r\nDecreto Legislativo 23/2021 que Concede o Título\r\nde Cidadão do Recife ao Senhor Paulo do Rego\r\nBarros Júnior, o “Paulo Coco”. Pela\r\nAPROVAÇÃO.\r\n",
+      "id": "116505",
+      "isVeto": false,
+      "title": "Parecer nº 800/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Romerinho Jatobá"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-09-21",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 606,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=606",
+      "num_norma": 1001,
+      "sgl_norma": "DL",
+      "title": "DL 1001/2021"
+    }
+  ],
+  "description": "CONCEDE O TÍTULO DE CIDADÃO DO RECIFE AO SENHOR PAULO DO REGO BARROS JÚNIOR, O &amp;#8220;PAULO COCO&amp;#8221;.\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F113694_texto_integral.pdf",
+      "filename": "113694_texto_integral.pdf",
+      "size": "295.4 KB"
+    }
+  ],
+  "id": "113694",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>DECRETO LEGISLATIVO N&ordm; 1.001/2021, SANCIONADO EM 22/11/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 160, DE 27/11/2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176913_tram.pdf",
+          "filename": "176913_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-11-23 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA O PARECER N&ordm; 797/2021 DA CLJ E N&ordm; 800/2021 DE ECTE, OPINANDO PELA APROVA&Ccedil;&Atilde;O DO PROJETO DE DECRETO 23/2021.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F175015_tram.pdf",
+          "filename": "175015_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2021-09-21 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 21/09/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 (DEZ) DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 22/09/2021 ATÉ 05/10/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=113694",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 23/2021",
+  "voteResult": []
+}

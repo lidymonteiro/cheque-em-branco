@@ -1,0 +1,105 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/103712",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107200",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA, TURISMO E ESPORTES SOBRE O PROJETO DE DECRETO LEGISLATIVO Nº 004/2021, QUE &#8220;CONCEDE O TÍTULO DE CIDADÃ DO RECIFE À DIRETORA DO GRUPO JULIETTO, SRA. PAULA VAREA GUARESHI&#8221;. PELA APROVAÇÃO",
+      "id": "107200",
+      "isVeto": false,
+      "title": "Parecer nº 170/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Samuel Salazar"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-02-22",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 571,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=571",
+      "num_norma": 982,
+      "sgl_norma": "DL",
+      "title": "DL 982/2021"
+    }
+  ],
+  "description": "CONCEDE TÍTULO DE CIDADÃ DO RECIFE À DIRETORA DO GRUPO JULIETTO, SRA. PAULA VAREA GUARESCHI.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F103712_texto_integral.pdf",
+      "filename": "103712_texto_integral.pdf",
+      "size": "440.1 KB"
+    }
+  ],
+  "id": "103712",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-07-13 00:00:00",
+      "deadline": null,
+      "description": "DECRETO LEGISLATIVO Nº 982, PROMULGADO EM 29/06/2021 E PUBLICADO NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 95/21, DE 08/07/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NA REUNIÃO ORDINÁRIA REMOTA DO DIA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-05-14 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 170/21-CECTE OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-23 00:00:00",
+      "deadline": "2021-03-09",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 23/02/2021. ENVIADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 24/02 À 09/03/2021. VER COMISSÕES NO DESPACHO INICIAL. ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=103712",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 4/2021",
+  "voteResult": []
+}

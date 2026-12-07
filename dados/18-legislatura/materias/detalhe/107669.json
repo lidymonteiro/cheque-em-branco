@@ -1,0 +1,100 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107669",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110520",
+      "@type": "Materia",
+      "description": "COMISSÃO DE SAÚDE. PROJETO DE LEI\r\nORDINÁRIA Nº 181/2021, QUE &#8220;INSTITUI O\r\nPROGRAMA DE SAÚDE BUCAL &#8216;ALUNO\r\nSORRIDENTE&#8217; NA REDE MUNICIPAL DE\r\nENSINO DO RECIFE&#8221;.\r\nPELA APROVAÇÃO.",
+      "id": "110520",
+      "isVeto": false,
+      "title": "Parecer nº 380/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110615",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO,\r\nCULTURA, TURISMO E\r\nESPORTES, SOBRE O PROJETO DE LEI\r\nORDINÁRIA Nº 181/2021 QUE INSTITUI O\r\nPROGRAMA DE SAÚDE BUCAL &#8220;ALUNO\r\nSORRIDENTE&#8221; NA REDE MUNICIPAL DE ENSINO\r\nDO RECIFE. PELA APROVAÇÃO.",
+      "id": "110615",
+      "isVeto": false,
+      "title": "Parecer nº 414/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-26",
+  "description": "INSTITUI O PROGRAMA DE SAÚDE BUCAL &amp;#8220;ALUNO SORRIDENTE&amp;#8221; NA REDE MUNICIPAL DE ENSINO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F107669_texto_integral.pdf",
+      "filename": "107669_texto_integral.pdf",
+      "size": "547.8 KB"
+    }
+  ],
+  "id": "107669",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 08:45:10",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506991_tram.pdf",
+          "filename": "506991_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-07-28 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº Nº 380/21-CS, E Nº 414/21-CECTE, TODOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-05-31 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 31/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 01/06/2021 À 15/06/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107669",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 181/2021",
+  "voteResult": []
+}

@@ -1,0 +1,163 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105854",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109814",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO,\r\nCULTURA, TURISMO E\r\nESPORTES, SOBRE O PROJETO DE LEI\r\nORDINÁRIA Nº 129/2021 QUE TORNA\r\nOBRIGATÓRIA A AFIXAÇÃO NOS ELEVADORES DE\r\nPRÉDIOS RESIDENCIAIS E COMERCIAIS DO\r\nMUNICÍPIO DO RECIFE, DE AVISO CONTENDO\r\nINFORMAÇÕES ACERCA DA ÚLTIMA\r\nMANUTENÇÃO DOS ELEVADORES. PELA\r\nAPROVAÇÃO.",
+      "id": "109814",
+      "isVeto": false,
+      "title": "Parecer nº 339/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110472",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O\r\nPROJETO DE LEI ORDINÁRIA (PLO) Nº 129/2021, QUE TORNA\r\nOBRIGATÓRIA A AFIXAÇÃO NOS ELEVADORES DE PRÉDIOS RESIDENCIAIS\r\nE COMERCIAIS DO MUNICÍPIO DO RECIFE, DE AVISO CONTENDO\r\nINFORMAÇÕES ACERCA DA ÚLTIMA MANUTENÇÃO DOS ELEVADORES,\r\nPELA APROVAÇÃO.",
+      "id": "110472",
+      "isVeto": false,
+      "title": "Parecer nº 359/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Romerinho Jatobá"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-22",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 743,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=743",
+      "num_norma": 18829,
+      "sgl_norma": "LEI",
+      "title": "LEI 18829/2021"
+    }
+  ],
+  "description": "TORNA OBRIGATÓRIA A AFIXAÇÃO NOS ELEVADORES DE PRÉDIOS RESIDENCIAIS E COMERCIAIS DO MUNICÍPIO DO RECIFE, DE AVISO CONTENDO INFORMAÇÕES ACERCA DA ÚLTIMA MANUTENÇÃO DOS ELEVADORES.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105854_texto_integral.pdf",
+      "filename": "105854_texto_integral.pdf",
+      "size": "305.1 KB"
+    }
+  ],
+  "id": "105854",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.829/2021, SANCIONADA EM 13/09/2021, REPUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 128, DE 16/09/2021 POR INCORREÇÃO.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Arquivado - AEL",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-09-14 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.829/2021, SANCIONADA EM 13/09/2021, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 125, DE 14/09/2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-08-24 00:00:00",
+      "deadline": null,
+      "description": "REDAÇÃO FINAL ENCAMINHADA PELO OFÍCIO Nº 1679/2021-CMR, RECEBIDO EM 24/08/2021 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS ÚTEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO, DE 25/08 ATÉ 16/09/2021.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-08-24 00:00:00",
+      "deadline": null,
+      "description": "APROVADO, EM DISCUSSÃO ÚNICA, O PARECER DACOMISSÃO DE REDAÇÃO Nº 528/2021 NA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA DO DIA 24/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-23 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA DO DIA 23/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-10 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA 10/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Finanças e Orçamento",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-07-27 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 339/21-CECTE E Nº 359/21-CLJ, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO CFO.",
+      "destinationUnit": "Comissão de Finanças e Orçamento",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-07-01 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 339/21-CECTE OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ E CFO.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-26 00:00:00",
+      "deadline": "2021-05-10",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 26/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES.  PRAZO PARA RECEBIMENTOS DE EMENDAS 27/04 À 10/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105854",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 129/2021",
+  "voteResult": []
+}

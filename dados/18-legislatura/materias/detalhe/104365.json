@@ -1,0 +1,128 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104365",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/106232",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 64/2021, QUE RESERVAM 5% (CINCO POR CENTO) DOS PROGRAMAS HABITACIONAIS DO MUNICÍPIO DO RECIFE AS MULHERES VÍTIMAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR&#8221;; PELA APROVAÇÃO.",
+      "id": "106232",
+      "isVeto": false,
+      "title": "Parecer nº 104/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108728",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE DEFESA DOS DIREITOS DA MULHER SOBRE O PROJETO DE LEI Nº 064/2021, PELA APROVAÇÃO.",
+      "id": "108728",
+      "isVeto": false,
+      "title": "Parecer nº 268/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111377",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE PLANEJAMENTO URBANO\r\nE OBRAS, SOBRE O PROJETO DE LEI Nº\r\n64/2021, DE AUTORIA DO VEREADOR\r\nDILSON BATISTA, QUE DESTINA 5% (CINCO\r\nPOR CENTO) DOS PROGRAMAS\r\nHABITACIONAIS DO MUNICÍPIO DO RECIFE\r\nÀS MULHERES VÍTIMAS DE VIOLÊNCIA\r\nDOMÈSTICA E FAMILIAR. PELA\r\nAPROVAÇÃO.\r\n",
+      "id": "111377",
+      "isVeto": false,
+      "title": "Parecer nº 459/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Dilson Batista"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-11",
+  "description": "RESERVAM 5% (CINCO POR CENTO) DOS PROGRAMAS HABITACIONAIS DO MUNICÍPIO DO RECIFE AS MULHERES VÍTIMAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104365_texto_integral.pdf",
+      "filename": "104365_texto_integral.pdf",
+      "size": "358.4 KB"
+    }
+  ],
+  "id": "104365",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:27:01",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507094_tram.pdf",
+          "filename": "507094_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-08-11 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 104/21-CLJ, Nº 268/21-CDDM E Nº 459/21-CPUO, TODOS OPINANDO PELA APROVAÇÃO. AGUARDANDO CFO.",
+      "destinationUnit": "Comissão de Planejamento Urbano e Obras",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-14 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 104/21-CLJ E Nº 268/21-CDDM, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO CFO, CPUO.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 104/21-CLJ OPINANDO PELA APROVAÇÃO. AGUARDANDO CFO, CPUO E CDDM.\r\n",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-15 00:00:00",
+      "deadline": "2021-03-29",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 15/03/2021. ENVIADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 16 À 29/03/2021. VER COMISSÕES NO DESPACHO INICIAL.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104365",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 64/2021",
+  "voteResult": []
+}

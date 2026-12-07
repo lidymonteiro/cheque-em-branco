@@ -1,0 +1,117 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/113847",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116186",
+      "@type": "Materia",
+      "description": "Da Comissão de Legislação e Justiça sobre o PDL 25/2021, que CONCEDE A MEDALHA DE MÉRITO JOSÉ MARIANO AO ESTUDANTE FRED RAMON DOS SANTOS; pela APROVAÇÃO.",
+      "id": "116186",
+      "isVeto": false,
+      "title": "Parecer nº 787/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116507",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES, sobre o Projeto de\r\nDecreto Legislativo 25/2021 que Concede a\r\nMedalha de Mérito José Mariano ao estudante Fred\r\nRamon dos Santos. Pela APROVAÇÃO.",
+      "id": "116507",
+      "isVeto": false,
+      "title": "Parecer nº 802/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Natália de Menudo"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-09-23",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 608,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=608",
+      "num_norma": 1003,
+      "sgl_norma": "DL",
+      "title": "DL 1003/2021"
+    }
+  ],
+  "description": "CONCEDE A MEDALHA DE MÉRITO JOSÉ MARIANO AO ESTUDANTE FRED RAMON DOS SANTOS. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F113847_texto_integral.pdf",
+      "filename": "113847_texto_integral.pdf",
+      "size": "570.5 KB"
+    }
+  ],
+  "id": "113847",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>DECRETO LEGISLATIVO N&ordm; 1.003/2021, SANCIONADO EM 22/11/2021, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 160, DE 27/11/2021.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176915_tram.pdf",
+          "filename": "176915_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-11-23 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM DISCUSS&Atilde;O &Uacute;NICA O PARECER N&ordm; 787/2021 DA CLJ E N&ordm; 802/2021 DE ECTE, OPINANDO PELA APROVA&Ccedil;&Atilde;O DO PROJETO DE DECRETO 25/2021.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F175017_tram.pdf",
+          "filename": "175017_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2021-09-27 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 27/09/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 (DEZ) DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 28/09/2021 ATÉ 11/10/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=113847",
+  "substitute": [],
+  "title": "Projeto de Decreto Legislativo nº 25/2021",
+  "voteResult": []
+}

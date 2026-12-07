@@ -1,0 +1,102 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/110824",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116889",
+      "@type": "Materia",
+      "description": "PROJETO DE LEI ORDINÁRIA Nº 269/2021, QUE DISPÕE SOBRE  AS DIRETRIZES A SEREM OBSERVADAS PELO PODER EXECUTIVO DO MUNICÍPIO DO RECIFE PARA ELABORAÇÃO DO PLANO MUNICIPAL DE QUALIFICAÇÃO PROFISSIONAL - PELA APROVAÇÃO",
+      "id": "116889",
+      "isVeto": false,
+      "title": "Parecer nº 827/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Rinaldo Júnior"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-08-03",
+  "description": "DISPÕE SOBRE AS DIRETRIZES A SEREM OBSERVADAS PELO PODER EXECUTIVO DO MUNICÍPIO DO RECIFE PARA ELABORAÇÃO DO &amp;#8220;PLANO MUNICIPAL DE QUALIFICAÇÃO PROFISSIONAL&amp;#8221; E DÁ OUTRAS PROVIDÊNCIAS.\r\n\r\n",
+  "file": [],
+  "id": "110824",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 07:45:18",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506887_tram.pdf",
+          "filename": "506887_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 827/21-CDE PELA APROVA&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176749_tram.pdf",
+          "filename": "176749_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "POR SOLICITAÇÃO DO AUTOR FOI DISPENSADO O PRAZO DE APRESENTAÇÃO DE EMENDAS NA REUNIÃO ORDINARIA REMOTA DO DIA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 10/08/2021 ATÉ 23/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=110824",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 269/2021",
+  "voteResult": []
+}

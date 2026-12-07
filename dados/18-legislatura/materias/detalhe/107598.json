@@ -1,0 +1,136 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/107598",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109551",
+      "@type": "Materia",
+      "description": "PARECER DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA AO PLE14/2021 OPINANDO PELA APROVAÇÃO.",
+      "id": "109551",
+      "isVeto": false,
+      "title": "Parecer nº 331/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110458",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE PROJETO DE LEI DO EXECUTIVO (PLE) Nº 14/2021, QUE SUSPENDE O TRANSCURSO DOS PRAZOS PRESCRICIONAIS PREVISTOS NO ART. 204 DO ESTATUTO DOS FUNCIONÁRIOS PÚBLICOS DO MUNICÍPIO DO RECIFE; PELA APROVAÇÃO.\r\n",
+      "id": "110458",
+      "isVeto": false,
+      "title": "Parecer nº 351/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-05-25",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 726,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=726",
+      "num_norma": 18818,
+      "sgl_norma": "LEI",
+      "title": "LEI 18818/2021"
+    }
+  ],
+  "description": "NO CURSO DA VIGÊNCIA DO ESTADO DE CALAMIDADE NO ÂMBITO MUNICIPAL DECORRENTE DA PANDEMIA DE COVID-19, SUSPENDE O TRANSCURSO DOS PRAZOS PRESCRICIONAIS PREVISTOS NO ART. 204 DO ESTATUTO DOS FUNCIONÁRIOS PÚBLICOS DO MUNICÍPIO DO RECIFE (ANEXO ÚNICO DA LEI MUNICIPAL Nº 14.728, DE 08 DE MARÇO DE 1985) SEMPRE QUE HOUVER ATO ADMINISTRATIVO DETERMINANDO A SUSPENSÃO DOS ATOS E PRAZOS PROCESSUAIS DOS PROCESSOS ADMINISTRATIVOS DISCIPLINARES.",
+  "file": [],
+  "id": "107598",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-08-14 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.818/2021, SANCIONADA EM 13/08/2021, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 113, DE 14/08/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-08-10 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO REDAÇÃO FINAL DO PRESENTE PROJETO PELO OÍCIO Nº 1547/2021-CMR EM 10/08/2021 AO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO DE 11/08 ATÉ 31/08/2021.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-08-03 00:00:00",
+      "deadline": null,
+      "description": "APROVADO O PARECER Nº 417/2021, DA COMISSÃO DE REDAÇÃO, NO PROLONGAMENTO DA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-08-03 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA 03/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-02 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA 02/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-06-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 331/21-CLJ E Nº 351/21-CFO, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-05-25 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 25/05/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 26 À 09/06/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=107598",
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 14/2021",
+  "voteResult": []
+}

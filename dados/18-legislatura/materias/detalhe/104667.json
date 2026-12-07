@@ -1,0 +1,161 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104667",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104729",
+      "@type": "Materia",
+      "description": "PARECER DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA OPINANDO PELA APROVAÇÃO DO PLE 08/2021.",
+      "id": "104729",
+      "isVeto": false,
+      "title": "Parecer nº 42/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104731",
+      "@type": "Materia",
+      "description": "PARECER DA COMISSÃO DE FINANÇAS E ORÇAMENTO OPINANDO PELA APROVAÇÃO DO PLE 8/2021. ",
+      "id": "104731",
+      "isVeto": false,
+      "title": "Parecer nº 44/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112426",
+      "@type": "Materia",
+      "description": "PARECER FINAL DA COMISSÃO DE REDAÇÃO OPINANDO PELA APROVAÇÃO DO PLE 08/2021",
+      "id": "112426",
+      "isVeto": false,
+      "title": "Parecer nº 46/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-23",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 564,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=564",
+      "num_norma": 18791,
+      "sgl_norma": "LEI",
+      "title": "LEI 18791/2021"
+    }
+  ],
+  "description": "ALTERA AS LEIS MUNICIPAIS NºS 15.563, DE 27 DE DEZEMBRO DE 1991 &amp;#8211; CÓDIGO TRIBUTÁRIO MUNICIPAL, E 18.276, DE 2 DE DEZEMBRO DE 2016.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104667_texto_integral.pdf",
+      "filename": "104667_texto_integral.pdf",
+      "size": "367.6 KB"
+    }
+  ],
+  "id": "104667",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-04-01 00:00:00",
+      "deadline": "2021-04-01",
+      "description": "LEI Nº 18.791, SANCIONADA EM 30/03/2021 E PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 47, DE 01/04/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado"
+    },
+    {
+      "date": "2021-03-30 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO AO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI, ATRAVÉS DO OFÍCIO Nº 480-CMR, DE 30/03/2021.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-03-30 00:00:00",
+      "deadline": null,
+      "description": "ENVIADO A COMISSÃO DE REDAÇÃO PARA ELABORAÇÃO DA REDAÇÃO FINAL E PROVIDENCIAR OFÍCIO ENCAMINHANDO AO EXECUTIVO MUNICIPAL.",
+      "destinationUnit": "Redação-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Redação Final"
+    },
+    {
+      "date": "2021-03-30 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NO PROLONGAMENTO DA ORDEM DO DIA DA REUNIÃO REMOTA, DO DIA 30/03/2021, PARECER FINAL Nº 46/2021, DA COMISSÃO DE REDAÇÃO OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-03-30 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO- MAIORIA ABSOLUTA - EM REUNIÃO ORDINÁRIA REMOTA DO DIA 30/03/2021. ENVIADO A COMISSÃO DE REDAÇÃO PARA EMITIR PARECER FINAL.",
+      "destinationUnit": "Redação-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-03-29 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO - MAIORIA ABSOLUTA -NA REUNIÃO ORDINÁRIA REMOTA DO DIA 29/03/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-03-29 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDOS PARECERES NºS 42/21-CLJ E 44/21-CFO, AMBOS OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-03-25 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 23/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, DISPENSADO O PRAZO PARA RECEBIMENTO DE EMENDAS.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104667",
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 8/2021",
+  "voteResult": []
+}

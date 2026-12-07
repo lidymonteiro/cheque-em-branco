@@ -1,0 +1,153 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/103029",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Alcides Cardoso",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 103029,
+      "date": "2021-06-16 00:00:00",
+      "description": "Emenda a Projeto de Lei do Legislativo",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11751.pdf",
+          "filename": "11751.pdf",
+          "size": "333.3 KB"
+        }
+      ],
+      "id": "11751",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "Substitutivo ao PLO 14-21"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110869",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE PLANEJAMENTO\r\nURBANO E OBRAS SOBRE O SUBSTITUTIVO AO PROJETO\r\nDE LEI N.º 14/2021. A MEDIDA,\r\nAPRESENTADA PELO EXCELENTÍSSIMO VEREADOR ALCIDES\r\nCARDOSO, &#8220;ALTERA A LEI MUNICIPAL N.º 17.521, DE 29\r\nDE DEZEMBRO DE 2008, QUE DISPÕE SOBRE A VEICULAÇÃO\r\nDE ANÚNCIOS E SOBRE O ORDENAMENTO DA PUBLICIDADE NO\r\nESPAÇO URBANO NO ÂMBITO DO MUNICÍPIO DO RECIFE&#8221;. NO\r\nMÉRITO, PELA APROVAÇÃO.",
+      "id": "110869",
+      "isVeto": false,
+      "title": "Parecer nº 419/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111746",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA\r\nSOBRE O SUBSTITUTIVO AO PROJETO DE LEI (PLO) N.º\r\n14/2021, QUE ALTERA A LEI Nº 17.521/2008, QUE\r\nDISPÕE SOBRE A VEICULAÇÃO DE ANÚNCIOS E SOBRE\r\nO ORDENAMENTO DA PUBLICIDADE NO ESPAÇO\r\nURBANO NO ÂMBITO DO MUNICÍPIO DO RECIFE. PELA\r\nAPROVAÇÃO.",
+      "id": "111746",
+      "isVeto": false,
+      "title": "Parecer nº 484/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Alcides Cardoso"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-02-04",
+  "description": "ALTERA A LEI MUNICIPAL Nº 17.521, DE 29 DE DEZEMBRO DE 2008, QUE DISPÕE SOBRE A VEICULAÇÃO DE ANÚNCIOS E SOBRE O ORDENAMENTO DA PUBLICIDADE NO ESPAÇO URBANO NO ÂMBITO DO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F103029_texto_integral.pdf",
+      "filename": "103029_texto_integral.pdf",
+      "size": "455.1 KB"
+    }
+  ],
+  "id": "103029",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "O PROJETO FOI REJEITADO EM PRIMEIRA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA 17/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Proposição rejeitada / arquivada"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 419/21-CPUO E Nº 484/21-CLJ, AMBOS PELA APROVAÇÃO DO SUBSTITUTIVO. \r\nAGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-08-04 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 419/21-CPUO PELA APROVAÇÃO DO SUBSTITUTIVO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-14 00:00:00",
+      "deadline": null,
+      "description": "O AUTOR DA PROPOSIÇÃO SOLICITOU ADIAMENTO DE DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA 14/06/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "O AUTOR DO PROJETO SOLICITOU ADIAMENTO DE DISCUSSÃO NA REUNIÃO REMOTA DO DIA 24/05/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-02-08 00:00:00",
+      "deadline": "2021-03-01",
+      "description": "APRESENTADO EM REUNIÃO REMOTA DO DIA 08/02/2021. ENCAMINHADO PARA ÀS COMISSÕES DE LEGISLAÇÃO E JUSTIÇA; E, DE PLANEJAMENTO URBANO E OBRAS PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 16/02 À 01/03/2021.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=103029",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 14/2021",
+  "voteResult": []
+}

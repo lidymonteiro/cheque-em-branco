@@ -1,0 +1,325 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/112153",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Ivan Moraes e Dani Portela",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 112153,
+      "date": "2021-09-08 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11812.pdf",
+          "filename": "11812.pdf",
+          "size": "420.3 KB"
+        }
+      ],
+      "id": "11812",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "EMENDA 01 - SUPRES. PLO 288/21"
+    },
+    {
+      "acessoRestrito": false,
+      "authorship": "Ivan Moraes e Dani Portela",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 112153,
+      "date": "2021-09-08 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11813.pdf",
+          "filename": "11813.pdf",
+          "size": "521.4 KB"
+        }
+      ],
+      "id": "11813",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "EMENDA 02 - MODIF - PLO 288/21"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/117308",
+      "@type": "Materia",
+      "description": "Da Comissão de Legislação e Justiça sobre o PLO 288/2021, que ADICIONA O ART. 9º-A À LEI ORDINÁRIA Nº 14.728, DE 8 DE MARÇO DE 1985 (ESTATUTO DO SERVIDOR PÚBLICO DO MUNICÍPIO DO RECIFE), RECONHECENDO O TRABALHO VOLUNTÁRIO COMO TÍTULO PARA EFEITOS DE PONTUAÇÃO EM CONCURSOS PÚBLICOS MUNICIPAIS; pela APROVAÇÃO a Emenda Supressiva e Emenda\r\nModificativa dos vereadores Ivan Moraes e Dani Portela.\r\n",
+      "id": "117308",
+      "isVeto": false,
+      "title": "Parecer nº 837/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/153924",
+      "@type": "Materia",
+      "description": "Veto Total ao PLO n.º 288/2021, que adiciona o art. 9º-A a Lei Ordinária nº 14.728, de 8 de março de 1985 (Estatuto do Servidor Público do Município do Recife), reconhecendo o trabalho voluntário como título para efeitos de pontuação em concursos públicos municipais.",
+      "id": "153924",
+      "isVeto": true,
+      "title": "Veto nº 3/2024"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Felipe Alecrim"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/46",
+          "@type": "Comissão",
+          "description": "CDHC",
+          "title": "Comissão de Direitos Humanos e Cidadania",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=46"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-11-08",
+      "description": "Relatoria de Ivan Moraes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F915_parecer.pdf",
+          "filename": "915_parecer.pdf",
+          "size": "584.5 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CDHC nº 17/2022"
+    },
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2024-12-28",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F2935_parecer.pdf",
+          "filename": "2935_parecer.pdf",
+          "size": "323.4 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 51/2024"
+    }
+  ],
+  "date": "2021-08-23",
+  "description": "ADICIONA O ART. 9º-A À LEI ORDINÁRIA Nº 14.728, DE 8 DE MARÇO DE 1985 (ESTATUTO DO SERVIDOR PÚBLICO DO MUNICÍPIO DO RECIFE), RECONHECENDO O TRABALHO VOLUNTÁRIO COMO TÍTULO PARA EFEITOS DE PONTUAÇÃO EM CONCURSOS PÚBLICOS MUNICIPAIS.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F112153_texto_integral.pdf",
+      "filename": "112153_texto_integral.pdf",
+      "size": "403.7 KB"
+    }
+  ],
+  "id": "112153",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2024-12-19 09:00:59",
+      "deadline": null,
+      "description": "<p>ACEITO O VETO NA REUNI&Atilde;O ORDIN&Aacute;RIA DO DIA 17/12/2024.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F395448_tram.pdf",
+          "filename": "395448_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Plenário",
+      "title": "Aceito veto total do Prefeito"
+    },
+    {
+      "date": "2024-06-03 11:13:25",
+      "deadline": null,
+      "description": "<p>VETO TOTAL DA PROPOSI&Ccedil;&Atilde;O SEGUNDO OF&Iacute;CIO N&ordm; 25/2024-GP-SEGOV DE 28/05/2024 PUBLICADO NO DI&Aacute;RIO OFICIAL N&ordm; 74 DE 01/06/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F355031_tram.pdf",
+          "filename": "355031_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Veto total da proposição"
+    },
+    {
+      "date": "2024-05-09 08:43:15",
+      "deadline": "2024-05-28",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 179/2024-CMR, RECEBIDO EM 07/05/2024 PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 28/05/2024.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F349741_tram.pdf",
+          "filename": "349741_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2024-04-29 14:27:23",
+      "deadline": null,
+      "description": "<p>APROVADO PARECER N&ordm; 51/2024 EM DISCUSS&Atilde;O &Uacute;NICA EM REUNI&Atilde;O PLEN&Aacute;RIA NO PROLONGAMENTO DA ORDEM DO DIA REALIZADA EM 29/04/2024.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F347641_tram.pdf",
+          "filename": "347641_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2024-04-29 13:55:20",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&deg; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA NA ORDEM DO DIA REALIZADA EM 29/04/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F347625_tram.pdf",
+          "filename": "347625_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2024-04-23 14:01:43",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&deg; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA NA ORDEM DO DIA REALIZADA EM 23/04/2024.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F346162_tram.pdf",
+          "filename": "346162_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-11-08 09:47:14",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECERES N&ordm; 837/21-CLJ E N&ordm; 17/22-CDHC, AMBOS PELA APROVA&Ccedil;&Atilde;O COM A EMENDA SUPRESSIVA DO VER. IVAN MORAES E MODIFICATIVA DA VER. DANI PORTELA.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F251386_tram.pdf",
+          "filename": "251386_tram.pdf",
+          "size": "16.6 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-11-30 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 837/21-CLJ PELA APROVA&Ccedil;&Atilde;O COM AS EMENDAS SUPRESSIVA DO VER. IVAN MORAES E MODIFICATIVA DA VER. DANI PORTELA.</p>\r\n<p>AGUARDANDO CDHC.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F177184_tram.pdf",
+          "filename": "177184_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-24 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 24/08/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 25/08/2021 ATÉ 09/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=112153",
+  "signedProposition": {
+    "checksum": "P114744393/22394",
+    "cod_proposicao": 22394,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F22394_signed.pdf",
+    "filename": "22394_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 288/2021",
+  "voteResult": []
+}

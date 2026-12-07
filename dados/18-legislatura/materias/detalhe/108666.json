@@ -1,0 +1,277 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/108666",
+  "@type": "Materia",
+  "accessoryDocument": [
+    {
+      "acessoRestrito": false,
+      "authorship": "Ivan Moraes",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 108666,
+      "date": "2021-06-30 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11772.pdf",
+          "filename": "11772.pdf",
+          "size": "286 KB"
+        }
+      ],
+      "id": "11772",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "EMENDA MODIFICATIVA Nº 01"
+    },
+    {
+      "acessoRestrito": false,
+      "authorship": "Ivan Moraes",
+      "canDelete": false,
+      "canSign": false,
+      "canViewSignatures": false,
+      "cod_materia": 108666,
+      "date": "2021-06-30 00:00:00",
+      "description": "Projeto de Lei",
+      "docxDownload": null,
+      "editableDocument": null,
+      "editavelDownload": null,
+      "editavelFilename": null,
+      "editavelFormat": null,
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F11773.pdf",
+          "filename": "11773.pdf",
+          "size": "226.8 KB"
+        }
+      ],
+      "id": "11773",
+      "ind_publico": 1,
+      "lgpdNotice": null,
+      "odtDownload": null,
+      "protegidoLgpd": false,
+      "title": "EMENDA MODIFICATIVA Nº 02"
+    }
+  ],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111454",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) N.º 214/2021, VEDA\r\nQUALQUER TIPO DE COAÇÃO EXERCIDA POR\r\nGUARDADORES E LAVADORES DE VEÍCULOS\r\n(\"FLANELINHAS\") NO MUNICÍPIO DO RECIFE;\r\nPELA REJEIÇÃO.",
+      "id": "111454",
+      "isVeto": false,
+      "title": "Parecer nº 469/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111730",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) Nº 214/2021, QUE &#8220;VEDA QUALQUER TIPO\r\nDE COAÇÃO EXERCIDA POR GUARDADORES E LAVADORES DE VEÍCULOS (\"FLANELINHAS\") NO MUNICÍPIO\r\nDO RECIFE.\" PELA APROVAÇÃO COM\r\nEMENDA E SUBEMENDA.",
+      "id": "111730",
+      "isVeto": false,
+      "title": "Parecer nº 480/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112465",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE ACESSIBILIDADE E\r\nMOBILIDADE URBANA SOBRE O PLO\r\n214/2021, QUE VEDA QUALQUER TIPO DE\r\nCOAÇÃO EXERCIDA POR GUARDADORES\r\nE LAVADORES DE VEÍCULOS\r\n(\"FLANELINHAS\") NO MUNICÍPIO DO\r\nRECIFE, DE AUTORIA DO VEREADOR\r\nPASTOR JÚNIOR TÉRCIO. PELA APROVAÇÃO DO PLO E REJEIÇÃO DAS EMENDAS.",
+      "id": "112465",
+      "isVeto": false,
+      "title": "Parecer nº 538/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Pastor Júnior Tércio"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/45",
+          "@type": "Comissão",
+          "description": "CAMU",
+          "title": "Comissão de Acessibilidade e Mobilidade Urbana",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=45"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2021-08-19",
+      "description": "Relatoria de Paulo Muniz",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F252_parecer.pdf",
+          "filename": "252_parecer.pdf",
+          "size": "794.9 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CAMU nº 538/2021"
+    }
+  ],
+  "date": "2021-06-14",
+  "description": "VEDA QUALQUER TIPO DE COAÇÃO EXERCIDA POR GUARDADORES E LAVADORES DE VEÍCULOS (\"FLANELINHAS\") NO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F108666_texto_integral.pdf",
+      "filename": "108666_texto_integral.pdf",
+      "size": "48.1 KB"
+    }
+  ],
+  "id": "108666",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-05 12:00:16",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506346_tram.pdf",
+          "filename": "506346_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-08-16 15:17:55",
+      "deadline": null,
+      "description": "<p>APROVADO O PARECER 469/2021 DA CLJ PELA REJEI&Ccedil;&Atilde;O, EM REUNI&Atilde;O PLEN&Aacute;RIA REALIZADA EM 16/08/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F242789_tram.pdf",
+          "filename": "242789_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2022-02-22 00:00:00",
+      "deadline": null,
+      "description": "<p>ADIADA DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA DO DIA 22/02/2022.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F200612_tram.pdf",
+          "filename": "200612_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Adiada Discussão"
+    },
+    {
+      "date": "2021-08-26 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 469/21-CLJ OPINANDO PELA REJEIÇÃO;\r\nNº 480/21-CFO PELA APROVAÇÃO COM A EMENDA Nº 02 DO VER. IVAN MORAES E SUBEMENDA Nº 01; E \r\nNº 538/21-CAMU PELA APROVAÇÃO E REJEIÇÃO DAS EMENDAS.\r\n\r\nAGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Acessibilidade e Mobilidade Urbana",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 469/21-CLJ OPINANDO PELA REJEIÇÃO E Nº 480/21-CFO PELA APROVAÇÃO COM A EMENDA Nº 02 DO VER. IVAN MORAES E SUBEMENDA Nº 01. \r\nAGUARDANDO CAMU.",
+      "destinationUnit": "Comissão de Acessibilidade e Mobilidade Urbana",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-12 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 469/21-CLJ OPINANDO PELA REJEIÇÃO. AGUARDANDO CFO E CAMU.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-06-14 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 14/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 15/06/2021 A 29/06/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2021-06-14 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 14/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 15/06/2021 A 29/06/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2021-06-14 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 14/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 15/06/2021 A 29/06/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2021-06-14 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 14/06/2021. PRAZO PARA RECEBIMENTO DE EMENDAS DE 15/06/2021 A 29/06/2021. ENCAMINHADO COPIAS ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL)",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=108666",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 214/2021",
+  "voteResult": []
+}

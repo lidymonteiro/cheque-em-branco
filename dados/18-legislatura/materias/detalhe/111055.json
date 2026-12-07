@@ -1,0 +1,159 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/111055",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Alcides Cardoso"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-02-15",
+      "description": "Relatoria de Eduardo Marques",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F30_parecer.pdf",
+          "filename": "30_parecer.pdf",
+          "size": "335.7 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 37/2022"
+    }
+  ],
+  "date": "2021-08-06",
+  "derivedNorm": [
+    {
+      "ano_norma": 2022,
+      "cod_norma": 1733,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1733",
+      "num_norma": 18897,
+      "sgl_norma": "LEI",
+      "title": "LEI 18897/2022"
+    }
+  ],
+  "description": "ALTERA A LEI Nº 17.610, DE 30 DE MARÇO DE 2010, QUE CRIA A UNIDADE DE CONSERVAÇÃO DA PAISAGEM PARQUE DA JAQUEIRA, NO MUNICÍPIO DO RECIFE, PARA DENOMINÁ-LA &amp;#8220;UNIDADE DE CONSERVAÇÃO DA PAISAGEM (UCP) PARQUE DA JAQUEIRA GOVERNADOR JOAQUIM FRANCISCO&amp;#8221;.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F111055_texto_integral.pdf",
+      "filename": "111055_texto_integral.pdf",
+      "size": "353.1 KB"
+    }
+  ],
+  "id": "111055",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2022-03-09 00:00:00",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 18.897/2022, SANCIONADA EM 09/03/2022, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 35, DE 12/03/2022.</p>\r\n<p>ARQUIVADO ORIGINAL DA PROPOSI&Ccedil;&Atilde;O NOS DOCUMENTOS DE REDA&Ccedil;&Atilde;O FINAL DO EXERC&Iacute;CIO DE 2022.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F207328_tram.pdf",
+          "filename": "207328_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2022-02-17 00:00:00",
+      "deadline": "2022-03-10",
+      "description": "<p>ENCAMINHADO REDA&Ccedil;&Atilde;O FINAL DO PRESENTE PROJETO, PELO OF&Iacute;CIO N&ordm; 76/2022-CMR, DE 17/02/2021 AO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI AT&Eacute; 10/03/2022.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F203699_tram.pdf",
+          "filename": "203699_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2022-02-15 00:00:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; E 2&ordf; DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA REMOTA DIA 15/02/2022.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F199581_tram.pdf",
+          "filename": "199581_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "<p>POR SOLICITA&Ccedil;&Atilde;O DO AUTOR FOI DISPENSADO O PRAZO DE APRESENTA&Ccedil;&Atilde;O DE EMENDAS NA REUNI&Atilde;O ORDINARIA REMOTA DO DIA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F154809_tram.pdf",
+          "filename": "154809_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 10/08/2021 ATÉ 23/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=111055",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 272/2021",
+  "voteResult": []
+}

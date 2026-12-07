@@ -1,0 +1,231 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/114143",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115751",
+      "@type": "Materia",
+      "description": "Da COMISSÃO DE FINANÇAS E\r\nORÇAMENTO sobre o Projeto de Lei\r\nOrdinária (PLO) nº 340/2021, que obriga o\r\nPoder Público Municipal do Recife a\r\noferecer a todas as crianças em idade\r\nadequada matrícula em instituições de\r\nEducação Infantil na Rede Privada, em caso\r\nde falta de vagas na Rede Pública e/ou\r\nconveniadas; pela REJEIÇÃO.",
+      "id": "115751",
+      "isVeto": false,
+      "title": "Parecer nº 740/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/116881",
+      "@type": "Materia",
+      "description": "Da Comissão de Legislação e Justiça sobre o PLO 340/2021, que OBRIGA O PODER PÚBLICO MUNICIPAL DO RECIFE A OFERECER A TODAS AS CRIANÇAS EM IDADE ADEQUADA MATRÍCULA EM INSTITUIÇÕES DE EDUCAÇÃO INFANTIL NA REDE PRIVADA, EM CASO DE FALTA DE VAGAS NA REDE PÚBLICA E/OU CONVENIADAS; pela REJEIÇÃO.\r\n",
+      "id": "116881",
+      "isVeto": false,
+      "title": "Parecer nº 819/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fred Ferreira"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/31",
+          "@type": "Comissão",
+          "description": "CECTE",
+          "title": "Comissão de Educação, Cultura, Turismo e Esportes",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=31"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-02-11",
+      "description": "Relatoria de Cida Pedrosa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F16_parecer.pdf",
+          "filename": "16_parecer.pdf",
+          "size": "605.3 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CECTE nº 30/2022"
+    }
+  ],
+  "date": "2021-09-29",
+  "description": "OBRIGA O PODER PÚBLICO MUNICIPAL DO RECIFE A OFERECER A TODAS AS CRIANÇAS EM IDADE ADEQUADA MATRÍCULA EM INSTITUIÇÕES DE EDUCAÇÃO INFANTIL NA REDE PRIVADA, EM CASO DE FALTA DE VAGAS NA REDE PÚBLICA E/OU CONVENIADAS.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F114143_texto_integral.pdf",
+      "filename": "114143_texto_integral.pdf",
+      "size": "161.3 KB"
+    }
+  ],
+  "id": "114143",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-05 11:23:12",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506242_tram.pdf",
+          "filename": "506242_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2023-03-21 15:17:00",
+      "deadline": null,
+      "description": "<p>ADIADA DISCUSS&Atilde;O EM REUNI&Atilde;O PLEN&Aacute;RIA DIA 21/03/2023.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F268024_tram.pdf",
+          "filename": "268024_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Adiada Discussão"
+    },
+    {
+      "date": "2022-02-11 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 740/21-CFO, 819/21-CLJ E N&ordm; 30/22-CECTE, TODOS PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F198599_tram.pdf",
+          "filename": "198599_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-11-29 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 740/21-CFO E 819/21-CLJ, AMBOS PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CECTE.</p>",
+      "destinationUnit": "Comissão de Educação, Cultura, Turismo e Esportes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F176735_tram.pdf",
+          "filename": "176735_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-11-04 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 740/21-CFO PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CECTE E CLJ.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F168926_tram.pdf",
+          "filename": "168926_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-10-04 00:00:00",
+      "deadline": "2021-10-20",
+      "description": "<p>ENCAMINHADO &Agrave;S COMISS&Otilde;ES COMPETENTES PARA AN&Aacute;LISE E EMISS&Atilde;O DOS PARECERES, AP&Oacute;S PRAZO PARA RECEBIMENTO DE EMENDAS DE 05 &Agrave; 20/10/2021.</p>",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F162834_tram.pdf",
+          "filename": "162834_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Plenário",
+      "title": "Aguardando emendas (prazo regimental)"
+    },
+    {
+      "date": "2021-10-04 00:00:00",
+      "deadline": null,
+      "description": "",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F162832_tram.pdf",
+          "filename": "162832_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    },
+    {
+      "date": "2021-10-04 00:00:00",
+      "deadline": null,
+      "description": "",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F162830_tram.pdf",
+          "filename": "162830_tram.pdf",
+          "size": "16.2 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Protocolo",
+      "title": "Recebimento no Protocolo"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=114143",
+  "signedProposition": {
+    "checksum": "P220437235/8627",
+    "cod_proposicao": 8627,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F8627_signed.pdf",
+    "filename": "8627_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 340/2021",
+  "voteResult": []
+}

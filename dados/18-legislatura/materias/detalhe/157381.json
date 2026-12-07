@@ -1,0 +1,55 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/157381",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "acompApiUrl": "https://e-processo.recife.pe.leg.br/@@acompanhamento_materia",
+  "acompUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/acompanhamento/acomp_materia_form?cod_materia=157381&modal=1",
+  "amendment": [],
+  "attached": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/86772",
+      "@type": "Materia",
+      "annexationDate": "2024-12-12",
+      "description": "DISPÕE SOBRE A IMPLEMENTAÇÃO DE FAIXA EXCLUSIVA PARA MOTOCICLETAS E MOTONETAS EM SEMÁFOROS.",
+      "id": "86772",
+      "title": "Projeto de Lei Ordinária nº 101/2019"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": false,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-06-21",
+  "description": "Veto Total ao PLO 101/2019.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F157381_texto_integral.pdf",
+      "filename": "157381_texto_integral.pdf",
+      "size": "274.6 KB"
+    }
+  ],
+  "id": "157381",
+  "inProgress": true,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": true,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=157381",
+  "substitute": [],
+  "title": "Veto nº 21/2021",
+  "voteResult": []
+}

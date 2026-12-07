@@ -1,0 +1,174 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/110324",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111925",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E\r\nORÇAMENTO SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) Nº 259/2021, QUE DISPÕE\r\nSOBRE A NOTIFICAÇÃO OBRIGATÓRIA DO\r\nATENDIMENTO DE GESTANTES USUÁRIAS DE DROGAS\r\nPELOS ESTABELECIMENTOS DE SAÚDE, PÚBLICOS OU\r\nPRIVADOS, DO MUNICÍPIO DO RECIFE; PELA\r\nREJEIÇÃO.",
+      "id": "111925",
+      "isVeto": false,
+      "title": "Parecer nº 496/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112473",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) Nº 259/2021, QUE DISPÕE SOBRE A\r\nNOTIFICAÇÃO OBRIGATÓRIA DO ATENDIMENTO DE\r\nGESTANTES USUÁRIAS DE DROGAS PELOS\r\nESTABELECIMENTOS DE SAÚDE, PÚBLICOS OU\r\nPRIVADOS, DO MUNICÍPIO DO RECIFE; PELA\r\nREJEIÇÃO.",
+      "id": "112473",
+      "isVeto": false,
+      "title": "Parecer nº 546/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/115463",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE sobre o Projeto de Lei Ordinária (PLO)\r\nn.º 259/2021, que “Dispõe sobre a notificação obrigatória do atendimento de gestantes usuárias de drogas pelos estabelecimentos de Saúde, públicos ou privados, do município do Recife”, pela REJEIÇÃO.",
+      "id": "115463",
+      "isVeto": false,
+      "title": "Parecer nº 714/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Pastor Júnior Tércio"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/57",
+          "@type": "Comissão",
+          "description": "CDDM",
+          "title": "Comissão de Defesa dos Direitos da Mulher",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=57"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2022-02-23",
+      "description": "Relatoria de Dani Portela",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F40_parecer.pdf",
+          "filename": "40_parecer.pdf",
+          "size": "776.6 KB"
+        }
+      ],
+      "fimRelatoria": "Opinando pela rejeição",
+      "title": "Parecer CDDM nº 3/2022"
+    }
+  ],
+  "date": "2021-07-20",
+  "description": "DISPÕE SOBRE A NOTIFICAÇÃO OBRIGATÓRIA DO ATENDIMENTO DE GESTANTES USUÁRIAS DE DROGAS PELOS ESTABELECIMENTOS DE SAÚDE, PÚBLICOS OU PRIVADOS DO MUNICÍPIO DO RECIFE. ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F110324_texto_integral.pdf",
+      "filename": "110324_texto_integral.pdf",
+      "size": "534.5 KB"
+    }
+  ],
+  "id": "110324",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-05 11:50:41",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA EM 16 DE DEZEMBRO DE 2025 (DATA DA &Uacute;LTIMA REUNI&Atilde;O PLEN&Aacute;RIA DO ANO), NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506312_tram.pdf",
+          "filename": "506312_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2022-02-23 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 496/21-CFO, N&ordm; 546/21-CLJ, N&ordm; 714/21-CS, E N&ordm; 3/22-CDDM, TODOS OPINANDO PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO INCLUS&Atilde;O EM PAUTA.</p>",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F200700_tram.pdf",
+          "filename": "200700_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Parecer de Comissão apresentado"
+    },
+    {
+      "date": "2021-10-28 00:00:00",
+      "deadline": null,
+      "description": "<p>RECEBIDO PARECER N&ordm; 496/21-CFO, N&ordm; 546/21-CLJ E N&ordm; 714/21-CS, TODOS OPINANDO PELA REJEI&Ccedil;&Atilde;O.</p>\r\n<p>AGUARDANDO CDDM.</p>",
+      "destinationUnit": "Comissão de Defesa dos Direitos da Mulher",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F167682_tram.pdf",
+          "filename": "167682_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-18 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 496/21-CFO E Nº 546/21-CLJ, AMBOS OPINANDO PELA REJEIÇÃO.\r\nAGUARDANDO SAÚDE E CDDM.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-08-02 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 03/08/2021 ATÉ 16/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=110324",
+  "signedProposition": {
+    "checksum": "P227439073/9298",
+    "cod_proposicao": 9298,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F9298_signed.pdf",
+    "filename": "9298_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 259/2021",
+  "voteResult": []
+}

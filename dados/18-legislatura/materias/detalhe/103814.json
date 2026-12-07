@@ -1,0 +1,163 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/103814",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108949",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O\r\nPROJETO DE LEI ORDINÁRIA (PLO) Nº 37/2021, QUE DISPÕE SOBRE\r\nMEDIDAS PARA ASSEGURAR A INCLUSÃO E A PROTEÇÃO DA PESSOA\r\nGORDA NOS ESTABELECIMENTOS DE ENSINO LOCALIZADOS NO\r\nMUNICÍPIO DO RECIFE, PELA APROVAÇÃO COM EMENDA.",
+      "id": "108949",
+      "isVeto": false,
+      "title": "Parecer nº 284/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110496",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI ORDINÁRIA\r\n(PLO) Nº 37/2021, QUE &#8220;DISPÕE SOBRE MEDIDAS\r\nPARA ASSEGURAR A INCLUSÃO E A PROTEÇÃO DA PESSOA GORDA NOS ESTABELECIMENTOS DE ENSINO LOCALIZADOS NO MUNICÍPIO DO RECIFE.\" PELA\r\nAPROVAÇÃO.\r\n",
+      "id": "110496",
+      "isVeto": false,
+      "title": "Parecer nº 370/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Cida Pedrosa"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-02-23",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 746,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=746",
+      "num_norma": 18832,
+      "sgl_norma": "LEI",
+      "title": "LEI 18832/2021"
+    }
+  ],
+  "description": "DISPÕE SOBRE MEDIDAS PARA ASSEGURAR A INCLUSÃO E A PROTEÇÃO DA PESSOA GORDA NOS ESTABELECIMENTOS DE ENSINO LOCALIZADOS NO MUNICÍPIO DO RECIFE.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F103814_texto_integral.pdf",
+      "filename": "103814_texto_integral.pdf",
+      "size": "464 KB"
+    }
+  ],
+  "id": "103814",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.832/2021, SANCIONADA EM 13/09/2021, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 128, DE 16/09/2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-08-24 00:00:00",
+      "deadline": null,
+      "description": "REDAÇÃO FINAL ENCAMINHADA PELO OFÍCIO Nº 1577/2021-CMR, RECEBIDO EM 24/08/2021 PELO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO PARA VETO DE 15 (QUINZE) DIAS ÚTEIS CONTADOS DA DATA DO RECEBIMENTO PELO EXECUTIVO, DE 25/08 ATÉ 16/09/2021.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "APROVADO O PARECER Nº 494/2021 DA COMISSÃO DE REDAÇÃO EM DISCUSSÃO ÚNICA NO PROLONGAMENTO DA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 17/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA REUNIÃO EXTRAORDINÁRIA REMOTA DO DIA 17/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia/Reunião Extraordinária (Discussão)"
+    },
+    {
+      "date": "2021-08-17 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA 17/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-07-28 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 197/21-CECTE E Nº 370/21-CFO, AMBOS OPINANDO PELA APROVAÇÃO E PARECER Nº 284/21-CLJ OPINANDO PELA APROVAÇÃO COM EMENDA MODIFICATIVA. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Finanças e Orçamento-inativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-06-17 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 197/21-CECTE OPINANDO PELA APROVAÇÃO E PARECER Nº 284/21-CLJ OPINANDO PELA APROVAÇÃO COM EMENDA MODIFICATIVA. AGUARDANDO CFO.",
+      "destinationUnit": "Finanças e Orçamento-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 197/21-CECTE OPINANDO PELA APROVAÇÃO. AGUARDANDO CFO E CLJ.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-01 00:00:00",
+      "deadline": "2021-03-15",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 01/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 02 À 15/03/2021.(VER COMISSÕES NO DESPACHO INICIAL)   ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=103814",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 37/2021",
+  "voteResult": []
+}

@@ -1,0 +1,124 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/109375",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109773",
+      "@type": "Materia",
+      "annexationDate": "2021-07-01",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE LEI DO EXECUTIVO (PLE) Nº 22/2021, DISPÕE SOBRE AUTORIZAÇÃO PARA CONTRATAÇÃO DE OPERAÇÃO DE CRÉDITO JUNTO À CAIXA ECONÔMICA FEDERAL NO ÂMBITO DO FINISA &#8211; FINANCIAMENTO A INFRAESTRUTURA E AO SANEAMENTO NO VALOR DE R$ 100.000.000,00. PELA APROVAÇÃO.",
+      "id": "109773",
+      "title": "Parecer nº 337/2021"
+    }
+  ],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109772",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI DO EXECUTIVO (PLE) Nº 22/2021, QUE DISPÕE SOBRE AUTORIZAÇÃO PARA CONTRATAÇÃO DE OPERAÇÃO DE CRÉDITO JUNTO À CAIXA ECONÔMICA FEDERAL NO ÂMBITO DO FINISA &#8211; FINANCIAMENTO A INFRAESTRUTURA E AO SANEAMENTO NO VALOR DE R$ 100.000.000,00; PELA APROVAÇÃO.",
+      "id": "109772",
+      "isVeto": false,
+      "title": "Parecer nº 336/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-06-28",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 635,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=635",
+      "num_norma": 18812,
+      "sgl_norma": "LEI",
+      "title": "LEI 18812/2021"
+    }
+  ],
+  "description": "DISPÕE SOBRE AUTORIZAÇÃO PARA CONTRATAÇÃO DE OPERAÇÃO DE CRÉDITO JUNTO À CAIXA ECONÔMICA FEDERAL NO ÂMBITO DO FINISA &amp;#8211; FINANCIAMENTO A INFRAESTRUTURA E AO SANEAMENTO NO VALOR DE R$ 100.000.000,00.  ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F109375_texto_integral.pdf",
+      "filename": "109375_texto_integral.pdf",
+      "size": "629.7 KB"
+    }
+  ],
+  "id": "109375",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-07-12 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.812, SANCIONADA EM 07/07/2020, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 95, DE 08/07/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2021-07-12 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO REDAÇÃO FINAL DO PRESENTE PROJETO, PELO OÍCIO Nº 1325/2021-CMR, DE 05/07/2021 AO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR OU VETAR E PUBLICAR A LEI. PRAZO DE 06/07 a 27/07/2021.  ",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-07-01 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 336/21-CFO E 337/21-CLJ, AMBOS OPINANDO PELA APROVAÇÃO. AGUADANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-06-28 00:00:00",
+      "deadline": null,
+      "description": "APROVADA A DISPENSA DE PRAZO PARA PROPOR EMENDAS SOLICITADO PELO LIDER DO GOVERNO SAMUEL SALAZAR.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2021-06-28 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO.\r\n",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Urgência",
+  "processingRegime_id": "2",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=109375",
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 22/2021",
+  "voteResult": []
+}

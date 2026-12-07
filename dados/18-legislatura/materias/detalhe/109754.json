@@ -1,0 +1,153 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/109754",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110949",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E\r\nORÇAMENTO SOBRE O PROJETO DE LEI DO\r\nEXECUTIVO (PLE) Nº 23/2021, QUE CRIA NOVA\r\nUNIDADE ORÇAMENTÁRIA E AUTORIZA A ABERTURA\r\nDE CRÉDITO ESPECIAL AO ORÇAMENTO FISCAL DO\r\nMUNICÍPIO; PELA APROVAÇÃO.",
+      "id": "110949",
+      "isVeto": false,
+      "title": "Parecer nº 423/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/110954",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI DO\r\nEXECUTIVO (PLE) Nº 23/2021, CRIA NOVA\r\nUNIDADE ORÇAMENTÁRIA E AUTORIZA A ABERTURA DE\r\nCRÉDITO ESPECIAL AO ORÇAMENTO FISCAL DO\r\nMUNICÍPIO. PELA APROVAÇÃO.\r\n",
+      "id": "110954",
+      "isVeto": false,
+      "title": "Parecer nº 425/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Poder Executivo",
+      "firstAuthor": true,
+      "title": "Prefeito do Recife"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-06-30",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 727,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=727",
+      "num_norma": 18819,
+      "sgl_norma": "LEI",
+      "title": "LEI 18819/2021"
+    }
+  ],
+  "description": "CRIA NOVA UNIDADE ORÇAMENTÁRIA E AUTORIZA A ABERTURA DE CRÉDITO ESPECIAL AO ORÇAMENTO FISCAL DO MUNICÍPIO.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F109754_texto_integral.pdf",
+      "filename": "109754_texto_integral.pdf",
+      "size": "359.2 KB"
+    }
+  ],
+  "id": "109754",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-08-14 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.819/2021, SANCIONADA EM 13/08/2021, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 113, DE 14/08/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-08-10 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO REDAÇÃO FINAL DO PRESENTE PROJETO, PELO OÍCIO Nº 1548/2021-CMR, DE 10/08/2021 AO EXECUTIVO MUNICIPAL PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO DE 11/08 ATÉ 31/08/2021.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-08-10 00:00:00",
+      "deadline": null,
+      "description": "APROVADO PARECER Nº 447/2021 DA COMISSÃO DE REDAÇÃO NO PROLONGAMENTO DA ORDEM DO DIA DE 10/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Prolongamento da Ordem do Dia"
+    },
+    {
+      "date": "2021-08-10 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM SEGUNDA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA 10/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO NA REUNIÃO ORDINÁRIA REMOTA DO DIA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-08-05 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES NºS 423/21-CFO E Nº 425/21-CLJ, AMBOS PELA APROVAÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-08-03 00:00:00",
+      "deadline": null,
+      "description": "POR SOLICITAÇÃO DO LIDER DO GOVERNO, VEREADOR SAMUEL SALAZAR, FOI APROVADO A DISPENSA DE PRAZO PARA APRESENTAÇÃO DE EMENDAS",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2021-07-13 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO EM REUNIÃO PLENÁRIA REMOTA DO DIA 05/07/2021. ENCAMINHADO ÀS COMISSÕES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 02 A 13/08/21.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=109754",
+  "substitute": [],
+  "title": "Projeto de Lei do Executivo nº 23/2021",
+  "voteResult": []
+}

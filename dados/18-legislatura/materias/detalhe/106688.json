@@ -1,0 +1,193 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/106688",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108955",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE EDUCAÇÃO, CULTURA,\r\nTURISMO E ESPORTES SOBRE O PROJETO DE\r\nLEI ORDINÁRIA (PLO) N.º 150/2021, QUE DISPÕE\r\nSOBRE OBRIGAR A AFIXAÇÃO DE AVISOS NOS\r\nELEVADORES DE PRÉDIOS RESIDENCIAIS E\r\nCOMERCIAIS DO MUNICÍPIO DO RECIFE,\r\nCONTENDO INFORMAÇÕES ACERCA DA ÚLTIMA\r\nMANUTENÇÃO DOS ELEVADORES. PELA\r\nAPROVAÇÃO",
+      "id": "108955",
+      "isVeto": false,
+      "title": "Parecer nº 287/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/109065",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O\r\nPROJETO DE LEI ORDINÁRIA (PLO) Nº 150/2021, QUE OBRIGA A\r\nAFIXAÇÃO DE AVISOS NOS ELEVADORES DE PRÉDIOS RESIDENCIAIS E\r\nCOMERCIAIS DO MUNICÍPIO DO RECIFE, CONTENDO INFORMAÇÕES\r\nACERCA DA ÚLTIMA MANUTENÇÃO DOS ELEVADORES, PELA\r\nAPROVAÇÃO.",
+      "id": "109065",
+      "isVeto": false,
+      "title": "Parecer nº 315/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Doduel Varela"
+    }
+  ],
+  "committeeOpinion": [
+    {
+      "authorship": [
+        {
+          "@id": "https://e-processo.recife.pe.leg.br/@@comissoes/56",
+          "@type": "Comissão",
+          "description": "CR",
+          "title": "Comissão de Redação",
+          "url_consulta": "https://e-processo.recife.pe.leg.br/consultas/comissao/comissao_ficha?cod_comissao=56"
+        }
+      ],
+      "conclusion": "F",
+      "conclusionLabel": "Favorável",
+      "date": "2023-09-14",
+      "description": "Relatoria de Fred Ferreira",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=parecer_comissao%2F1686_parecer.pdf",
+          "filename": "1686_parecer.pdf",
+          "size": "401.2 KB"
+        }
+      ],
+      "fimRelatoria": "Aprovado",
+      "title": "Parecer CR nº 66/2023"
+    }
+  ],
+  "date": "2021-05-06",
+  "derivedNorm": [
+    {
+      "ano_norma": 2023,
+      "cod_norma": 1373,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1373",
+      "num_norma": 19092,
+      "sgl_norma": "LEI",
+      "title": "LEI 19092/2023"
+    }
+  ],
+  "description": "OBRIGA A AFIXAÇÃO DE AVISOS NOS ELEVADORES DE PRÉDIOS RESIDENCIAIS E COMERCIAIS DO MUNICÍPIO DO RECIFE, CONTENDO INFORMAÇÕES ACERCA DA ÚLTIMA MANUTENÇÃO DOS ELEVADORES.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F106688_texto_integral.pdf",
+      "filename": "106688_texto_integral.pdf",
+      "size": "568.8 KB"
+    }
+  ],
+  "id": "106688",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2023-07-20 08:46:53",
+      "deadline": null,
+      "description": "<p>LEI N&ordm; 19.092/2023, SANCIONADA EM 18/07/2023, PUBLICADA NO DI&Aacute;RIO OFICIAL DO MUNIC&Iacute;PIO N&ordm; 92, DE 20/07/2023.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F299671_tram.pdf",
+          "filename": "299671_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Prefeitura do Recife",
+      "title": "Sancionado / arquivado\t"
+    },
+    {
+      "date": "2023-06-29 11:36:26",
+      "deadline": "2023-07-19",
+      "description": "<p>ENCAMINHADA REDA&Ccedil;&Atilde;O FINAL PELO OF&Iacute;CIO N&ordm; 411/2023-CMR, RECEBIDO EM 28/06/2023<br />PELO EXECUTIVO MUNICIPAL.</p>\r\n<p>PRAZO PARA SANCIONAR E PUBLICAR A LEI EM AT&Eacute; 19/07/2023.</p>",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F297264_tram.pdf",
+          "filename": "297264_tram.pdf",
+          "size": "16.5 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2023-06-20 11:26:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 2&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA EM 20/06/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F295720_tram.pdf",
+          "filename": "295720_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2023-06-19 11:26:00",
+      "deadline": null,
+      "description": "<p>APROVADO EM 1&ordf; DISCUSS&Atilde;O NA ORDEM DO DIA EM REUNI&Atilde;O PLEN&Aacute;RIA ORDIN&Aacute;RIA EM 19/06/2023.</p>",
+      "destinationUnit": "Plenário",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F295719_tram.pdf",
+          "filename": "295719_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-06-17 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 287/21-CECTE e N° 315/21-CLJ, AMBOS OPINANDO PELA APROVAÇÃO. AGUARDANDO CDHC E CFO.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-05-10 00:00:00",
+      "deadline": "2021-05-24",
+      "description": " APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA 10/05/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTOS DE EMENDAS 11 À 24/05/2021. (VISUALIZAR COMISSÕES NO DESPACHO INICIAL SAPL) ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=106688",
+  "signedProposition": {
+    "checksum": "P460889925/37068",
+    "cod_proposicao": 37068,
+    "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=proposicao%2F37068_signed.pdf",
+    "filename": "37068_signed.pdf"
+  },
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 150/2021",
+  "voteResult": []
+}

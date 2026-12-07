@@ -1,0 +1,100 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/110487",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113425",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE LEI DO ORDINÁRIA\r\n(PLO) Nº 263/2021, QUE &#8220;ASSEGURA ÀS DOADORAS DE LEITE MATERNO ISENÇÃO DE PAGAMENTO DE\r\nTAXAS DE INSCRIÇÃO EM CONCURSOS PÚBLICOS PROMOVIDOS PELO MUNICÍPIO DO RECIFE.&#8221;; PELA\r\nREJEIÇÃO.",
+      "id": "113425",
+      "isVeto": false,
+      "title": "Parecer nº 605/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/113448",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE LEI\r\nORDINÁRIA (PLO) N.º 263/2021, ASSEGURA\r\nÀS DOADORAS DE LEITE MATERNO ISENÇÃO DE\r\nPAGAMENTO DE TAXAS DE INSCRIÇÃO EM\r\nCONCURSOS PÚBLICOS PROMOVIDOS PELO\r\nMUNICÍPIO DO RECIFE.; PELA REJEIÇÃO.",
+      "id": "113448",
+      "isVeto": false,
+      "title": "Parecer nº 614/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-07-28",
+  "description": "ASSEGURA  ÀS  DOADORAS  DE  LEITE  MATERNO  ISENÇÃO  DE \r\nPAGAMENTO DE TAXAS DE INSCRIÇÃO EM CONCURSOS \r\nPÚBLICOS PROMOVIDOS PELO MUNICÍPIO DO RECIFE.  ",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F110487_texto_integral.pdf",
+      "filename": "110487_texto_integral.pdf",
+      "size": "533.2 KB"
+    }
+  ],
+  "id": "110487",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 07:47:55",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F506892_tram.pdf",
+          "filename": "506892_tram.pdf",
+          "size": "16.3 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-09-16 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nº 605/21-CFO  e nº 614/21-CLJ, AMBOS PELA REJEIÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-08-02 00:00:00",
+      "deadline": null,
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO ORDINÁRIA REMOTA DO DIA. PRAZO PARA RECEBIMENTO DE EMENDAS DE 10 DIAS ÚTEIS CONTADOS A PARTIR DO DIA ÚTIL SUBSEQUENTE AO APRESENTADO, DE 03/08/2021 ATÉ 16/08/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Apresentado em Plenário"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=110487",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 263/2021",
+  "voteResult": []
+}

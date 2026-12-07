@@ -1,0 +1,113 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/104891",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/106916",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE SAÚDE SOBRE O PRES Nº 14/21 QUE INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A &#8220;FRENTE PARLAMENTAR EM DEFESA DO SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL (SUAS)&#8221;. PELA APROVAÇÃO.",
+      "id": "106916",
+      "isVeto": false,
+      "title": "Parecer nº 145/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/112466",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E\r\nJUSTIÇA SOBRE O PROJETO DE RESOLUÇÃO\r\n(PRES) N.º 14/2021, QUE PRETENDE INSTITUIR, NO\r\nÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A\r\n&#8220;FRENTE PARLAMENTAR EM DEFESA DO SISTEMA\r\nÚNICO DE ASSISTÊNCIA SOCIAL (SUAS)&#8221;. PELA\r\nAPROVAÇÃO.",
+      "id": "112466",
+      "isVeto": false,
+      "title": "Parecer nº 539/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Ivan Moraes"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-03-29",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 1016,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1016",
+      "num_norma": 2747,
+      "sgl_norma": "RS",
+      "title": "RS 2747/2021"
+    }
+  ],
+  "description": "INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A &amp;#8220;FRENTE PARLAMENTAR EM DEFESA DO SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL (SUAS)&amp;#8221;.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F104891_texto_integral.pdf",
+      "filename": "104891_texto_integral.pdf",
+      "size": "422.1 KB"
+    }
+  ],
+  "id": "104891",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-09-25 00:00:00",
+      "deadline": null,
+      "description": "RESOLUÇÃO Nº 2747 PROMULGADA EM 21/03/2021 E PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 132, DE 25/09/2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-09-21 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA NA ORDEM DO DIA DA REUNIÃO ORDINÁRIA REMOTA DO DIA 21/09/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Legislação e Justiça",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-05-10 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 145/21-CS OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissão de Legislação e Justiça",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-03-30 00:00:00",
+      "deadline": "2021-04-14",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 30/03/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 31/03 à 14/04/2021.(VER COMISSÕES NO DESPACHO INICIAL)  ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=104891",
+  "substitute": [],
+  "title": "Projeto de Resolução nº 14/2021",
+  "voteResult": []
+}

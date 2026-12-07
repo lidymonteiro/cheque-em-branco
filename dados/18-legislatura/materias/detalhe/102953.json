@@ -1,0 +1,123 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/102953",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104923",
+      "@type": "Materia",
+      "description": "COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PROJETO DE RESOLUÇÃO (PRES) Nº 03/2021, QUE  INSTITUI,NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE,&#8220;A SEMANA DO MEIO AMBIENTE&#8221;, PELA APROVAÇÃO. ",
+      "id": "104923",
+      "isVeto": false,
+      "title": "Parecer nº 56/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/107786",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE MEIO AMBIENTE SOBRE O PROJETO DE RESOLUÇÃO 03/2021, PELA APROVAÇÃO.",
+      "id": "107786",
+      "isVeto": false,
+      "title": "Parecer nº 214/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Samuel Salazar"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-02-01",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 1010,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1010",
+      "num_norma": 2746,
+      "sgl_norma": "RS",
+      "title": "RS 2746/2021"
+    }
+  ],
+  "description": "INSTITUI NA CÂMARA MUNICIPAL DO RECIFE A &amp;#8220;SEMANA DO MEIO AMBIENTE&amp;#8221;.\r\n\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F102953_texto_integral.pdf",
+      "filename": "102953_texto_integral.pdf",
+      "size": "493 KB"
+    }
+  ],
+  "id": "102953",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-08-05 00:00:00",
+      "deadline": null,
+      "description": "RESOLUÇÃO Nº 2746, PROMULGADA EM 02/03/2021 E PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 108, DE 05/08/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Redação-inativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-08-02 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM DISCUSSÃO ÚNICA DA REUNIÃO REMOTA DO DIA 02/08/2021.",
+      "destinationUnit": "Redação-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-05-27 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 214/21-CMA OPINANDO PELA APROVAÇÃO. AGUARDANDO CLJ.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissão de Meio Ambiente",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-05 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 56/21-CLJ OPINANDO PELA APROVAÇÃO. AGUARDANDO COMISSÃO DE MEIO AMBIENTE.",
+      "destinationUnit": "Comissão de Meio Ambiente",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-02 00:00:00",
+      "deadline": "2021-03-01",
+      "description": "APRESENTADO EM REUNIÃO REMOTA DO DIA 02/02/2021. ENCAMINHADO PARA ÀS COMISSÕES DE LEGISLAÇÃO E JUSTIÇA; E,DE MEIO AMBIENTE PARA ANÁLISE E EMISSÃO DOS PARECERES. PRAZO PARA RECEBIMENTO DE EMENDAS DE 16/02 À 1/03/2021.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=102953",
+  "substitute": [],
+  "title": "Projeto de Resolução nº 3/2021",
+  "voteResult": []
+}

@@ -1,0 +1,135 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/102901",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/104266",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PLO 09/2021, QUE INSTITUI, NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE, A \"SEMANA DA DOAÇÃO DE LIVROS\"; PELA APROVAÇÃO ATRAVÉS DO SISTEMA DE DELIBERAÇÃO REMOTA - MEMO Nº 06/2021-CLJ.",
+      "id": "104266",
+      "isVeto": false,
+      "title": "Parecer nº 22/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Fred Ferreira"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-01-28",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 625,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=625",
+      "num_norma": 18801,
+      "sgl_norma": "LEI",
+      "title": "LEI 18801/2021"
+    }
+  ],
+  "description": "INSTITUI, NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DO RECIFE, A \"SEMANA DA DOAÇÃO DE LIVROS\".",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F102901_texto_integral.pdf",
+      "filename": "102901_texto_integral.pdf",
+      "size": "265.5 KB"
+    }
+  ],
+  "id": "102901",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-07-12 00:00:00",
+      "deadline": null,
+      "description": "LEI Nº 18.801/21, SANCIONADA EM 11/06/2021, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 83, DE 15/06/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Sancionado / arquivado"
+    },
+    {
+      "date": "2021-05-28 00:00:00",
+      "deadline": null,
+      "description": "ENCAMINHADO AO EXECUTIVO MUNICIPAL PELO OFÍCIO Nº 853/2021-CMR, DE 24/04/2021, PARA EFEITO DE SANCIONAR E PUBLICAR A LEI. PRAZO DE 25/05 À 14/06/2021.",
+      "destinationUnit": "Prefeitura do Recife",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando publicação"
+    },
+    {
+      "date": "2021-05-28 00:00:00",
+      "deadline": null,
+      "description": "EM REUNIÃO ORDINÁRIA REMOTA DO DIA 18/05/2021, APROVADO EM DISCUSSÃO ÚNICA PARECER FINAL Nª 177/2021 DA COMISSÃO DE REDAÇÃO.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Redação-inativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-05-17 00:00:00",
+      "deadline": null,
+      "description": "EM REUNIÃO ORDINÁRIA REMOTA DO DIA 17/05/2021, APROVADO EM SEGUNDA DISCUSSÃO. ENVIADO PRA COMISSÃO DE REDAÇÃO.",
+      "destinationUnit": "Redação-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-05-11 00:00:00",
+      "deadline": null,
+      "description": "APROVADO EM PRIMEIRA DISCUSSÃO EM REUNIÃO ORDINÁRIA REMOTA DO DIA 11/05/2021.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-03-08 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 22/21-CLJ OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO CECTE.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-02-02 00:00:00",
+      "deadline": "2021-03-01",
+      "description": "APRESENTADO EM REUNIÃO REMOTA DO DIA 02/02/2021. ENCAMINHADO PARA ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES.(VIDE DESPACHO INICIAL) PRAZO PARA RECEBIMENTO DE EMENDAS DE 16/02 À 1/03/2021.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=102901",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 9/2021",
+  "voteResult": []
+}

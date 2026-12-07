@@ -1,0 +1,123 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/103157",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/103829",
+      "@type": "Materia",
+      "description": "PARECER DA COMISSÃO DE FINANÇAS E ORÇAMENTO SOBRE O PROJETO DE RESOLUÇÃO (PRES) N.º 4/2021, QUE &#8220;INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A &#8220;FRENTE PARLAMENTAR PELA RENDA BÁSICA&#8221;. PELA APROVAÇÃO.",
+      "id": "103829",
+      "isVeto": false,
+      "title": "Parecer nº 6/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/103889",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA SOBRE O PRES 4/2021, QUE INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A &#8220;FRENTE PARLAMENTAR PELA RENDA BÁSICA; PELA APROVAÇÃO.",
+      "id": "103889",
+      "isVeto": false,
+      "title": "Parecer nº 7/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Rinaldo Júnior"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-02-08",
+  "derivedNorm": [
+    {
+      "ano_norma": 2021,
+      "cod_norma": 1011,
+      "link": "https://e-processo.recife.pe.leg.br/consultas/norma_juridica/norma_juridica_mostrar_proc?cod_norma=1011",
+      "num_norma": 2736,
+      "sgl_norma": "RS",
+      "title": "RS 2736/2021"
+    }
+  ],
+  "description": "INSTITUI, NO ÂMBITO DA CÂMARA MUNICIPAL DO RECIFE, A &amp;#8220;FRENTE PARLAMENTAR PELA RENDA BÁSICA&amp;#8221;.\r\n\r\n",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F103157_texto_integral.pdf",
+      "filename": "103157_texto_integral.pdf",
+      "size": "312.7 KB"
+    }
+  ],
+  "id": "103157",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2021-03-04 00:00:00",
+      "deadline": "2021-03-04",
+      "description": "RESOLUÇÃO Nº 2736, PROMULGADA EM 02/03/2021 E PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 32, DE 04/03/2021. ARQUIVADO ORIGINAL DA PROPOSIÇÃO NOS DOCUMENTOS DE REDAÇÃO FINAL DO EXERCÍCIO DE 2021.",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Promulgado / Arquivado"
+    },
+    {
+      "date": "2021-03-02 00:00:00",
+      "deadline": null,
+      "description": "'APROVADO EM DISCUSSÃO ÚNICA EM REUNIÃO ORDINÁRIA REMOTA DO DIA 02/03/2021.ENVIADO A COMISSÃO DE REDAÇÃO PARA ELABORAÇÃO DA REDAÇÃO FINAL E PROVIDENCIAR O ENCAMINHAMENTO PARA PUBLICAÇÃO DA RESOLUÇÃO.",
+      "destinationUnit": "Redação-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Incluído na Ordem do Dia"
+    },
+    {
+      "date": "2021-02-24 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECERES Nª 06/2021-CFO e nº 07/21-CLJ, AMBOS OPINANDO PELA APROVAÇÃO DO PRESENTE PROJETO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-02-15 00:00:00",
+      "deadline": null,
+      "description": "DISPENSADO PRAZO DE EMENDAS EM REUNIÃO REMOTA REALIZADA EM 15/02/2021. ENCAMINHADO À COMISSÃO DE LEGISLAÇÃO E JUSTIÇA PARA ANALISE E EMISSÃO DO PARECER.",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Dispensado prazo de emendas"
+    },
+    {
+      "date": "2021-02-09 00:00:00",
+      "deadline": "2021-03-01",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 09/02/2021. ENCAMINHADO À COMISSÃO DE LEGISLAÇÃO E JUSTIÇA PARA ANÁLISE E EMISSÃO DO PARECER, APÓS CUMPRIDO PRAZO REGIMENTAL PARA RECEBIMENTO DE EMENDAS DE 16/02 À 01/03/2021.",
+      "destinationUnit": "Legislação e Justiça-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=103157",
+  "substitute": [],
+  "title": "Projeto de Resolução nº 4/2021",
+  "voteResult": []
+}

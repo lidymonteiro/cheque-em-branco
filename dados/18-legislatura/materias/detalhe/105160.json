@@ -1,0 +1,110 @@
+{
+  "@id": "https://e-processo.recife.pe.leg.br/@@materias/105160",
+  "@type": "Materia",
+  "accessoryDocument": [],
+  "amendment": [],
+  "attached": [],
+  "attachedTo": [
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/108367",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE DIREITOS HUMANOS E CIDADANIA SOBRE O PROJETO DE LEI ORDINÁRIA DE Nº 93/2021, QUE DISPÕE SOBRE A DISPONIBILIZAÇÃO DE PULSEIRAS COM QRCODE (CÓDIGO QUICK RESPONSE) PARA IDENTIFICAÇÃO E SEGURANÇA DE IDOSOS, PESSOAS COM DEFICIÊNCIA MENTAL E INTELECTUAL OU QUE POSSUAM RESTRIÇÃO DE INTERAÇÃO COM O MEIO SOCIAL.\r\n",
+      "id": "108367",
+      "isVeto": false,
+      "title": "Parecer nº 262/2021"
+    },
+    {
+      "@id": "https://e-processo.recife.pe.leg.br/@@materias/111135",
+      "@type": "Materia",
+      "description": "DA COMISSÃO DE LEGISLAÇÃO E JUSTIÇA\r\nSOBRE O PROJETO DE LEI ORDINÁRIA (PLO) Nº 93/2021,\r\nQUE DISPÕE SOBRE A DISPONIBILIZAÇÃO DE PULSEIRAS COM\r\nQRCODE (CÓDIGO QUICK RESPONSE) PARA\r\nIDENTIFICAÇÃO E SEGURANÇA DE IDOSOS, PESSOAS COM\r\nDEFICIÊNCIA MENTAL E INTELECTUAL OU QUE POSSUAM\r\nRESTRIÇÃO DE INTERAÇÃO COM O MEIO SOCIAL; PELA\r\nREJEIÇÃO.\r\n",
+      "id": "111135",
+      "isVeto": false,
+      "title": "Parecer nº 434/2021"
+    }
+  ],
+  "authorship": [
+    {
+      "description": "Parlamentar",
+      "firstAuthor": true,
+      "title": "Professora Ana Lúcia"
+    }
+  ],
+  "committeeOpinion": [],
+  "date": "2021-04-06",
+  "description": "DISPÕE SOBRE A DISPONIBILIZAÇÃO DE PULSEIRAS COM QRCODE (CÓDIGO QUICK RESPONSE) PARA IDENTIFICAÇÃO E SEGURANÇA DE IDOSOS, PESSOAS COM DEFICIÊNCIA MENTAL E INTELECTUAL OU QUE POSSUAM RESTRIÇÃO DE INTERAÇÃO COM O MEIO SOCIAL.",
+  "file": [
+    {
+      "content-type": "application/pdf",
+      "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2F105160_texto_integral.pdf",
+      "filename": "105160_texto_integral.pdf",
+      "size": "302.8 KB"
+    }
+  ],
+  "id": "105160",
+  "inProgress": false,
+  "permissions": {
+    "canAddDocument": false,
+    "canTramitar": false,
+    "showAcompanhar": false,
+    "showPastaDigital": true,
+    "tramitarCaixaEntradaUrl": "",
+    "tramitarModalUrl": ""
+  },
+  "processing": [
+    {
+      "date": "2026-01-13 09:32:54",
+      "deadline": null,
+      "description": "<p>PROPOSI&Ccedil;&Atilde;O ARQUIVADA NOS TERMOS DO ART. 242 DO REGIMENTO INTERNO DA C&Acirc;MARA MUNICIPAL DO RECIFE.</p>",
+      "destinationUnit": "Arquivado - AEL",
+      "file": [
+        {
+          "content-type": "application/pdf",
+          "download": "https://e-processo.recife.pe.leg.br/@@documento_publico_viewer?doc_key=materia%2Ftramitacao%2F507116_tram.pdf",
+          "filename": "507116_tram.pdf",
+          "size": "16.4 KB"
+        }
+      ],
+      "last": true,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Arquivado"
+    },
+    {
+      "date": "2021-08-09 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 262/21-CDHC OPINANDO PELA APROVAÇÃO COM EMENDA MODIFICATIVA E Nº 434/21-CLJ OPINANDO PELA REJEIÇÃO. AGUARDANDO INCLUSÃO EM PAUTA.",
+      "destinationUnit": "Unidade Técnica Legislativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Legislação e Justiça-inativa",
+      "title": "Aguardando inclusão na pauta"
+    },
+    {
+      "date": "2021-06-07 00:00:00",
+      "deadline": null,
+      "description": "RECEBIDO PARECER Nº 262/21-CDHC OPINANDO PELA APROVAÇÃO COM EMENDA MODIFICATIVA. AGUARDANDO CLJ.",
+      "destinationUnit": "Legislação e Justiça-inativa",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Comissões Permanentes",
+      "title": "Aguardando parecer"
+    },
+    {
+      "date": "2021-04-06 00:00:00",
+      "deadline": "2021-04-20",
+      "description": "APRESENTADO NO EXPEDIENTE DA REUNIÃO REMOTA DO DIA 06/04/2021. ENCAMINHADO ÀS COMISSÕES COMPETENTES PARA ANÁLISE E EMISSÃO DOS PARECERES, APÓS PRAZO PARA RECEBIMENTO DE EMENDAS DE 07 à 20/04/2021.(VER COMISSÕES NO DESPACHO INICIAL)  ",
+      "destinationUnit": "Comissões Permanentes",
+      "file": [],
+      "last": false,
+      "sourceUnit": "Unidade Técnica Legislativa",
+      "title": "Aguardando emendas (prazo regimental)"
+    }
+  ],
+  "processingRegime": "Ordinário",
+  "processingRegime_id": "1",
+  "quorum": "Maioria simples",
+  "quorum_id": "1",
+  "remoteUrl": "https://e-processo.recife.pe.leg.br/consultas/materia/materia_mostrar_proc?cod_materia=105160",
+  "substitute": [],
+  "title": "Projeto de Lei Ordinária nº 93/2021",
+  "voteResult": []
+}
