@@ -2,7 +2,7 @@
 
 **Resumo técnico para avaliação de aprendizagem de máquina com grafos.**
 
-Eleição 15/11/2020 · Mandato 01/01/2021 – 31/12/2024 · 49 vereadores (titulares + suplentes).
+Eleição em 15/11/2020, mandato de 01/01/2021 a 31/12/2024, 49 vereadores (titulares e suplentes).
 
 ---
 
@@ -10,7 +10,7 @@ Eleição 15/11/2020 · Mandato 01/01/2021 – 31/12/2024 · 49 vereadores (titu
 
 - API JSON pública da Câmara (`https://e-processo.recife.pe.leg.br`), sem autenticação,
   backend Plone/waitress. Coleta em Python (`requests`), nomes de campo **originais da API**.
-- **Alerta para re-coleta**: a API tem um **bug de cache** (chave = `path + page`, ignora
+- **Atenção ao refazer a coleta**: a API tem um **bug de cache** (chave = `path + page`, ignora
   `ano`/`tipo`, TTL ~20 s). Endpoints por *querystring* (`@@materias`, `@@normas`) exigem
   coleta *cache-aware* (esperar o TTL entre grupos + validar o `description`); endpoints por
   *path* são confiáveis. Já tratado nos scripts.
@@ -32,23 +32,23 @@ cada um com `_index.json` (lista) e `{id}.json` (detalhe). `_meta.json` traz a p
 ## 3. Características estatísticas relevantes para modelagem
 
 **Votações** (crítico): dos 51.882 itens votados, só **606 são nominais** (com voto
-individual) e destes **apenas 172 são contestados** (≥1 Não/Abstenção) — 434 são unânimes.
+individual) e destes **apenas 172 são contestados** (≥1 Não/Abstenção); as outras 434 são unânimes.
 Distribuição dos votos individuais: **10.027 Sim / 1.370 Não / 28 Abstenção** (88% Sim).
-→ *A Câmara vota de forma muito consensual; o sinal discriminativo de voto é escasso.*
+A Câmara vota de forma muito consensual, e o voto traz pouco sinal para distinguir vereadores.
 
 **Autoria**: 99,6% das matérias têm autor único; **193 têm ≥2 autores** (coautoria).
-A autoria na lista vem por **nome** (sem id) — exige reconciliação com os 49 vereadores.
+A autoria na lista vem por **nome** (sem id), o que exige reconciliação com os 49 vereadores.
 
 **Presença**: 303 das 871 sessões têm rol nominal. `chamadaRegimental` e `ordemDia`
-são **listas idênticas** (verificado) — presença é um rol único por sessão.
+são **listas idênticas**, então a presença é um rol único por sessão.
 
 **Sucesso legislativo**: das 842 normas, **586 originam-se de matérias de vereadores**
 (212 do Executivo, 69 institucionais); **47 dos 49** emplacaram ≥1 lei.
 
-## 4. Modelo de grafo proposto (Knowledge Graph heterogêneo)
+## 4. Modelo de grafo proposto (grafo de conhecimento heterogêneo)
 
 **Nós**: `Vereador` (49), `Partido`, `Comissao` (18), `Materia` (53.775), `Norma` (842),
-`Sessao` (871), `Tema` (derivado por NLP das ementas).
+`Sessao` (871), `Tema` (derivado das ementas por dicionário de termos).
 
 **Arestas**: `AUTOR_DE` (Vereador→Materia), `RELATOU` (Vereador→Materia, favorável/contrário),
 `VOTOU` (Vereador→Votacao, Sim/Não), `MEMBRO_DE` (Vereador→Comissao, cargo/período),
@@ -58,7 +58,7 @@ são **listas idênticas** (verificado) — presença é um rol único por sess�
 **Features de nó `Vereador`**: partido, mandato (titular/suplente), votos recebidos,
 taxa de presença, nº de autorias, nº de relatorias, nº de leis emplacadas, nº de trocas de partido.
 
-## 5. Potencial de ML com grafos (com dimensionamento honesto)
+## 5. Potencial de aprendizado de máquina com grafos
 
 | Técnica                                                       | Onde aplicar                                              | Observação                                             |
 | -------------------------------------------------------------- | --------------------------------------------------------- | -------------------------------------------------------- |
@@ -70,41 +70,43 @@ taxa de presença, nº de autorias, nº de relatorias, nº de leis emplacadas, n
 **Grafos já prototipados (networkx):**
 
 - **Co-autoria** (vereador–vereador): 40 nós, 521 arestas, **densidade 0,668**, grau médio 26.
-  Pares fortes: Dani Portela–Ivan Moraes (100×), Cida Pedrosa–Liana Cirne (38×). Clusters nítidos.
-- **Co-ausência** (faltam juntos): sinal presente (pares reincidentes 17–22×).
-- **Sucesso legislativo**: Cida Pedrosa (53 leis), Samuel Salazar (37), Liana Cirne (24)…
+  Pares mais fortes: Dani Portela e Ivan Moraes (100 matérias), Cida Pedrosa e Liana Cirne (38).
+- **Co-ausência** (faltam juntos): há pares que faltam juntos com frequência (17 a 22 sessões).
+- **Sucesso legislativo**: Cida Pedrosa (53 leis), Samuel Salazar (37), Liana Cirne (24).
 
 ## 6. Perguntas de pesquisa por viabilidade (dado real)
 
-**Tier A — dado forte:**
+**Grupo A, com dados fortes:**
 
-1. Protagonismo e **taxa de conversão matéria→lei** por autor/tema.
+1. Protagonismo e **taxa de conversão de matéria em lei** por autor e tema.
 2. **Redes de colaboração** (co-autoria) cruzando partidos.
 3. **Gatekeeping**: controle de fluxo via relatoria + presidência de comissão.
 4. **Absenteísmo** × destino das matérias.
 5. **Recomposição partidária** ao longo de 2021–2024 (migrações).
-6. **Genealogia legislativa** (rede norma→norma; leis mais estruturantes).
+6. **Genealogia legislativa** (rede entre normas; leis mais estruturantes).
 
-**Tier B — viável com teste de robustez (os 172 votos):**
+
+**Grupo B, viável com teste de robustez (as 172 votações):**
+
 7. Bancadas reais vs. oficiais (comunidade na co-votação, com bootstrap).
 8. Coesão/disciplina partidária nas votações contestadas.
 
-**Tier C — não recomendado como pergunta central:**
-9. Predição de voto individual (88% Sim → modelo trivial; dado insuficiente).
-10. Recorte temático estreito (ex.: educação = 3.152 matérias, mas só 191 PLs) → estudo de caso.
+
+**Grupo C, não recomendado como pergunta central:**
+
+9. Predição de voto individual (com 88% de votos Sim, o modelo seria trivial).
+10. Recorte temático estreito (por exemplo, educação tem 3.152 matérias, mas só 191 projetos de lei): serve como estudo de caso.
 
 ## 7. Limitações que precisam ir para a metodologia
 
-- Conclusões de **voto** limitadas a 172 votações → sempre com teste de robustez.
-- Grafos projetados têm **49 nós** → preferir métodos clássicos; node2vec/GNN só no bipartido grande.
-- **Comunidades são hipóteses** (validar por bootstrap), não fatos.
+- Conclusões sobre **voto** se apoiam em 172 votações e pedem teste de robustez.
+- Grafos projetados têm **49 nós**: preferir métodos clássicos e usar node2vec e GNN só no bipartido grande.
+- **Comunidades são hipóteses** (testar contra o acaso por permutação), não fatos.
 - Presença: base de **303 sessões** (declarar).
 - Autoria reconciliada por **nome** (não há id na lista de matérias).
 
-## 8. Próximos passos 
+## 8. Próximos passos
 
-1. `monta_grafos.py`: construir os grafos (networkx) → exportar **GraphML** (Gephi) + JSON de
-   nós/arestas (Python).
-2. NLP das ementas (spaCy pt / LLM) para gerar a camada `Tema`.
-3. Baseline de comunidade (Louvain) + node2vec no bipartido; comparar com partido (ARI/NMI).
-4. Modelos de **diagnóstico** (não predição): o que explica dissidência / sucesso legislativo.
+Os passos previstos aqui (montagem dos grafos, camada de temas, comunidades e node2vec, modelos
+de sucesso legislativo) já foram executados. Os resultados estão em
+[`resultados/`](../resultados/) e o roteiro para reproduzi-los, no [README](../README.md).
