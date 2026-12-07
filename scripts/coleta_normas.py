@@ -8,7 +8,7 @@ A lista `/@@normas?ano=&tipo=` sofre o mesmo bug de cache de `/@@materias`
 esperar o TTL antes de cada grupo (ano, tipo) e validar cada página pelo `description`.
 
 Nível coletado: LISTA (todos os tipos). O detalhe por id (/@@normas/{id}) é path-based
-e traz vínculos (altera/revoga), matéria de origem e anexos — coletável sob demanda.
+e traz vínculos (altera/revoga), matéria de origem e anexos, coletável sob demanda.
 Nomes de campo originais da API preservados. PDFs: apenas os links.
 """
 import time

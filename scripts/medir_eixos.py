@@ -64,7 +64,7 @@ def eixo1_coautoria(materias):
     n_arestas = len(pares)
     dens = (2 * n_arestas) / (n_nos * (n_nos - 1)) if n_nos > 1 else 0
     grau_medio = (2 * n_arestas / n_nos) if n_nos else 0
-    print("== EIXO 1 — Co-autoria ==")
+    print("== EIXO 1: co-autoria ==")
     print(f"  matérias total: {len(items)}")
     print(f"  com autoria identificada: {len(com_autor)}")
     print(f"  com >=2 autores (geram co-autoria): {len(com_2mais)}")
@@ -73,7 +73,7 @@ def eixo1_coautoria(materias):
 
 
 def eixo3_sucesso(materias, normas):
-    print("== EIXO 3 — Sucesso legislativo (matéria -> norma) ==")
+    print("== EIXO 3: sucesso legislativo (matéria -> norma) ==")
     det = sorted(glob.glob(str(OUT / "normas" / "detalhe" / "*.json")))
     if not det:
         print(f"  matérias: {len(materias.get('items', []))} | normas: {len(normas.get('items', [])) if normas else 'N/A'}")
@@ -149,7 +149,7 @@ def main():
     materias = load("materias/_index.json")
     normas = load("normas/_index.json")
     if not materias:
-        print("materias/_index.json ainda não existe — coleta de matérias não terminou.")
+        print("materias/_index.json ainda não existe: a coleta de matérias não terminou.")
     else:
         eixo1_coautoria(materias)
         print()

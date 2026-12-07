@@ -3,7 +3,7 @@
 
 Fonte: https://e-processo.recife.pe.leg.br (API JSON pública, sem autenticação)
 O detalhe traz o vínculo com a matéria de origem (`materia`), os vínculos entre
-normas (`normas_vinculadas`: altera/revoga/regulamenta) e anexos — base para o
+normas (`normas_vinculadas`: altera/revoga/regulamenta) e anexos, base para o
 Eixo 3 (taxa de conversão matéria->lei) e a genealogia de normas.
 Resumível: pula arquivos já salvos. Nomes de campo originais. PDFs: só links.
 """
