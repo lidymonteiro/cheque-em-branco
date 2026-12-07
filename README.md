@@ -98,6 +98,44 @@ python scripts/figuras_artigo.py          # figuras de rede (resultados/figuras/
   gera a planilha cega para dois codificadores; `... avaliar` calcula o kappa de Cohen. Critérios
   em [`docs/codebook-lei-simbolica.md`](docs/codebook-lei-simbolica.md).
 
+## Reprodução
+
+Para chegar aos mesmos números do artigo, parta dos dados em `dados/` que estão no repositório,
+sem coletar de novo: a API da Câmara muda com o tempo (novas tramitações, pareceres e correções), e
+uma coleta nova gera outra base.
+
+1. Python 3.13 e `pip install -r requirements.txt` (versões fixadas).
+2. Rode os scripts de [Como rodar as análises](#como-rodar-as-análises), na ordem.
+
+Tempo de cada passo num Apple M2 Pro (16 GB), só CPU:
+
+| Script | Tempo |
+|---|---|
+| `classificar_temas.py`, `monta_grafos.py`, `comunidades.py` | ~25 s |
+| `node2vec_autoria.py` (com 8 sementes de estabilidade) | ~14 min |
+| `metricas_descritivas.py`, `relatorias.py`, `diagnostico_sucesso.py`, `gnn_sucesso.py` | ~30 s |
+| `predicao_autoria.py` | ~18 min |
+| `predicao_coautoria.py` | ~10 min |
+| `recomendacao.py exportar`, `figuras_artigo.py` | ~15 s |
+| **Total** | **~43 min** |
+
+Numa execução a partir de um clone limpo, saem idênticos ao repositório os grafos, as comunidades, as
+métricas descritivas, as relatorias, os modelos GEE, a Tarefa 1 (`gnn_sucesso.txt`), a Tarefa 3
+(`predicao_coautoria.txt`) e a recomendação. Variam um pouco:
+
+- as redes neurais da Tarefa 2 (`predicao_autoria.txt`): mesmo com sementes fixas, o PyTorch não
+  garante resultado idêntico entre máquinas e versões; a diferença observada foi de cerca de 0,01
+  no MRR das GNNs, sem mudar a ordem dos modelos. As linhas sem rede neural (popularidade, TF-IDF,
+  kNN) não mudam;
+- os embeddings do `node2vec_autoria.py`: o Word2Vec treina com várias threads, e a ordem das
+  threads muda o resultado. Por isso o script repete o agrupamento em 8 sementes e registra em
+  `resultados/node2vec_estabilidade.txt` o núcleo de vereadores que fica junto em todas elas.
+
+Alguns números do artigo ficam em arquivos próprios: a taxa de parecer contrário por ano e a
+concentração da Comissão de Legislação e Justiça em `resultados/relatorias.txt`; a lista das leis
+substantivas em `resultados/leis_substantivas.txt`; e a correlação entre o ranking por tema e a
+contagem de projetos em `resultados/recomendacao/spearman_ppr_contagem.txt`.
+
 ## Principais resultados
 
 - **O que vira lei é simbólico**: 52% dos projetos de lei ordinária (PLOs) simbólicos de vereador
