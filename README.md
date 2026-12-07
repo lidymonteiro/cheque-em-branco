@@ -1,5 +1,7 @@
 # Cheque em Branco: Raio-X da Câmara de Vereadores do Recife
 
+[Artigo](artigo/artigo-aprovacao-projeto-de-lei-vereadores-recife.pdf) | [Apresentação de slides](apresentacao/apresentacao-slides.pdf) | [Dashboard](https://inspiradanacomputacao.com/rede-coautoria-vereadores/)
+
 Módulo de **jurimetria e grafos** da plataforma cívica *Cheque em Branco*, cujo objetivo é
 permitir que a população acompanhe como os vereadores que elegeu de fato atuaram e votaram.
 
