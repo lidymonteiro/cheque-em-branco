@@ -1,0 +1,27 @@
+== G3 coautoria
+  40 nós, 521 arestas, densidade 0.668, grau médio 26.1 (máx 38), 1 componente(s)
+  agrupamento médio 0.847, transitividade 0.836, caminho médio 1.35, assortatividade de grau -0.093
+  Homofilia (partido predominante): assortatividade -0.031 (acaso -0.028, p=0.659) | peso mesmo − outro partido +0.093 (acaso -0.014, p=0.391)
+  Homofilia (partido após janela 2024): assortatividade -0.017 (acaso -0.028, p=0.061) | peso mesmo − outro partido +0.345 (acaso -0.049, p=0.306)
+
+== G1 co-votação
+  48 nós, 1086 arestas, densidade 0.963, grau médio 45.2 (máx 47), 1 componente(s)
+  agrupamento médio 0.970, transitividade 0.969, caminho médio 1.04, assortatividade de grau -0.121
+  Homofilia (partido predominante): assortatividade -0.024 (acaso -0.021, p=0.949) | peso mesmo − outro partido +0.112 (acaso -0.002, p=0.008)
+  Homofilia (partido após janela 2024): assortatividade -0.025 (acaso -0.021, p=0.966) | peso mesmo − outro partido +0.178 (acaso +0.003, p=0.001)
+
+== G5 co-comissão
+  42 nós, 341 arestas, densidade 0.396, grau médio 16.2 (máx 26), 1 componente(s)
+  agrupamento médio 0.587, transitividade 0.559, caminho médio 1.62, assortatividade de grau 0.040
+  Homofilia (partido predominante): assortatividade -0.039 (acaso -0.027, p=0.874) | peso mesmo − outro partido +0.148 (acaso +0.005, p=0.160)
+  Homofilia (partido após janela 2024): assortatividade -0.047 (acaso -0.027, p=0.952) | peso mesmo − outro partido +0.291 (acaso -0.003, p=0.027)
+
+== Co-ausência
+  48 nós, 1053 arestas, densidade 0.934, grau médio 43.9 (máx 47), 1 componente(s)
+  agrupamento médio 0.954, transitividade 0.951, caminho médio 1.07, assortatividade de grau -0.118
+  Homofilia (partido predominante): assortatividade -0.025 (acaso -0.021, p=0.973) | peso mesmo − outro partido +0.028 (acaso -0.001, p=0.066)
+  Homofilia (partido após janela 2024): assortatividade -0.025 (acaso -0.022, p=0.934) | peso mesmo − outro partido +0.042 (acaso -0.001, p=0.022)
+
+== G1 co-votação só antes de 2024-03-01 (46 nós)
+  Homofilia (partido predominante): peso mesmo − outro +0.180 (p=0.001) | (partido após janela) +0.220 (p=0.001)
+  Quem trocou na janela (12): concordância com o partido de origem 0.872, com o de destino 0.914; mais perto do destino: 6 de 12 (teste do sinal p=1.000)

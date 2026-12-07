@@ -1,0 +1,157 @@
+{
+  "G3 coautoria": {
+    "descritivas": {
+      "nos": 40,
+      "arestas": 521,
+      "densidade": 0.6679487179487179,
+      "grau_medio": 26.05,
+      "grau_max": 38,
+      "componentes": 1,
+      "agrupamento_medio": 0.8472128305412253,
+      "transitividade": 0.8362758620689655,
+      "caminho_medio_maior_comp": 1.3525641025641026,
+      "assortatividade_grau": -0.09291728795083139
+    },
+    "homofilia": {
+      "assortatividade_partido": -0.031092242028827825,
+      "assortatividade_nulo_media": -0.028393920835679185,
+      "assortatividade_p": 0.6593406593406593,
+      "dif_peso_mesmo_partido": 0.09345574387947275,
+      "dif_peso_nulo_media": -0.013867702448210934,
+      "dif_peso_p": 0.3906093906093906,
+      "pares_mesmo_partido": 72
+    },
+    "homofilia_partido_pos_janela_2024": {
+      "assortatividade_partido": -0.016706062666623497,
+      "assortatividade_nulo_media": -0.02831429011822981,
+      "assortatividade_p": 0.060939060939060936,
+      "dif_peso_mesmo_partido": 0.34478570189137603,
+      "dif_peso_nulo_media": -0.04901526982474405,
+      "dif_peso_p": 0.30569430569430567,
+      "pares_mesmo_partido": 102
+    }
+  },
+  "G1 co-votação": {
+    "descritivas": {
+      "nos": 48,
+      "arestas": 1086,
+      "densidade": 0.9627659574468085,
+      "grau_medio": 45.25,
+      "grau_max": 47,
+      "componentes": 1,
+      "agrupamento_medio": 0.9701473294704046,
+      "transitividade": 0.9685685851716702,
+      "caminho_medio_maior_comp": 1.0372340425531914,
+      "assortatividade_grau": -0.12105520981819029
+    },
+    "homofilia": {
+      "assortatividade_partido": -0.024038271670548443,
+      "assortatividade_nulo_media": -0.021391146431951752,
+      "assortatividade_p": 0.949050949050949,
+      "dif_peso_mesmo_partido": 0.11177099150813274,
+      "dif_peso_nulo_media": -0.0016158730444462575,
+      "dif_peso_p": 0.007992007992007992,
+      "pares_mesmo_partido": 123
+    },
+    "homofilia_partido_pos_janela_2024": {
+      "assortatividade_partido": -0.024785401272141745,
+      "assortatividade_nulo_media": -0.021313733975059767,
+      "assortatividade_p": 0.9660339660339661,
+      "dif_peso_mesmo_partido": 0.177518259028681,
+      "dif_peso_nulo_media": 0.0025974175074026345,
+      "dif_peso_p": 0.000999000999000999,
+      "pares_mesmo_partido": 180
+    }
+  },
+  "G5 co-comissão": {
+    "descritivas": {
+      "nos": 42,
+      "arestas": 341,
+      "densidade": 0.39605110336817656,
+      "grau_medio": 16.238095238095237,
+      "grau_max": 26,
+      "componentes": 1,
+      "agrupamento_medio": 0.587157469448443,
+      "transitividade": 0.559015829318651,
+      "caminho_medio_maior_comp": 1.6155632984901278,
+      "assortatividade_grau": 0.04040196088277239
+    },
+    "homofilia": {
+      "assortatividade_partido": -0.039429033658209406,
+      "assortatividade_nulo_media": -0.02692767248584616,
+      "assortatividade_p": 0.8741258741258742,
+      "dif_peso_mesmo_partido": 0.14787127053302052,
+      "dif_peso_nulo_media": 0.004592557827690274,
+      "dif_peso_p": 0.15984015984015984,
+      "pares_mesmo_partido": 76
+    },
+    "homofilia_partido_pos_janela_2024": {
+      "assortatividade_partido": -0.04696795852456236,
+      "assortatividade_nulo_media": -0.02710775437431829,
+      "assortatividade_p": 0.952047952047952,
+      "dif_peso_mesmo_partido": 0.2914846052230464,
+      "dif_peso_nulo_media": -0.002649565592927552,
+      "dif_peso_p": 0.026973026973026972,
+      "pares_mesmo_partido": 104
+    }
+  },
+  "Co-ausência": {
+    "descritivas": {
+      "nos": 48,
+      "arestas": 1053,
+      "densidade": 0.9335106382978723,
+      "grau_medio": 43.875,
+      "grau_max": 47,
+      "componentes": 1,
+      "agrupamento_medio": 0.9543018560181182,
+      "transitividade": 0.9506356861025865,
+      "caminho_medio_maior_comp": 1.0664893617021276,
+      "assortatividade_grau": -0.11798432516312851
+    },
+    "homofilia": {
+      "assortatividade_partido": -0.025463107590704588,
+      "assortatividade_nulo_media": -0.0214185083258796,
+      "assortatividade_p": 0.973026973026973,
+      "dif_peso_mesmo_partido": 0.027738081887473773,
+      "dif_peso_nulo_media": -0.0005330648985592081,
+      "dif_peso_p": 0.06593406593406594,
+      "pares_mesmo_partido": 116
+    },
+    "homofilia_partido_pos_janela_2024": {
+      "assortatividade_partido": -0.025141324794090633,
+      "assortatividade_nulo_media": -0.02168517428708728,
+      "assortatividade_p": 0.9340659340659341,
+      "dif_peso_mesmo_partido": 0.04178891480663549,
+      "dif_peso_nulo_media": -0.0008013830571368223,
+      "dif_peso_p": 0.02197802197802198,
+      "pares_mesmo_partido": 166
+    }
+  },
+  "G1 antes da janela": {
+    "homofilia": {
+      "assortatividade_partido": -0.025320097744365267,
+      "assortatividade_nulo_media": -0.02240655877958914,
+      "assortatividade_p": 0.9600399600399601,
+      "dif_peso_mesmo_partido": 0.17978507074101702,
+      "dif_peso_nulo_media": 0.0014518750470862418,
+      "dif_peso_p": 0.000999000999000999,
+      "pares_mesmo_partido": 108
+    },
+    "homofilia_partido_pos_janela_2024": {
+      "assortatividade_partido": -0.027079694417276673,
+      "assortatividade_nulo_media": -0.022254409044118056,
+      "assortatividade_p": 0.987012987012987,
+      "dif_peso_mesmo_partido": 0.22026734507109824,
+      "dif_peso_nulo_media": 0.001968933372798019,
+      "dif_peso_p": 0.000999000999000999,
+      "pares_mesmo_partido": 162
+    },
+    "trocas_vs_voto": {
+      "vereadores": 12,
+      "concordancia_media_origem": 0.8720859298331242,
+      "concordancia_media_destino": 0.9140255198623338,
+      "mais_perto_do_destino": 6.0,
+      "p_sinal": 1.0
+    }
+  }
+}

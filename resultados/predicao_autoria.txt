@@ -1,0 +1,35 @@
+53307 matérias com vereador autor; 49 vereadores; 15 temas
+Treino (≤2022): 28816 matérias | teste (2023–24): 24491 (23800 requerimentos)
+Candidatos por matéria: vereadores ativos no ano (média 42)
+
+== Tudo (24491 matérias) ==
+Modelo                                       MRR        Hits@1        Hits@5           AUC
+Acaso (esperado)                           0.103         0.024         0.118         0.500
+Popularidade                               0.196         0.066         0.336         0.663
+Perfil TF-IDF (centróide)                  0.510         0.378         0.666         0.770
+kNN TF-IDF (k=20)                          0.582         0.481         0.698         0.816
+Duas torres (MLP, sem grafo)       0.488 (0.49–0.49) 0.366 (0.36–0.37) 0.627 (0.62–0.63) 0.818 (0.81–0.83)
+GNN heterogênea (GraphSAGE)        0.380 (0.37–0.38) 0.240 (0.23–0.25) 0.535 (0.53–0.55) 0.793 (0.79–0.80)
+GNN + grafo kNN de matérias        0.413 (0.41–0.43) 0.282 (0.27–0.30) 0.559 (0.55–0.58) 0.801 (0.79–0.81)
+
+== Projetos (691 matérias) ==
+Modelo                                       MRR        Hits@1        Hits@5           AUC
+Acaso (esperado)                           0.103         0.024         0.118         0.500
+Popularidade                               0.129         0.026         0.177         0.561
+Perfil TF-IDF (centróide)                  0.185         0.088         0.233         0.616
+kNN TF-IDF (k=20)                          0.238         0.114         0.337         0.647
+Duas torres (MLP, sem grafo)       0.176 (0.17–0.18) 0.063 (0.05–0.07) 0.257 (0.23–0.28) 0.633 (0.63–0.63)
+GNN heterogênea (GraphSAGE)        0.154 (0.14–0.17) 0.046 (0.03–0.05) 0.218 (0.18–0.24) 0.619 (0.61–0.63)
+GNN + grafo kNN de matérias        0.158 (0.15–0.17) 0.050 (0.03–0.06) 0.219 (0.20–0.23) 0.623 (0.62–0.63)
+
+== Requerimentos (23800 matérias) ==
+Modelo                                       MRR        Hits@1        Hits@5           AUC
+Acaso (esperado)                           0.103         0.024         0.118         0.500
+Popularidade                               0.198         0.067         0.341         0.666
+Perfil TF-IDF (centróide)                  0.519         0.386         0.679         0.780
+kNN TF-IDF (k=20)                          0.592         0.491         0.709         0.820
+Duas torres (MLP, sem grafo)       0.497 (0.49–0.50) 0.375 (0.37–0.38) 0.638 (0.63–0.64) 0.822 (0.82–0.83)
+GNN heterogênea (GraphSAGE)        0.386 (0.38–0.39) 0.245 (0.24–0.26) 0.545 (0.54–0.56) 0.797 (0.79–0.80)
+GNN + grafo kNN de matérias        0.421 (0.41–0.44) 0.288 (0.28–0.31) 0.569 (0.56–0.59) 0.805 (0.80–0.81)
+
+Neurais: média de 5 seeds (mín–máx).

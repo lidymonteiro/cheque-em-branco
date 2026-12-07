@@ -1,0 +1,125 @@
+Pareceres com relator vereador da legislatura (até 2024-12-31): 2801 em 1284 matérias
+Sem relator identificável: 0 | relator fora da lista de vereadores: 0 []
+Por tipo: {'Projeto de Lei Ordinária': 1820, 'Projeto de Lei do Executivo': 608, 'Projeto de Decreto Legislativo': 323, 'Projeto de Resolução': 41, 'Projeto de Lei Complementar': 4, 'Projeto de Emenda à Lei Orgânica': 4, 'Veto': 1}
+Conclusões: {'Favorável': 2561, 'Contrário': 240}
+
+Relatores: 38 | Gini 0.71 | 5 maiores: 59% dos pareceres
+  Zé Neto                       497
+  Fred Ferreira                 353
+  Professora Ana Lúcia          339
+  Samuel Salazar                258
+  Cida Pedrosa                  219
+  Felipe Francismar             171
+  Eduardo Marques               160
+  Hélio Guabiraba               158
+  Rinaldo Júnior                139
+  Natália de Menudo              81
+
+Grafo Relator -> Autor: 48 nós, 591 arestas
+
+PageRank (autor -> relator), os 10 relatores mais centrais:
+  Zé Neto                      0.132
+  Professora Ana Lúcia         0.130
+  Fred Ferreira                0.091
+  Cida Pedrosa                 0.071
+  Samuel Salazar               0.070
+  Hélio Guabiraba              0.067
+  Felipe Francismar            0.059
+  Paulo Muniz                  0.043
+  Rinaldo Júnior               0.043
+  Eduardo Marques              0.035
+
+HITS hubs (relatam projetos de autores centrais):
+  Samuel Salazar               0.183
+  Fred Ferreira                0.161
+  Zé Neto                      0.158
+  Felipe Francismar            0.085
+  Eduardo Marques              0.079
+  Professora Ana Lúcia         0.073
+  Rinaldo Júnior               0.047
+  Cida Pedrosa                 0.035
+  Marco Aurélio Filho          0.026
+  Natália de Menudo            0.022
+
+HITS authorities (autores relatados por relatores centrais):
+  Executivo                    0.274
+  Cida Pedrosa                 0.064
+  Liana Cirne                  0.052
+  Michele Collins              0.044
+  Alcides Cardoso              0.034
+  Rinaldo Júnior               0.032
+  Tadeu Calheiros              0.031
+  Samuel Salazar               0.028
+  Aline Mariano                0.026
+  Marco Aurélio Filho          0.025
+
+Pareceres em projetos do Executivo: 613, por 28 relatores; 5 maiores: 75%
+  Samuel Salazar                141
+  Fred Ferreira                 106
+  Zé Neto                        92
+  Felipe Francismar              62
+  Eduardo Marques                57
+  Professora Ana Lúcia           31
+  Rinaldo Júnior                 27
+  Marco Aurélio Filho            17
+  Aderaldo Pinto                 13
+  Natália de Menudo              12
+
+Parecer × desfecho, por tipo (matérias com algum parecer):
+  Projeto de Lei Ordinária: 912 matérias | todos favoráveis -> lei 40% (n=694) | algum contrário -> lei 0% (n=218)
+  Projeto de Lei do Executivo: 163 matérias | todos favoráveis -> lei 99% (n=162) | algum contrário -> lei 100% (n=1)
+
+Pareceres contrários em PLO, por comissão:
+  Comissão de Legislação e Justiça                         204 de 549
+  Comissão de Finanças e Orçamento                          18 de 24
+  Comissão de Saúde                                          9 de 197
+  Comissão de Educação, Cultura, Turismo e Esportes          3 de 461
+  Comissão de Acessibilidade e Mobilidade Urbana             2 de 38
+
+Comissão de Legislação e Justiça (PLO): 549 pareceres, 8 relatores
+  Zé Neto                       272 pareceres,  46 contrários (17%)
+  Rinaldo Júnior                107 pareceres,  73 contrários (68%)
+  Samuel Salazar                 92 pareceres,  60 contrários (65%)
+  Felipe Francismar              49 pareceres,  23 contrários (47%)
+  Andreza Romero                 15 pareceres,   0 contrários (0%)
+Taxa de parecer contrário na CLJ (PLO), por ano do parecer:
+  2021: 0% (0 de 1)
+  2022: 56% (88 de 157)
+  2023: 47% (98 de 210)
+  2024: 10% (18 de 181)
+Comissão de Legislação e Justiça (todos os tipos): 888 pareceres; o maior relator (Zé Neto) deu 470 (53%)
+
+Comissões dos 8 maiores relatores:
+  Zé Neto                 497 | Legislação e Justiça 470; Planejamento Urbano e Obras 23
+  Fred Ferreira           353 | Redação 353
+  Professora Ana Lúcia    339 | Educação, Cultura, Turismo e 319; Defesa dos Direitos da Mulhe 20
+  Samuel Salazar          258 | Finanças e Orçamento 137; Legislação e Justiça 117
+  Cida Pedrosa            219 | Educação, Cultura, Turismo e 185; Defesa dos Direitos da Mulhe 32
+  Felipe Francismar       171 | Legislação e Justiça 136; Planejamento Urbano e Obras 34
+  Eduardo Marques         160 | Redação 152; Acessibilidade e Mobilidade  8
+  Hélio Guabiraba         158 | Educação, Cultura, Turismo e 158
+
+PLOs com algum parecer contrário, por 1º autor (n ≥ 15):
+  Fred Ferreira                  9/ 16  56%
+  Felipe Alecrim                13/ 27  48%
+  Liana Cirne                   28/ 68  41%
+  Aline Mariano                 10/ 25  40%
+  Doduel Varela                  9/ 26  35%
+  Dani Portela                   8/ 24  33%
+  Natália de Menudo             14/ 43  33%
+  Alcides Cardoso               13/ 40  32%
+  Michele Collins               29/ 91  32%
+  Tadeu Calheiros               16/ 53  30%
+  Chico Kiko                     7/ 27  26%
+  Andreza Romero                 8/ 31  26%
+  Professora Ana Lúcia           7/ 37  19%
+  Marco Aurélio Filho            5/ 30  17%
+  Eriberto Rafael                3/ 22  14%
+  Cida Pedrosa                   9/ 69  13%
+  Ebinho Florêncio               2/ 17  12%
+  Almir Fernando                 3/ 26  12%
+  Rinaldo Júnior                 4/ 36  11%
+  Ivan Moraes                    1/ 17  6%
+  Romerinho Jatobá               0/ 18  0%
+  Samuel Salazar                 0/ 26  0%
+  Elaine Cristina                0/ 19  0%

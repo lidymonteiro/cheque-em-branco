@@ -1,0 +1,13 @@
+Treino (2021, 2022): 762 PLOs (19.6% viraram lei) | teste 2023: 312 PLOs (32.1%)
+Taxa de base no teste (AP do acaso): 0.321
+
+Modelo                            AUC-ROC    IC 95% / mín–máx      AP
+Só marcador simbólico (regra)       0.828     0.790–0.868   0.595
+Logística: só texto                 0.898     0.855–0.932   0.703
+Logística: texto + temas            0.904     0.868–0.934   0.781
+Logística: + autor                  0.898     0.859–0.934   0.806
+MLP (sem grafo)                     0.887     0.878–0.897   0.757
+GNN heterogênea                     0.877     0.867–0.891   0.731
+
+Termos que a logística só-texto mais liga a virar lei: declara, semana, recife semana, patrimônio, no calendário, calendário, eventos, oficial, calendário oficial, de eventos
+Termos mais ligados a não virar: para, dia da, ser construída, programa, cria, ou, rede, rua ser, escolas, campanha

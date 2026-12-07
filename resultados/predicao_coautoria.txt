@@ -1,0 +1,20 @@
+Vereadores ativos nos dois períodos: 39
+Pares com coautoria (2–5 autores) até 2022: 44
+Pares candidatos: 633 | novos em 2023–2024: 25 (taxa de base = AP do acaso: 0.039)
+
+
+Preditor                       AUC-ROC (IC 95%)        Precisão média (IC 95%)
+Vizinhos em comum              AUC 0.517 [0.456–0.591]   AP 0.044 [0.027–0.084]
+Adamic-Adar                    AUC 0.517 [0.455–0.589]   AP 0.049 [0.029–0.103]
+Co-assinatura em massa (6+)    AUC 0.600 [0.506–0.695]   AP 0.050 [0.030–0.079]
+Mesmo partido em 2022          AUC 0.424 [0.410–0.438]   AP 0.039 [0.025–0.055]
+Comissão em comum              AUC 0.475 [0.397–0.561]   AP 0.041 [0.028–0.067]
+Perfil temático (cosseno)      AUC 0.415 [0.299–0.534]   AP 0.035 [0.022–0.058]
+node2vec seed=42               AUC 0.607 [0.485–0.719]   AP 0.103 [0.038–0.217]
+node2vec seed=7                AUC 0.551 [0.436–0.670]   AP 0.051 [0.030–0.115]
+node2vec seed=123              AUC 0.491 [0.373–0.610]   AP 0.041 [0.025–0.073]
+node2vec seed=2024             AUC 0.531 [0.415–0.636]   AP 0.045 [0.026–0.079]
+node2vec seed=31               AUC 0.564 [0.437–0.668]   AP 0.061 [0.031–0.149]
+
+node2vec entre seeds: AUC média 0.549, mín 0.491, máx 0.607
+Pares novos do mesmo partido (em 2022): 0 de 25
