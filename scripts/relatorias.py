@@ -189,6 +189,16 @@ def main():
     L += [f"  {nome(v):28s} {n:4d} pareceres, {contra_clj[v]:3d} contrários ({contra_clj[v] / n:.0%})"
           for v, n in rel_clj.most_common(5)]
 
+    ano_clj = Counter(p["data"][:4] for p in clj)
+    contra_ano = Counter(p["data"][:4] for p in clj if p["conclusao"] == "Contrário")
+    L.append("Taxa de parecer contrário na CLJ (PLO), por ano do parecer:")
+    L += [f"  {a}: {contra_ano[a] / n:.0%} ({contra_ano[a]} de {n})" for a, n in sorted(ano_clj.items())]
+
+    clj_todos = Counter(p["relator"] for p in pareceres if "Legislação e Justiça" in p["comissao"])
+    v, n = clj_todos.most_common(1)[0]
+    L.append(f"Comissão de Legislação e Justiça (todos os tipos): {sum(clj_todos.values())} pareceres; "
+             f"o maior relator ({nome(v)}) deu {n} ({n / sum(clj_todos.values()):.0%})")
+
     L.append("\nComissões dos 8 maiores relatores:")
     for v, n in por_relator.most_common(8):
         cs = Counter(p["comissao"].replace("Comissão de ", "") for p in pareceres if p["relator"] == v)
